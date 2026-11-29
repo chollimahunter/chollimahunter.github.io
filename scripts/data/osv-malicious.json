@@ -1,6 +1,6 @@
 {
   "_comment": "Written by scripts/enrich-osv-malicious.js: the OSV malicious-package advisories (MAL- ids) held for each indexed npm and PyPI package, looked up by name. An empty advisories list means OSV held none when checked. Packages the lookup could not answer are absent.",
-  "checked": "2026-11-24",
+  "checked": "2026-11-29",
   "items": [
     {
       "type": "npm_package",
@@ -1768,7 +1768,14 @@
     {
       "type": "npm_package",
       "name": "components-flexibility",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-20693",
+          "published": "2026-11-27",
+          "modified": "2026-11-27",
+          "summary": "Malicious code in components-flexibility (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -1981,7 +1988,7 @@
         {
           "id": "MAL-2025-191572",
           "published": "2025-12-01",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in cwanner (npm)"
         }
       ]
@@ -2010,7 +2017,7 @@
         {
           "id": "MAL-2025-41549",
           "published": "2025-08-28",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in ddok-escapes (npm)"
         }
       ]
@@ -2111,7 +2118,7 @@
         {
           "id": "MAL-2025-44063",
           "published": "2025-09-05",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in dotevn (npm)"
         }
       ]
@@ -2219,7 +2226,7 @@
         {
           "id": "MAL-2025-41554",
           "published": "2025-08-28",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in emittery-up (npm)"
         }
       ]
@@ -2255,7 +2262,7 @@
         {
           "id": "MAL-2025-44144",
           "published": "2025-09-05",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in epxreso (npm)"
         }
       ]
@@ -2267,7 +2274,7 @@
         {
           "id": "MAL-2025-19729",
           "published": "2025-08-14",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in epxresso (npm)"
         }
       ]
@@ -2327,7 +2334,7 @@
         {
           "id": "MAL-2025-19796",
           "published": "2025-08-14",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in error-loggerjs (npm)"
         }
       ]
@@ -2387,7 +2394,7 @@
         {
           "id": "MAL-2025-41555",
           "published": "2025-08-28",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in eslint-ts-view (npm)"
         }
       ]
@@ -2399,7 +2406,7 @@
         {
           "id": "MAL-2025-41556",
           "published": "2025-08-28",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in eslint-validation-cli (npm)"
         }
       ]
@@ -2471,7 +2478,7 @@
         {
           "id": "MAL-2025-19891",
           "published": "2025-08-14",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in etherres (npm)"
         }
       ]
@@ -2495,7 +2502,7 @@
         {
           "id": "MAL-2025-41558",
           "published": "2025-08-28",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in ethrs.js (npm)"
         }
       ]
@@ -2519,7 +2526,7 @@
         {
           "id": "MAL-2025-47669",
           "published": "2025-09-26",
-          "modified": "2025-12-02",
+          "modified": "2026-11-25",
           "summary": "Malicious code in express-xmlrequest (npm)"
         }
       ]
@@ -3195,7 +3202,7 @@
         {
           "id": "MAL-2025-192803",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in init-router (npm)"
         }
       ]
@@ -3478,7 +3485,7 @@
         {
           "id": "MAL-2025-192807",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in json-panels (npm)"
         }
       ]
@@ -3507,7 +3514,7 @@
         {
           "id": "MAL-2025-192808",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in jsonapptoken (npm)"
         }
       ]
@@ -3519,7 +3526,7 @@
         {
           "id": "MAL-2025-192809",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in jsonauth (npm)"
         }
       ]
@@ -3531,7 +3538,7 @@
         {
           "id": "MAL-2025-192810",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in jsonauthcap (npm)"
         }
       ]
@@ -3543,7 +3550,7 @@
         {
           "id": "MAL-2025-192811",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in jsonauto (npm)"
         }
       ]
@@ -3644,7 +3651,7 @@
         {
           "id": "MAL-2025-192812",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in jsonrecap (npm)"
         }
       ]
@@ -3781,7 +3788,7 @@
         {
           "id": "MAL-2025-192814",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in jsswapper (npm)"
         }
       ]
@@ -3793,7 +3800,7 @@
         {
           "id": "MAL-2025-192815",
           "published": "2025-12-23",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in jstoauto (npm)"
         }
       ]
@@ -3805,7 +3812,7 @@
         {
           "id": "MAL-2025-191577",
           "published": "2025-12-01",
-          "modified": "2026-03-19",
+          "modified": "2026-11-25",
           "summary": "Malicious code in kyjnzu (npm)"
         }
       ]
@@ -3863,7 +3870,7 @@
         {
           "id": "MAL-2026-2902",
           "published": "2026-04-15",
-          "modified": "2026-09-01",
+          "modified": "2026-11-25",
           "summary": "Malicious code in lockedin-chai-chain (npm)"
         }
       ]
