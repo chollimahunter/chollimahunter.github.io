@@ -18486,5 +18486,196 @@
       }
     ],
     "date_added": "2026-11-24"
+  },
+  {
+    "id": "polinrider-eth-resolver-wallet-1eef0849",
+    "ioc_type": "wallet_address",
+    "value": "0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3",
+    "chain": "ethereum",
+    "onchain_role": "resolver_wallet",
+    "campaign": [
+      "EtherHiding",
+      "PolinRider",
+      "Contagious Interview"
+    ],
+    "description": "Ethereum operator wallet that PolinRider loaders read to find their command server. OX Security reported it in hijacked npm packages in November 2026. A researcher post of 29 November 2026 describes the same wallet as the C2 pointer for loaders hidden in at least 30 GitHub repositories, including AxiomInfra/axiom-core. According to that post, the address each of the wallet's transactions is sent to carries the server's IP followed by the ASCII text \"helloipbot!!\", the encoding OpenSourceMalware published as NullReceiver. The same post gives the wallet's C2 history for 2026 as 166.88.134.75, 103.179.143.219, 23.27.13.72 and 95.135.181.151, and 95.135.181.84 from 12 November. The refresh follows its rotations from here. This site read the wallet on 2026-12-01: its 414th outbound transaction, sent on 2026-11-30, goes to 0x5f87b5545f87b55468656c6c6f6970626f742121, which decodes to 95.135.181.84 followed by \"helloipbot!!\".",
+    "malware_family": "PolinRider",
+    "confidence_level": "medium",
+    "sources": [
+      {
+        "title": "PolinRider Returns: Hijacked npm Packages Use Ethereum Blockchain to Conceal Malware Infrastructure",
+        "url": "https://www.ox.security/blog/polinrider-returns-hijacked-npm-packages-use-ethereum-blockchain-to-conceal-malware-infrastructure/",
+        "publisher": "OxSecurity",
+        "date": "2026-11-04",
+        "type": "threat_intel_report"
+      },
+      {
+        "title": "DPRK loaders in GitHub repo AxiomInfra/axiom-core (persona AI-God-Dev)",
+        "url": "https://x.com/browsercookies/status/2127147742422303204",
+        "publisher": "Cookie Connoisseur (@browsercookies)",
+        "date": "2026-11-29",
+        "type": "threat_intel_report"
+      },
+      {
+        "title": "36 backdoored repos across 3 DPRK-linked GitHub accounts (CoraCote, topgamer781, APOLLO-1117)",
+        "url": "https://x.com/browsercookies/status/2127144208553410937",
+        "publisher": "Cookie Connoisseur (@browsercookies)",
+        "date": "2026-11-29",
+        "type": "threat_intel_report"
+      },
+      {
+        "title": "Ethereum transaction 0xec0fe0bd8ca74c34061426446cc16f6c13ad1e19a66ef2e8182517befa4caf11",
+        "url": "https://etherscan.io/tx/0xec0fe0bd8ca74c34061426446cc16f6c13ad1e19a66ef2e8182517befa4caf11",
+        "publisher": "Chollima Hunter (on-chain observation)",
+        "date": "2026-11-30",
+        "type": "on_chain_observation"
+      }
+    ],
+    "date_added": "2026-12-01"
+  },
+  {
+    "id": "polinrider-eth-dead-drop-a56f613d",
+    "ioc_type": "wallet_address",
+    "value": "0xa56f613d8e5339f799b38e2b2c4b2d07f811e019",
+    "chain": "ethereum",
+    "campaign": [
+      "EtherHiding",
+      "PolinRider",
+      "Contagious Interview"
+    ],
+    "description": "Ethereum dead-drop wallet read by the first loader hidden in AxiomInfra/axiom-core. According to a researcher post of 29 November 2026, the loader fetches the newest transaction sent by this wallet, hex-decodes its input and runs it; the stage the researcher read was carried by a transaction of 12 November 2026, the day the wallet was funded and loaded. That stage is the downloader that resolves its server through the PolinRider operator wallet.",
+    "malware_family": "PolinRider",
+    "confidence_level": "medium",
+    "sources": [
+      {
+        "title": "DPRK loaders in GitHub repo AxiomInfra/axiom-core (persona AI-God-Dev)",
+        "url": "https://x.com/browsercookies/status/2127147742422303204",
+        "publisher": "Cookie Connoisseur (@browsercookies)",
+        "date": "2026-11-29",
+        "type": "threat_intel_report"
+      }
+    ],
+    "date_added": "2026-12-01"
+  },
+  {
+    "id": "polinrider-eth-dead-drop-3b157441",
+    "ioc_type": "wallet_address",
+    "value": "0x3b1574417524c11a7403c4b232cacbb320ccebc6",
+    "chain": "ethereum",
+    "campaign": [
+      "EtherHiding",
+      "PolinRider",
+      "Contagious Interview"
+    ],
+    "description": "Ethereum dead-drop wallet the researcher post of 29 November 2026 gives for the Python variant of the PolinRider loader, funded from the same wallet as the AxiomInfra/axiom-core dead drop. The newest stage the researcher read was carried by a transaction of 27 November 2026.",
+    "malware_family": "PolinRider",
+    "confidence_level": "medium",
+    "sources": [
+      {
+        "title": "DPRK loaders in GitHub repo AxiomInfra/axiom-core (persona AI-God-Dev)",
+        "url": "https://x.com/browsercookies/status/2127147742422303204",
+        "publisher": "Cookie Connoisseur (@browsercookies)",
+        "date": "2026-11-29",
+        "type": "threat_intel_report"
+      }
+    ],
+    "date_added": "2026-12-01"
+  },
+  {
+    "id": "polinrider-c2-ip-95-135-181-84",
+    "ioc_type": "ip_address",
+    "value": "95.135.181.84",
+    "campaign": [
+      "EtherHiding",
+      "PolinRider",
+      "Contagious Interview"
+    ],
+    "description": "PolinRider command server the operator wallet 0x1eef0849... has pointed to since 12 November 2026, according to a researcher post of 29 November 2026 that found it live serving the /0x/cls and /0x/ls stages that day. It is recorded as the address the malware resolves to. This site confirmed on 2026-12-01 that the operator wallet's newest transaction, of 2026-11-30, still encodes it.",
+    "malware_family": "PolinRider",
+    "confidence_level": "medium",
+    "sources": [
+      {
+        "title": "DPRK loaders in GitHub repo AxiomInfra/axiom-core (persona AI-God-Dev)",
+        "url": "https://x.com/browsercookies/status/2127147742422303204",
+        "publisher": "Cookie Connoisseur (@browsercookies)",
+        "date": "2026-11-29",
+        "type": "threat_intel_report"
+      },
+      {
+        "title": "36 backdoored repos across 3 DPRK-linked GitHub accounts (CoraCote, topgamer781, APOLLO-1117)",
+        "url": "https://x.com/browsercookies/status/2127144208553410937",
+        "publisher": "Cookie Connoisseur (@browsercookies)",
+        "date": "2026-11-29",
+        "type": "threat_intel_report"
+      },
+      {
+        "title": "Ethereum transaction 0xec0fe0bd8ca74c34061426446cc16f6c13ad1e19a66ef2e8182517befa4caf11",
+        "url": "https://etherscan.io/tx/0xec0fe0bd8ca74c34061426446cc16f6c13ad1e19a66ef2e8182517befa4caf11",
+        "publisher": "Chollima Hunter (on-chain observation)",
+        "date": "2026-11-30",
+        "type": "on_chain_observation"
+      }
+    ],
+    "date_added": "2026-12-01"
+  },
+  {
+    "id": "polinrider-c2-ip-95-135-181-151",
+    "ioc_type": "ip_address",
+    "value": "95.135.181.151",
+    "campaign": [
+      "EtherHiding",
+      "PolinRider",
+      "Contagious Interview"
+    ],
+    "description": "PolinRider command server that OX Security reported in November 2026. The researcher post of 29 November 2026 dates it as the server the operator wallet 0x1eef0849... pointed to from 16 October to 12 November 2026.",
+    "malware_family": "PolinRider",
+    "confidence_level": "medium",
+    "sources": [
+      {
+        "title": "PolinRider Returns: Hijacked npm Packages Use Ethereum Blockchain to Conceal Malware Infrastructure",
+        "url": "https://www.ox.security/blog/polinrider-returns-hijacked-npm-packages-use-ethereum-blockchain-to-conceal-malware-infrastructure/",
+        "publisher": "OxSecurity",
+        "date": "2026-11-04",
+        "type": "threat_intel_report"
+      },
+      {
+        "title": "DPRK loaders in GitHub repo AxiomInfra/axiom-core (persona AI-God-Dev)",
+        "url": "https://x.com/browsercookies/status/2127147742422303204",
+        "publisher": "Cookie Connoisseur (@browsercookies)",
+        "date": "2026-11-29",
+        "type": "threat_intel_report"
+      }
+    ],
+    "date_added": "2026-12-01"
+  },
+  {
+    "id": "polinrider-c2-ip-103-179-143-219",
+    "ioc_type": "ip_address",
+    "value": "103.179.143.219",
+    "campaign": [
+      "EtherHiding",
+      "PolinRider",
+      "Contagious Interview"
+    ],
+    "description": "PolinRider command server that OX Security reported in November 2026. The researcher post of 29 November 2026 dates it as the server the operator wallet 0x1eef0849... pointed to from 14 to 16 October 2026.",
+    "malware_family": "PolinRider",
+    "confidence_level": "medium",
+    "sources": [
+      {
+        "title": "PolinRider Returns: Hijacked npm Packages Use Ethereum Blockchain to Conceal Malware Infrastructure",
+        "url": "https://www.ox.security/blog/polinrider-returns-hijacked-npm-packages-use-ethereum-blockchain-to-conceal-malware-infrastructure/",
+        "publisher": "OxSecurity",
+        "date": "2026-11-04",
+        "type": "threat_intel_report"
+      },
+      {
+        "title": "DPRK loaders in GitHub repo AxiomInfra/axiom-core (persona AI-God-Dev)",
+        "url": "https://x.com/browsercookies/status/2127147742422303204",
+        "publisher": "Cookie Connoisseur (@browsercookies)",
+        "date": "2026-11-29",
+        "type": "threat_intel_report"
+      }
+    ],
+    "date_added": "2026-12-01"
   }
 ]
