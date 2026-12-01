@@ -22151,6 +22151,28 @@
         }
       ],
       "note": "The researcher presents these accounts as one DPRK persona. The post names the X accounts and the shared handle hashi7412 on Medium, GitHub and Figma; its screenshots show the KenzoSuzuki X profile (joined September 2024, Tokyo), a portfolio page as ksuzuki and a freelance profile giving Kingston, Jamaica and Waseda University. The profile photographs are not reproduced."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "Tomasz Nowak: Shopify developer CV",
+      "transcribed": "2026-12-01",
+      "aliases": [
+        "Tomasz Nowak"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/1947851424970510576",
+          "date": "2025-07-23"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "email_address",
+          "value": "albersdam2000@gmail.com",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed from the CV screenshot attached to the post, which the researcher marks as DPRK and notes uses a Gmail inbox link in place of an email address. The CV gives Lublin, Poland as its location and Philippine employers. It also prints a Serbian-prefixed telephone number with too many digits to be valid and a Discord invite link; neither is recorded."
     }
   ],
   "unattributed_photos": [
