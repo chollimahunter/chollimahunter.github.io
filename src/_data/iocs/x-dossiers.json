@@ -21118,6 +21118,818 @@
       ],
       "note": "Transcribed from the indicator table of ReversingLabs' report on PromptMink, which says \"the North Korean group known as Famous Chollima is behind it\" and links it to the Contagious Trader campaign. The table lists each malicious package version with its SHA1; every package name and digest is carried. The C2 list also names polygon-rpc.com and rpc-amoy.polygon.technology, public Polygon RPC endpoints the malware uses, which are not filed. The scraper took the C2 domains and IPs from this source but no packages, because the table gives no per-row type.",
       "transcribed": "2026-11-23"
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "CoraCote, topgamer781 and APOLLO-1117: 36 backdoored GitHub repositories (PolinRider)",
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "transcribed": "2026-11-30",
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2127144208553410937",
+          "date": "2026-11-29"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/CoraCote",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/topgamer781",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/APOLLO-1117",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "cora.cote0903@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "topgamer183609@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "redapple990129@proton.me",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "david.allen901117@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/4x4builder",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/adloop",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/alpha_vantage",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/BMAD_Openclaw",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/bmw-config",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/BudgetTracker",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/cinesis-dispatcher-ai",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/CoraCote",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/faq-slack-bot",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/football-data-webscraping",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/go2rtc",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/IQRA",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/IQRA-Assistant",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/kubernetes-ts-guestbook-monitoring",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/live-sensors-app",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/liveforge",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/moodiary",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/Paneka-Soccer-Bot",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/Postman",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/pusher-card-rn-socket",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/realty-intake-ai",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/rn-tinder-card-main",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/ryppl-demo",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/Scoring-Returns-Bot",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/ScraperFC",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/security-and-auditing-full-course-s23",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/social-movies-local",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/SortCS",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/swingessentialsapp",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/SynQAppExtension",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/VC-Mapper",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CoraCote/YoloDotNet",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "topgamer781/ai-surgical-note",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "topgamer781/clip-it-podcast-magic",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "topgamer781/house-painter-ai-magic",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "APOLLO-1117/ScratchCardGame",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3",
+          "post": 0
+        },
+        {
+          "ioc_type": "ip_address",
+          "value": "95.135.181.84",
+          "post": 0
+        },
+        {
+          "ioc_type": "ip_address",
+          "value": "165.140.85.105",
+          "post": 0
+        },
+        {
+          "ioc_type": "ip_address",
+          "value": "165.140.86.106",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed by hand from the two images attached to the post, read at full resolution. The researcher describes the three GitHub accounts as DPRK-linked and lists 36 of their repositories as backdoored: 29 carry a PolinRider loader that reads its server from the Ethereum dead-drop address above, three carry a variant built around a global['!'] marker, three carry a fake .woff2 font task whose payload the researcher did not classify, and APOLLO-1117/ScratchCardGame carries a BeaverTail downloader that reports to the two 165.140.x addresses on port 1244. Nine of the repositories are copies of real open-source projects; the values here are the operator copies, not the upstream projects. The four addresses are the commit addresses the post lists for the three accounts, without saying which address belongs to which account. According to the post, 95.135.181.84 is the server the dead drop has pointed to since 12 November 2026."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "AI-God-Dev: EtherHiding loaders in AxiomInfra/axiom-core (PolinRider)",
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "transcribed": "2026-11-30",
+      "aliases": [
+        "AI-God-Dev",
+        "ninja-coding-001",
+        "atadzhan"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2127147742422303204",
+          "date": "2026-11-29"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/AI-God-Dev",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/ninja-coding-001",
+          "post": 0
+        },
+        {
+          "ioc_type": "npm_account",
+          "value": "https://www.npmjs.com/~atadzhan",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "AxiomInfra/axiom-core",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "atajanbaratov360@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "kevinvalencia9436@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "andrew.jimpson9551@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0xa56f613D8E5339F799B38E2b2c4B2D07f811e019",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x3b1574417524c11a7403c4b232CAcBb320CceBC6",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x1eEf0849EDa15d87f64e51C73C8442Cf3c8bCEF3",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x6e82b409a357be8d8e88e7d4fcb588ded3de104f",
+          "post": 0
+        },
+        {
+          "ioc_type": "ip_address",
+          "value": "95.135.181.84",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "b8ab7e117964d368b1f12ebd6b03cc80086d82de750abb84394fe89e6f7b6de9",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "349ce9857e6387e105ac50844c780fd57a0372e74a7de9a7f55c581b67b1fd5a",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "7af0163397bd312918822b4a036d1c70e4384daee86dac32b27feabeeb223d2b",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "254793c6d3793eddb7e353e2378bc9ec50cf396702f5ac7ea6e54be209fe36a1",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "22292eb1b41fd5348882d1d4daf5838edacc2b1659017aad3423a882993bd807",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "d2699a2bfb0ed1bb412d7fd1545924b99eee1efd4abf9fd5a32e94ea741f7ccb",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "cfc4c9a9222671481fe84ec1820e753d100bb352d965c59dfa02c3fd801f9ca9",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed by hand from the images attached to the post, read at full resolution; the three mixed-case wallet addresses pass their EIP-55 checksums. The researcher attributes the repository's January commits and its npm maintainer to the persona AI-God-Dev, described as suspected DPRK, and says GitHub's push log shows a different account force-pushing two whitespace-hidden loaders on 24 November 2026. Both loaders read the newest transaction of a dead-drop wallet, take the command server's address from it and fetch /0x/cls and /0x/ls from that server. The wallets are, in order, the repository's dead drop, the dead drop used by the Python variant, the operator wallet that points to the server, and the wallet that funded both dead drops. The hashes are the two loaders, the two on-chain stages, the decoded downloader, and the cls and ls stages as the server served them. The post lists a fourth address for the persona and marks it as suspected rather than confirmed; it is not recorded here. The post also names the npm scope @axiom-infra. The profile photograph attached to the post is a stock image and is not reproduced."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "soldev3639 and CryptoSnowPrince: credential and private-key stealers in GitHub dApp repositories",
+      "campaign": [
+        "DPRK (cluster unattributed)"
+      ],
+      "transcribed": "2026-11-30",
+      "aliases": [
+        "soldev3639",
+        "CrystalBlockDev",
+        "AndrijaDev",
+        "luckydev2528",
+        "YegorSozonov",
+        "dreamdev2427",
+        "CryptoSnowPrince",
+        "IKGame",
+        "danmuller41"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2127463738039316881",
+          "date": "2026-11-30"
+        },
+        {
+          "url": "https://x.com/browsercookies/status/2127465274844819788",
+          "date": "2026-11-30"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/soldev3639",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "happydreamman@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "crystal.blockdev@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "yegor.sozonov.0714@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "protodev531@gmail.com",
+          "post": 1
+        },
+        {
+          "ioc_type": "domain",
+          "value": "blocktestingto.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "soldev3639/minting_tentac",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "soldev3639/react-iframe-exam",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "96703b5799c206b54ab36f763d713599fea18ef119dd94b2e04a675a48b7facb",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "9baf9e42564dfedbae0d295292aee273200b482d5414db9714149dee8abf5c74",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "e9943c9a262e4cf6164e13956cea6bfc87bfc4b7e3da205d16ae2142e8c7599c",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/andrey0490",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "ikgamezhd@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/CryptoSnowPrince",
+          "post": 1
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "topdirector2017@gmail.com",
+          "post": 1
+        },
+        {
+          "ioc_type": "domain",
+          "value": "cryptosnowprince.com",
+          "post": 1
+        },
+        {
+          "ioc_type": "domain",
+          "value": "metabest.tech",
+          "post": 1
+        },
+        {
+          "ioc_type": "npm_package",
+          "value": "@nomicsfoundation/hardhat-config",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CryptoSnowPrince/RocketPulse",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CryptoSnowPrince/fluidex",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CryptoSnowPrince/sherpaswap-contracts",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CryptoSnowPrince/erc404-contracts",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CryptoSnowPrince/test-token-contracts",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CryptoSnowPrince/bloom-token-contracts",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CryptoSnowPrince/vrtdex-sei-v2-contracts",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "CryptoSnowPrince/base-season",
+          "post": 1
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/gaildarkhorse",
+          "post": 1
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "dreamoduceius@gmail.com",
+          "post": 1
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/ilesoviy",
+          "post": 1
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "ilisovij861@gmail.com",
+          "post": 1
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/DavidSparker0417",
+          "post": 1
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "davidsparker0417@gmail.com",
+          "post": 1
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/0xquantech",
+          "post": 1
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "blockchainlover2019@gmail.com",
+          "post": 1
+        }
+      ],
+      "note": "Transcribed by hand from the images attached to the two posts, read at full resolution. The researcher describes soldev3639 (GitHub id 91664827, earlier named CrystalBlockDev) and CryptoSnowPrince (GitHub id 88888344) as suspected DPRK. soldev3639 is said to have written, in April 2023, a Node.js stealer that runs before the app on npm start, takes Chrome saved passwords and MetaMask vault files, sets an AnyDesk password for unattended access and reports to blocktestingto.com on port 3306, a host the account also used as the API backend of client projects (the domain's current registration dates from October 2026, so its present holder may not be the operator); the hashes are the two versions of act.js and the config.node addon. The four addresses are described as one actor's mailboxes; the fourth appears on the cluster diagram only. The co-developer account IKGame, later danmuller41, is said to have made 27 stealer commits and to resolve to GitHub id 129151899, now andrey0490; it also posed under the name of a well-known open-source developer, which is not recorded. CryptoSnowPrince is said to have added @nomicsfoundation/hardhat-config, a key-stealing package Socket reported in January 2025 without naming an actor, to the eight repositories listed, every addition committed by topdirector2017@gmail.com, and to own the package's two C2 domains. gaildarkhorse, ilesoviy and DavidSparker0417 are described as further suspected accounts whose apps the CryptoSnowPrince domains host; 0xquantech received commits in its repositories from the soldev3639 mailbox. The diagram also shows five accounts linked to the cluster only as outside committers to its repositories; they are not recorded here."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "Neiluno-Software: backdoored PHP file in Global-Football-Games-Monitor",
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "transcribed": "2026-11-30",
+      "aliases": [
+        "Neiluno",
+        "alleycat1",
+        "Moonwizard000"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2127125538070520250",
+          "date": "2026-11-29"
+        },
+        {
+          "url": "https://x.com/browsercookies/status/2127465274844819788",
+          "date": "2026-11-30"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/Neiluno-Software",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "Neiluno-Software/Global-Football-Games-Monitor",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/alleycat1",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "netragonlong@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/Moonwizard000",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "vlada22dev@gmail.com",
+          "post": 1
+        },
+        {
+          "ioc_type": "domain",
+          "value": "c.jkv2.com",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed by hand from the image attached to the post. The researcher calls Neiluno-Software a DPRK front company and marks alleycat1 and Moonwizard000 as confirmed DPRK; alleycat1 committed files/about.php to the repository on 24 April 2025 from netragonlong@gmail.com with a +0900 offset. The file answers ordinary visitors with a fake 404 page, gives the operator a login-protected file manager and a code-execution route, and pulls further code from c.jkv2.com. The post notes that c.jkv2.com was listed as a C2 host in a public write-up of a December 2022 WordPress malware campaign with the same request routes, so the host predates this use and may not be DPRK infrastructure. vlada22dev@gmail.com is shown against Moonwizard000 on the researcher's cluster diagram in the second post."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "DPRK GitHub cluster contributing to Osmantic/ODS",
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "transcribed": "2026-11-30",
+      "aliases": [
+        "CoraCote",
+        "VenchMiner",
+        "Tomas367",
+        "bugman-007",
+        "DreamKeeper41012",
+        "blackcatkai7040306",
+        "stackforge12",
+        "blackeagle273",
+        "buddy0323",
+        "reo0603"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2127112772324569190",
+          "date": "2026-11-29"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/CoraCote",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "cora.cote0903@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/VenchMiner",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "vench.miner0903@outlook.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/Tomas367",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "tomas.wall0903@outlook.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/bugman-007",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "adspowerbrowser960723@outlook.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "terryximons@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "mavens007@web-devs.online",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "bugman007@vmi3148324.contaboserver.net",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/DreamKeeper41012",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "assassinblack41012@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "dreamkeeper41012@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/blackcatkai7040306",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "blackcatkai7@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/stackforge12",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "fullstackenginner10@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/blackeagle273",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "be3830072@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/buddy0323",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "redspider0222@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/reo0603",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "charliereo565@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "reo@vmi3156710.contaboserver.net",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed by hand from the diagram attached to the post, read at full resolution. The researcher describes these accounts as a DPRK cluster that contributed pull requests to the open-source project Osmantic/ODS, and judged all of those pull requests benign to the project; Osmantic is not implicated. Each address is shown beside the account that committed with it. The diagram groups CoraCote, VenchMiner and Tomas367 as accounts whose addresses share the suffix 0903, records that bugman-007's addresses resolve to one Zoho account, and notes that the two contaboserver.net addresses are commit addresses not linked to a GitHub account. A further account on the diagram is marked by the researcher as unconfirmed and is not recorded here, nor are the Upwork identifiers, machine names and author names the diagram shows."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "ICEBREAKER-HOTDEV GitHub profile",
+      "transcribed": "2026-11-30",
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2126506045157892383",
+          "date": "2026-11-28"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/ICEBREAKER-HOTDEV",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "hotdev.work@gmail.com",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed from the profile screenshot attached to the post, which the researcher presents as a DPRK GitHub profile. The address is the one the profile displays publicly."
     }
   ],
   "unattributed_photos": [
