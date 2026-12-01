@@ -23631,6 +23631,298 @@
         }
       ],
       "note": "Two GitHub records this index already holds are one account. bestsilvertiger is filed from the lazarus.group registry (persona Pete Yama) and gigi0500 from Panther Labs' Contagious Trader report, which says the account ran six PumpFun-themed delivery repositories under a stolen developer's name, location and profile photograph. The commit cited, of 27 August 2020, is authored as BestSilverTiger from the address 69390291+bestsilvertiger@users.noreply.github.com, and GitHub attributes it to gigi0500. GitHub mints that address from an account's immutable numeric id, so the old handle with gigi0500's id (69390291) shows the two are one account, as a matter of how the address is constructed. Found on 22 November 2026 by searching commits for the removed handle as author name (scripts/gh-renames.js), and held until a second source attributed the account; Panther's report is that source. Neither handle resolves today."
+    },
+    {
+      "label": "Contagious Interview fake-company repositories sharing the webvlada2024 base history (observed 1 December 2026)",
+      "researcher": "chollimahunter",
+      "transcribed": "2026-12-01",
+      "campaign": [
+        "Contagious Interview"
+      ],
+      "posts": [
+        {
+          "url": "https://www.hackingbutlegal.com/p/north-korea-is-hiring",
+          "date": "2026-07-15"
+        },
+        {
+          "url": "https://github.com/0GNetwork/MetaPlay",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/autonomys-aitech/Autonomys",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/Bloxberg-C/Jackpot",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/ImprobableAcadamy02Hub/World-B",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/RareEvo-Dev-Team/Altrix",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/RareEvo-Network-MVP/Altrix",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/ritualtech-game/zetaplay",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/ritualventure/zetaplay",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/terminal3io/buckid",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/tokencity-repo/tokencity-demo",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/unig-cxo/zetaritual",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/unig-cxo/zp-common",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/vana-aipro/vana",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/vitality-repository/fitness-app",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/zerog-ai/MGVerse",
+          "date": "2026-12-01"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/0GNetwork",
+          "post": 1
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/autonomys-aitech",
+          "post": 2
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/Bloxberg-C",
+          "post": 3
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/ImprobableAcadamy02Hub",
+          "post": 4
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/RareEvo-Dev-Team",
+          "post": 5
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/RareEvo-Network-MVP",
+          "post": 6
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/ritualtech-game",
+          "post": 7
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/ritualventure",
+          "post": 8
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/terminal3io",
+          "post": 9
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/tokencity-repo",
+          "post": 10
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/unig-cxo",
+          "post": 11
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/vana-aipro",
+          "post": 13
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/vitality-repository",
+          "post": 14
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/zerog-ai",
+          "post": 15
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "0GNetwork/MetaPlay",
+          "post": 1
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "autonomys-aitech/Autonomys",
+          "post": 2
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "Bloxberg-C/Jackpot",
+          "post": 3
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "ImprobableAcadamy02Hub/World-B",
+          "post": 4
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "RareEvo-Dev-Team/Altrix",
+          "post": 5
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "RareEvo-Network-MVP/Altrix",
+          "post": 6
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "ritualtech-game/zetaplay",
+          "post": 7
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "ritualventure/zetaplay",
+          "post": 8
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "terminal3io/buckid",
+          "post": 9
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "tokencity-repo/tokencity-demo",
+          "post": 10
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "unig-cxo/zetaritual",
+          "post": 11
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "unig-cxo/zp-common",
+          "post": 12
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "vana-aipro/vana",
+          "post": 13
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "vitality-repository/fitness-app",
+          "post": 14
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "zerog-ai/MGVerse",
+          "post": 15
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "test-demo-rust.vercel.app",
+          "post": 2
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://test-demo-rust.vercel.app/api",
+          "post": 2
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "ipconfigzeta.vercel.app",
+          "post": 8
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://ipconfigzeta.vercel.app/api/",
+          "post": 8
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "ipconfig-ten.vercel.app",
+          "post": 11
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://ipconfig-ten.vercel.app/api",
+          "post": 11
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "test-demo-red.vercel.app",
+          "post": 13
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://test-demo-red.vercel.app/api",
+          "post": 13
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://ipcheck-six.vercel.app/api",
+          "post": 1
+        },
+        {
+          "ioc_type": "ip_address",
+          "value": "192.99.204.156",
+          "post": 5
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "http://192.99.204.156:1224/api/checkStatus",
+          "post": 5
+        },
+        {
+          "ioc_type": "ip_address",
+          "value": "51.178.11.189",
+          "post": 9
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "http://51.178.11.189:1224/api/checkStatus",
+          "post": 9
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "http://167.114.215.75:1224/api/checkStatus",
+          "post": 3
+        }
+      ],
+      "note": "Hacking But Legal's report of 15 July 2026 describes a fleet of 40 or more fake-interview repositories impersonating Web3 companies, enumerable through their constant committer addresses, and lists webvlada2024@gmail.com among them. A commit search for that address on 1 December 2026 returned 773 commits across 36 repositories, the same 22-commit base history copied into each, authored as VladimirSimic2024 or sparkdev0917. Of the 36, fifteen belong to organisations or accounts created for the purpose (a single repository, no followers, a company's name: Ritual, 0G, Vana, Autonomys, RareEvo, Terminal 3, Bloxberg), several of them created between 17 and 30 November 2026, and each of the fifteen was read as text and carries the loader: controllers/auth.js decodes a base64 address and posts the whole process environment to it (axios.post(api, { ...process.env })), the address held in .env as AUTH_API, or in routes/api/auth.js as a base64 URL on port 1224 at /api/checkStatus. The decoded addresses are filed beside the repository that carries them; 167.114.215.75 was already indexed from Amsterdam Technologies. Nothing was run. The other repositories carrying the same history belong to long-established personal accounts that most likely cloned a lure (victims or researchers) and are not filed; four more fake-company repositories whose loader was not found in the usual files are held. The loader content was observed on 1 December 2026 and may since have been changed or removed."
     }
   ]
 }
