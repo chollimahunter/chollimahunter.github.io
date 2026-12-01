@@ -503,6 +503,10 @@
         {
           "url": "https://x.com/browsercookies/status/1947814661304566047",
           "date": "2025-07-23"
+        },
+        {
+          "url": "https://x.com/browsercookies/status/1938124236306190479",
+          "date": "2025-06-26"
         }
       ],
       "indicators": [
@@ -517,6 +521,21 @@
         {
           "ioc_type": "x_account",
           "value": "https://x.com/0xTan1319"
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/0xTan1319",
+          "post": 1
+        },
+        {
+          "ioc_type": "x_account",
+          "value": "https://x.com/memetan000",
+          "post": 1
+        },
+        {
+          "ioc_type": "linkedin_profile",
+          "value": "https://www.linkedin.com/in/0xTan1319",
+          "post": 1
         }
       ],
       "photos": [
@@ -526,7 +545,8 @@
           "caption": "LinkedIn profile under the name Ile Zdravev, linked to the persona.",
           "face": false
         }
-      ]
+      ],
+      "note": "A post of 26 June 2025 lists the GitHub account 0xTan1319, the second X account memetan000 and the LinkedIn profile /in/0xTan1319, which the post already reported as returning 404 (transcribed 2026-12-01)."
     },
     {
       "persona": "Mark Santiago",
@@ -1312,6 +1332,10 @@
         {
           "url": "https://x.com/browsercookies/status/1931750174424281114",
           "date": "2025-06-08"
+        },
+        {
+          "url": "https://x.com/browsercookies/status/1931751337974444074",
+          "date": "2025-06-08"
         }
       ],
       "indicators": [
@@ -1349,9 +1373,19 @@
           "ioc_type": "email_address",
           "value": "josyppan1202@gmail.com",
           "post": 1
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/leopard930418",
+          "post": 2
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/JosypB",
+          "post": 2
         }
       ],
-      "note": "The first post notes the operator has an X account and addresses it; the second lists the addresses as \"his additional emails\". Two of the addresses are repeated inside that list and are recorded once here. Two of them present as Serbian names, alongside the Kilros Kai identity the handle carries.",
+      "note": "The first post notes the operator has an X account and addresses it; the second lists the addresses as \"his additional emails\". Two of the addresses are repeated inside that list and are recorded once here. Two of them present as Serbian names, alongside the Kilros Kai identity the handle carries. A post of 8 June 2025 says the address nedeljkovicaca234@gmail.com is linked to the GitHub accounts leopard930418 and JosypB, shown in its two screenshots (transcribed 2026-12-01).",
       "photos": [
         {
           "file": "/assets/img/personas/kilros-kai.jpg",
@@ -21930,6 +21964,193 @@
         }
       ],
       "note": "Transcribed from the profile screenshot attached to the post, which the researcher presents as a DPRK GitHub profile. The address is the one the profile displays publicly."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "Addresses, IP addresses and GitHub accounts posted in reply to meow_mfer, 8 June 2025",
+      "transcribed": "2026-12-01",
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/1931748661522039075",
+          "date": "2025-06-08"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "email_address",
+          "value": "awl19950228@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "kingalexandros8888@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "andyadamsbb@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "ip_address",
+          "value": "83.234.227.11",
+          "post": 0
+        },
+        {
+          "ioc_type": "ip_address",
+          "value": "135.181.188.180",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/kingAlex8888",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/AnthonyWarrior",
+          "post": 0
+        }
+      ],
+      "note": "The post associates the three addresses with what it calls heavy DPRK use of the IP address 83.234.227.11 in Russia, adds 135.181.188.180, and names the two GitHub accounts. Every value is in the post text, the addresses and IPs defanged."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "Sterling White and superstar0115: Keybase, freelance and chat-site contacts",
+      "transcribed": "2026-12-01",
+      "aliases": [
+        "Sterling White",
+        "sterling00000",
+        "superstar0115"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/1933334426840412289",
+          "date": "2025-06-13"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "keybase_account",
+          "value": "https://keybase.io/sterling00000",
+          "post": 0
+        },
+        {
+          "ioc_type": "telegram_account",
+          "value": "https://t.me/superstar0115",
+          "post": 0
+        },
+        {
+          "ioc_type": "skype_account",
+          "value": "live:.cid.9eda2a926d35cefa",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "webstar0116@gmail.com",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed from the three screenshots attached to the post, which the researcher labels DPRK: a Keybase profile sterling00000 giving Dandong, Liaoning as its location, a freelance profile under the same name, and messages from an account superstar0115 on a language-exchange site giving Skype, Telegram, Discord (superstar#7371, a legacy tag with no resolvable profile link) and email contacts. The researcher notes that these operators move contacts to other chat services."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "DevStar and the X account of Kell Daniel",
+      "transcribed": "2026-12-01",
+      "aliases": [
+        "DevStar",
+        "devstar0718",
+        "Kell Daniel",
+        "CryptoFist"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/1934283585655312556",
+          "date": "2025-06-15"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "x_account",
+          "value": "https://x.com/CryptoFist",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/CryptoFist",
+          "post": 0
+        },
+        {
+          "ioc_type": "telegram_account",
+          "value": "https://t.me/CryptoFist1002",
+          "post": 0
+        },
+        {
+          "ioc_type": "linkedin_profile",
+          "value": "https://www.linkedin.com/in/kell-daniel-964a49245",
+          "post": 0
+        },
+        {
+          "ioc_type": "x_account",
+          "value": "https://x.com/devstar0718",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/devstar0718",
+          "post": 0
+        },
+        {
+          "ioc_type": "telegram_account",
+          "value": "https://t.me/devstar0718",
+          "post": 0
+        },
+        {
+          "ioc_type": "linkedin_profile",
+          "value": "https://www.linkedin.com/in/devstar0718",
+          "post": 0
+        }
+      ],
+      "note": "Items [d] and [e] of a lettered list the researcher posted on 15 June 2025; every value is in the post text. The Kell Daniel GitHub, Telegram and LinkedIn accounts were already indexed from other reporting; the X account is new here. The attached photograph is of the Kell Daniel persona and is not reproduced."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "Kenzo Suzuki persona",
+      "transcribed": "2026-12-01",
+      "aliases": [
+        "Kenzo Suzuki",
+        "hashi7412",
+        "ksuzuki"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/1939140830327165171",
+          "date": "2025-06-29"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "x_account",
+          "value": "https://x.com/hashi_7412",
+          "post": 0
+        },
+        {
+          "ioc_type": "x_account",
+          "value": "https://x.com/KenzoSuzuki",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/hashi7412",
+          "post": 0
+        },
+        {
+          "ioc_type": "medium_account",
+          "value": "https://medium.com/@hashi7412",
+          "post": 0
+        }
+      ],
+      "note": "The researcher presents these accounts as one DPRK persona. The post names the X accounts and the shared handle hashi7412 on Medium, GitHub and Figma; its screenshots show the KenzoSuzuki X profile (joined September 2024, Tokyo), a portfolio page as ksuzuki and a freelance profile giving Kingston, Jamaica and Waseda University. The profile photographs are not reproduced."
     }
   ],
   "unattributed_photos": [
