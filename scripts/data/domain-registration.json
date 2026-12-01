@@ -1,6 +1,6 @@
 {
   "_comment": "When each registrable domain indicator was registered, from the registry's RDAP record. Written by scripts/enrich-domains.js; read at build time by src/_data/iocIndex.js. Subdomains are never looked up, and a domain with no entry was not looked up.",
-  "checked": "2026-11-24",
+  "checked": "2026-12-01",
   "domains": {
     "67sixcebeh.surf": {
       "registered": true,
@@ -409,6 +409,17 @@
       ],
       "checked": "2026-10-05"
     },
+    "blocktestingto.com": {
+      "registered": true,
+      "created": "2026-10-13",
+      "expires": "2027-10-13",
+      "updated": "2026-10-13",
+      "registrar": "Realtime Register B.V.",
+      "status": [
+        "client transfer prohibited"
+      ],
+      "checked": "2026-12-01"
+    },
     "bloodboundcitadel.top": {
       "registered": true,
       "created": "2026-06-17",
@@ -736,6 +747,10 @@
     "cryptopriceoffer.com": {
       "registered": false,
       "checked": "2026-11-23"
+    },
+    "cryptosnowprince.com": {
+      "registered": false,
+      "checked": "2026-12-01"
     },
     "daedong.or.kr": {
       "registered": false,
@@ -1915,6 +1930,17 @@
         "client transfer prohibited"
       ],
       "checked": "2026-11-15"
+    },
+    "metabest.tech": {
+      "registered": true,
+      "created": "2023-10-23",
+      "expires": "2027-10-23",
+      "updated": "2026-10-25",
+      "registrar": "HOSTINGER operations, UAB",
+      "status": [
+        "client transfer prohibited"
+      ],
+      "checked": "2026-12-01"
     },
     "microso1t.com": {
       "registered": true,

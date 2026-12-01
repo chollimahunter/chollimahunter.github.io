@@ -1,6 +1,6 @@
 {
   "_comment": "What kind of network each IP-address indicator sits on. See docs/ip-network-types.md for how these were obtained and what each field is allowed to claim. Read at build time by src/_data/iocIndex.js; nothing here is synthesized, and an address with no entry renders with no network block at all.",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "addresses": {
     "1.0.0.37": {
       "kind": "datacenter",
@@ -62852,6 +62852,21 @@
       "checked": "2026-10-26",
       "looked_up_at": "ip-api.com"
     },
+    "95.135.181.84": {
+      "kind": "fixed-line",
+      "provider": null,
+      "country": "FR",
+      "country_name": "France",
+      "isp": "12651980 Canada Inc.",
+      "org": "Company 693e8dcaCng4A9uG",
+      "asn": "AS399486 12651980 CANADA INC.",
+      "as_name": "VIRTUO",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
+      "looked_up_at": "ip-api.com"
+    },
     "95.135.181.151": {
       "kind": "fixed-line",
       "provider": null,
@@ -115110,6 +115125,21 @@
       "proxy": false,
       "mobile": false,
       "checked": "2026-11-12",
+      "looked_up_at": "ip-api.com"
+    },
+    "165.140.86.106": {
+      "kind": "fixed-line",
+      "provider": null,
+      "country": "US",
+      "country_name": "United States",
+      "isp": "Tier.Net Technologies LLC",
+      "org": null,
+      "asn": "AS397423 Tier.Net Technologies LLC",
+      "as_name": "TIER-NET",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
       "looked_up_at": "ip-api.com"
     },
     "165.140.86.154": {
