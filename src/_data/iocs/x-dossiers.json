@@ -162,6 +162,14 @@
     "cbcfifthestate": {
       "publisher": "CBC News (the fifth estate)",
       "account": "https://www.cbc.ca/fifth"
+    },
+    "pcaversaccio": {
+      "publisher": "pcaversaccio (HackMD)",
+      "account": "https://hackmd.io/@pcaversaccio"
+    },
+    "hackingbutlegal": {
+      "publisher": "Hacking But Legal (Jackie Singh)",
+      "account": "https://www.hackingbutlegal.com/"
     }
   },
   "dossiers": [
@@ -12695,6 +12703,95 @@
         }
       ],
       "note": "CBC News describes Aku Alatao as a suspected North Korean operative working under a false Canadian identity, presenting himself as founder and CEO of Neiluno Software, a company registered in Ontario in April 2025 at a Toronto address where neither he nor the company could be found. The report names the GitHub account alleycat1 as his and credits images to the company website neiluno.io. The fifth estate posed as an employer and hired the persona, who asked to be paid in cryptocurrency, supplied an Ontario driver's licence the broadcaster determined to be fake, and later gave a delivery address in Indonesia. The report says a client listed on the company website was linked by cryptocurrency investigators to the Radiant Capital theft. A researcher post filed separately here names alleycat1 and Moonwizard000 as confirmed DPRK and describes a backdoor in the Neiluno-Software repository Global-Football-Games-Monitor. People the report names who may be unwitting, including an employee listed on the company website, are not recorded."
+    },
+    {
+      "persona": "Nick L. Franklin",
+      "researcher": "tanuki42",
+      "campaign": [
+        "DPRK (cluster unattributed)"
+      ],
+      "transcribed": "2026-12-01",
+      "aliases": [
+        "Nick Franklin",
+        "John"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/tanuki42_/status/1905003045433290940",
+          "date": "2025-03-26"
+        },
+        {
+          "url": "https://x.com/tanuki42_/status/1905003050030309796",
+          "date": "2025-03-26"
+        },
+        {
+          "url": "https://x.com/tanuki42_/status/1905003053633400848",
+          "date": "2025-03-26"
+        },
+        {
+          "url": "https://x.com/tanuki42_/status/1905003057093431479",
+          "date": "2025-03-26"
+        },
+        {
+          "url": "https://x.com/tanuki42_/status/1905256379306119557",
+          "date": "2025-03-27"
+        },
+        {
+          "url": "https://x.com/tanuki42_/status/1905256574773321913",
+          "date": "2025-03-27"
+        },
+        {
+          "url": "https://x.com/tanuki42_/status/1905192443680522519",
+          "date": "2025-03-27"
+        },
+        {
+          "url": "https://x.com/tanuki42_/status/1905538923897422039",
+          "date": "2025-03-28"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "x_account",
+          "value": "https://x.com/0xNickLFranklin",
+          "post": 0
+        },
+        {
+          "ioc_type": "domain",
+          "value": "nickfranklin.site",
+          "post": 0
+        },
+        {
+          "ioc_type": "telegram_account",
+          "value": "https://t.me/nick_security",
+          "post": 1
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0xECe8eBB0F1c31bE085C1Dd899299f01c0aEC95A1",
+          "post": 2
+        },
+        {
+          "ioc_type": "smart_contract_address",
+          "value": "0xcCfE10Cbc381dD6752fA34253a17e7e7c0cf7951",
+          "post": 3
+        },
+        {
+          "ioc_type": "domain",
+          "value": "aqualoan.io",
+          "post": 4
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x5F46259b980e6921656E8dCB46EF9281A401ed69",
+          "post": 5
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0xF37Ee3F6a66F2a7c3421316A68F6e54233aE3A97",
+          "post": 5
+        }
+      ],
+      "note": "A persona presenting as a blockchain security engineer, which the researcher, working with tayvano, assesses as a DPRK operative after it sent 1inch's Anton Bukov a suspicious file (the 1inch-analysis.app trojan analysed by pcaversaccio). The X profile in the first post's screenshot links nickfranklin.site. The thread reports that the persona's first Telegram account (id 6513796713, registered October 2023) was banned in October 2024 and that the persona then rejoined its community channel t.me/nick_security from a second account (id 7059003641, registered May 2024, later renamed \"John\"). On 30 August 2024 the first account posted 0xECe8eBB0F1c31bE085C1Dd899299f01c0aEC95A1 to a Sepolia faucet group; the researchers found that address listed as a signer of the test multisig 0xcCfE10Cbc381dD6752fA34253a17e7e7c0cf7951 (BSC and Arbitrum) in tayvano's notes on the Radiant Capital hack. The address and its Telegram id were read from the screenshots. The persona contributed to the Aqua liquidity protocol (aqualoan.io), which the researcher reports pulled about $800k of liquidity and deleted its GitHub after the thread; the two BSC addresses are the ones the researcher gives as the protocol's accounts to follow the funds. The X and Telegram accounts were deleted on 28 March 2025."
     }
   ],
   "unattributed": [
@@ -22232,6 +22329,205 @@
         }
       ],
       "note": "Transcribed from the CV screenshot attached to the post, which the researcher marks as DPRK and notes uses a Gmail inbox link in place of an email address. The CV gives Lublin, Poland as its location and Philippine employers. It also prints a Serbian-prefixed telephone number with too many digits to be valid and a Discord invite link; neither is recorded."
+    },
+    {
+      "researcher": "pcaversaccio",
+      "label": "1inch-analysis.app: macOS trojan sent by the Nick L. Franklin persona",
+      "campaign": [
+        "Lazarus Group"
+      ],
+      "transcribed": "2026-12-01",
+      "posts": [
+        {
+          "url": "https://hackmd.io/@pcaversaccio/1inch-analysis-app-a-dprk-trojan-horse",
+          "date": "2025-03-27"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "file_hash",
+          "value": "f67ae16fa55346f5f0114ec7471c63a9",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "9d116e406f081c0fc6b1cf2c5f1a993ce2981032",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "c6777d3fee8540002b9cf4c1df8b809fd5c316b7ff7805d3f41bd7de73147f0d",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "bacc6033221e91e5f14585574e8aabc0",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "563a67f8bb12f1bce73b550b0d89ea647830528d",
+          "post": 0
+        },
+        {
+          "ioc_type": "file_hash",
+          "value": "ee42e36fc2a430e6b254fd7d6c98929df753bf4b3d10e5edf8bb322bcda399f7",
+          "post": 0
+        },
+        {
+          "ioc_type": "domain",
+          "value": "shelfai.io",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://shelfai.io/api/config",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://shelfai.io/api/img/1inch-analysis.pdf",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://shelfai.io/api/img/fdsafdsafdsafdsfds",
+          "post": 0
+        }
+      ],
+      "note": "Analysis of the macOS application bundle 1inch-analysis.app, which the write-up says targeted Anton Bukov of 1inch and was sent by the fake security researcher Nick L. Franklin, attributed with high confidence to the AppleJeus / Citrine Sleet / UNC4736 team. The digests are MD5, SHA-1 and SHA-256 of 1inch-analysis.app.zip and of its main.jsbundle, in that order. The bundle fetches https://shelfai.io/api/config, evaluates the response, and downloads and opens the files it names; the two api/img paths are the ones the analysis recorded. The payloads had been removed before the analysis. Filed by hand: the scraper reads this source but its malicious-context gate does not reach the hash table, which sits under a directory listing."
+    },
+    {
+      "researcher": "hackingbutlegal",
+      "label": "Ritual / MetaPlay fake-interview repository fleet: operator organisations, Vercel loaders, C2",
+      "campaign": [
+        "Contagious Interview"
+      ],
+      "transcribed": "2026-12-01",
+      "posts": [
+        {
+          "url": "https://www.hackingbutlegal.com/p/north-korea-is-hiring",
+          "date": "2026-07-15"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/RitualProg",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/RitualGame",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/Bluwhale-Games",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/ritualPlay-Net",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/0G-Labs-IO",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "RitualProg/MetaPlay",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "RitualGame/MetaPlay",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "Bluwhale-Games/DeepWhale",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "ritualPlay-Net/RitualPlay",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "0G-Labs-IO/MGVerse",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "bitbucket.org/0g_labs/rollplay-i",
+          "post": 0
+        },
+        {
+          "ioc_type": "domain",
+          "value": "ritualhub.net",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "gamboracle.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "apiformeta.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "ip-testcheck.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "project-mjecx.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "oracle-reg-check.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "ip-checking-notification-pic.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://gamboracle.vercel.app/api",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://apiformeta.vercel.app/api",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://ip-testcheck.vercel.app/api",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://project-mjecx.vercel.app/api",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "http://51.178.11.181:1224/api/checkStatus",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed from the indicator appendix of a first-hand account of a fake job approach impersonating Ritual, in which the author's business partner was asked to clone and run a trojanized fork. The scraper filed the post's addresses, IP addresses and loader hash but not its repositories, Vercel loaders or lookalike domain, which the appendix writes without a scheme. The five GitHub owners are the attacker-controlled organisations the post names (0G-Labs-IO impersonates 0G Labs, ritualPlay-Net, RitualProg and RitualGame impersonate Ritual, Bluwhale-Games impersonates Bluwhale); the repositories share base commit dab886d and the committer coinstar@gmail.com across a fleet of 40+ repositories. The Vercel hosts are stage-1 loaders (gamboracle and ipcheck-six first, then apiformeta, ip-testcheck and project-mjecx live on 12 July 2026, plus the stagers oracle-reg-check and ip-checking-notification-pic); stage 2 is port 1224 at /api/checkStatus. The post gives the same-actor tell as the config.js secrets Espsoft123# (MySQL password) and ly27lg35kci85tvgvl0zgbod4 (JWT secret), byte-identical across copies, the campaign ID env070722 and the base64 tag Y3Jhc2ggdGhlIGJhZCBndXlz. Not recorded: the reverse-DNS names the post marks as camouflage that belong to others (scimedopenpublisher.info, stayinsunshine.com, wanderingboxbar.com), and loader project names given without a full host. The recruiter the post names is held for review."
     }
   ],
   "unattributed_photos": [
