@@ -158,6 +158,10 @@
     "reversinglabs": {
       "publisher": "ReversingLabs",
       "account": "https://www.reversinglabs.com/blog/"
+    },
+    "cbcfifthestate": {
+      "publisher": "CBC News (the fifth estate)",
+      "account": "https://www.cbc.ca/fifth"
     }
   },
   "dossiers": [
@@ -12624,6 +12628,39 @@
       "unextracted": [
         "The HackerRank profile in the name James Delay: the post gives no profile address."
       ]
+    },
+    {
+      "persona": "Aku Alatao",
+      "researcher": "cbcfifthestate",
+      "transcribed": "2026-12-01",
+      "aliases": [
+        "alleycat1",
+        "Neiluno Software"
+      ],
+      "posts": [
+        {
+          "url": "https://www.cbc.ca/news/canada/suspected-north-korean-operative-software-company-9.7437137",
+          "date": "2026-11-27"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/alleycat1",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/Neiluno-Software",
+          "post": 0
+        },
+        {
+          "ioc_type": "domain",
+          "value": "neiluno.io",
+          "post": 0
+        }
+      ],
+      "note": "CBC News describes Aku Alatao as a suspected North Korean operative working under a false Canadian identity, presenting himself as founder and CEO of Neiluno Software, a company registered in Ontario in April 2025 at a Toronto address where neither he nor the company could be found. The report names the GitHub account alleycat1 as his and credits images to the company website neiluno.io. The fifth estate posed as an employer and hired the persona, who asked to be paid in cryptocurrency, supplied an Ontario driver's licence the broadcaster determined to be fake, and later gave a delivery address in Indonesia. The report says a client listed on the company website was linked by cryptocurrency investigators to the Radiant Capital theft. A researcher post filed separately here names alleycat1 and Moonwizard000 as confirmed DPRK and describes a backdoor in the Neiluno-Software repository Global-Football-Games-Monitor. People the report names who may be unwitting, including an employee listed on the company website, are not recorded."
     }
   ],
   "unattributed": [
@@ -21930,6 +21967,28 @@
         }
       ],
       "note": "Transcribed from the profile screenshot attached to the post, which the researcher presents as a DPRK GitHub profile. The address is the one the profile displays publicly."
+    },
+    {
+      "researcher": "cbcfifthestate",
+      "label": "GitHub account credited for a photograph taken inside North Korea",
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "transcribed": "2026-12-01",
+      "posts": [
+        {
+          "url": "https://www.cbc.ca/news/canada/suspected-north-korean-operative-software-company-9.7437137",
+          "date": "2026-11-27"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/Devops920719",
+          "post": 0
+        }
+      ],
+      "note": "CBC News credits a photograph to this GitHub account and describes the account as linked to a suspected North Korean IT worker; the photograph's metadata, according to the report, indicates it was taken inside North Korea. The report found it while scanning GitHub accounts after a tip about a public cache of passports, resumes and working documents used by North Korean IT workers."
     }
   ],
   "unattributed_photos": [
