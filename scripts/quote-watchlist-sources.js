@@ -68,18 +68,22 @@ async function main() {
   const misses = [];
   let added = 0;
 
+  // Citations, not URLs: a page cited by many entries is read once, but only
+  // the citations that lack a quote (or all, with --refresh) are rewritten.
   const wanted = new Set();
+  const urls = new Set();
   for (const entry of entries) {
     for (const source of entry.sources || []) {
       if (!source.url || (source.quote && !refresh)) continue;
       let host = "";
       try { host = new URL(source.url).hostname; } catch { continue; }
       if (EXPLORERS.test(host)) continue;
-      wanted.add(source.url);
+      wanted.add(source);
+      urls.add(source.url);
     }
   }
 
-  for (const url of wanted) {
+  for (const url of urls) {
     try {
       const page = await fetchPage(url);
       pages.set(url, page && page.body ? readPage(page, url).text : null);
@@ -91,7 +95,7 @@ async function main() {
 
   for (const entry of entries) {
     for (const source of entry.sources || []) {
-      if (!wanted.has(source.url)) continue;
+      if (!wanted.has(source)) continue;
       const text = pages.get(source.url);
       if (!text) continue;
       const quote = quoteAround(text, entry.value);
@@ -105,7 +109,7 @@ async function main() {
   }
 
   writeFileAtomic(FILE, JSON.stringify(entries, null, 2) + "\n");
-  console.log(`${wanted.size} pages read, ${added} quotes written, ${misses.length} citations where the page does not print the value`);
+  console.log(`${urls.size} pages read, ${added} quotes written, ${misses.length} citations where the page does not print the value`);
   for (const line of misses) console.log(`  not printed: ${line}`);
 }
 
