@@ -53402,6 +53402,21 @@
       "checked": "2026-09-21",
       "looked_up_at": "ip-api.com"
     },
+    "83.234.227.11": {
+      "kind": "fixed-line",
+      "provider": null,
+      "country": "RU",
+      "country_name": "Russia",
+      "isp": "Joint Stock Company TransTeleCom",
+      "org": "Skyfreight",
+      "asn": "AS20485 Joint Stock Company TransTeleCom",
+      "as_name": "TRANSTELECOM",
+      "hosting": false,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
+      "looked_up_at": "ip-api.com"
+    },
     "83.234.227.20": {
       "kind": "fixed-line",
       "provider": null,
@@ -96660,6 +96675,21 @@
       "proxy": false,
       "mobile": false,
       "checked": "2026-09-21",
+      "looked_up_at": "ip-api.com"
+    },
+    "135.181.188.180": {
+      "kind": "datacenter",
+      "provider": null,
+      "country": "FI",
+      "country_name": "Finland",
+      "isp": "Hetzner Online GmbH",
+      "org": "Powervps Limited",
+      "asn": "AS24940 Hetzner Online GmbH",
+      "as_name": "HETZNER-AS",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
       "looked_up_at": "ip-api.com"
     },
     "135.181.193.241": {
