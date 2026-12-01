@@ -14387,6 +14387,21 @@
       "checked": "2026-09-21",
       "looked_up_at": "ip-api.com"
     },
+    "27.102.137.144": {
+      "kind": "datacenter",
+      "provider": null,
+      "country": "KR",
+      "country_name": "South Korea",
+      "isp": "Daou Technology",
+      "org": "Daou",
+      "asn": "AS45996 DAOU TECHNOLOGY",
+      "as_name": "DAOU-AS-KR",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
+      "looked_up_at": "ip-api.com"
+    },
     "27.102.137.150": {
       "kind": "datacenter",
       "provider": null,
@@ -25770,6 +25785,21 @@
       "proxy": false,
       "mobile": false,
       "checked": "2026-10-26",
+      "looked_up_at": "ip-api.com"
+    },
+    "41.216.188.11": {
+      "kind": "datacenter",
+      "provider": null,
+      "country": "DE",
+      "country_name": "Germany",
+      "isp": "Web",
+      "org": null,
+      "asn": "AS30823 aurologic GmbH",
+      "as_name": "AUROLOGIC",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
       "looked_up_at": "ip-api.com"
     },
     "41.220.114.154": {
@@ -81782,6 +81812,36 @@
       "checked": "2026-09-21",
       "looked_up_at": "ip-api.com"
     },
+    "104.234.94.197": {
+      "kind": "datacenter",
+      "provider": null,
+      "country": "US",
+      "country_name": "United States",
+      "isp": "OVH SAS",
+      "org": null,
+      "asn": "AS16276 OVH SAS",
+      "as_name": "OVH",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
+      "looked_up_at": "ip-api.com"
+    },
+    "104.234.94.198": {
+      "kind": "datacenter",
+      "provider": null,
+      "country": "US",
+      "country_name": "United States",
+      "isp": "OVH SAS",
+      "org": null,
+      "asn": "AS16276 OVH SAS",
+      "as_name": "OVH",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
+      "looked_up_at": "ip-api.com"
+    },
     "104.234.140.132": {
       "kind": "proxy",
       "provider": null,
@@ -82215,6 +82275,21 @@
       "proxy": false,
       "mobile": false,
       "checked": "2026-09-21",
+      "looked_up_at": "ip-api.com"
+    },
+    "104.253.175.177": {
+      "kind": "datacenter",
+      "provider": null,
+      "country": "US",
+      "country_name": "United States",
+      "isp": "Digital LLC",
+      "org": "EGIHosting",
+      "asn": "AS211273 Cloud Software - FZCO",
+      "as_name": "csoft",
+      "hosting": true,
+      "proxy": false,
+      "mobile": false,
+      "checked": "2026-12-01",
       "looked_up_at": "ip-api.com"
     },
     "104.253.201.228": {
