@@ -15357,6 +15357,176 @@
       "campaign": [
         "EtherHiding"
       ]
+    },
+    {
+      "url": "https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean",
+      "publisher": "U.S. Department of Justice",
+      "campaign": [
+        "APT38"
+      ]
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429925",
+      "publisher": "wezard4u",
+      "campaign": [
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://asec.ahnlab.com/ko/96683/",
+      "publisher": "AhnLab ASEC",
+      "campaign": [
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://www.silentpush.com/blog/nk-construction/",
+      "publisher": "Silent Push",
+      "campaign": [
+        "IT Worker Fraud"
+      ]
+    },
+    {
+      "url": "https://asec.ahnlab.com/en/96684",
+      "publisher": "AhnLab ASEC",
+      "campaign": [
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
+      "publisher": "Cisco Talos",
+      "campaign": [
+        "DPRK (cluster unattributed)"
+      ]
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429923",
+      "publisher": "wezard4u",
+      "campaign": [
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://radar.securityalliance.org/seal-weekly-stats-11-17-2026",
+      "publisher": "Security Alliance",
+      "campaign": [
+        "APT38",
+        "Contagious Interview"
+      ]
+    },
+    {
+      "url": "https://asec.ahnlab.com/en/96569",
+      "publisher": "AhnLab ASEC",
+      "campaign": [
+        "Lazarus Group",
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://asec.ahnlab.com/ko/96568/",
+      "publisher": "AhnLab ASEC",
+      "campaign": [
+        "Lazarus Group",
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://vulone.com/blog/inside-a-setup-panel-linked-to-suspected-kimsuky-phishing-infrastructure",
+      "publisher": "Vulone",
+      "campaign": [
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429930",
+      "publisher": "wezard4u",
+      "campaign": [
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+      "publisher": "StepSecurity",
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ]
+    },
+    {
+      "url": "https://opensourcemalware.com/blog/how-a-fake-job-interview-led-to-the-6-34-billion-binance-theft",
+      "publisher": "Open Source Malware",
+      "campaign": [
+        "APT38",
+        "Contagious Interview"
+      ]
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429929",
+      "publisher": "wezard4u",
+      "campaign": [
+        "Kimsuky"
+      ]
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/polinrider-operator-pushes-hotpatch",
+      "publisher": "Full Check Security",
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ]
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/themeforest-vietnam-macbook-sinkhole",
+      "publisher": "Full Check Security",
+      "campaign": [
+        "Lazarus Group"
+      ]
+    },
+    {
+      "url": "https://jp.security.ntt/insights_resources/tech_blog/waterplum_git_clean_en",
+      "publisher": "NTTSecurity",
+      "campaign": [
+        "Contagious Interview"
+      ]
+    },
+    {
+      "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+      "publisher": "SafeDep",
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ]
+    },
+    {
+      "url": "https://radar.securityalliance.org/seal-weekly-stats-18-24-nov-2026",
+      "publisher": "Security Alliance",
+      "campaign": [
+        "APT38",
+        "Contagious Interview"
+      ]
+    },
+    {
+      "url": "https://www.justice.gov/usao-dc/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-related-north",
+      "publisher": "U.S. Department of Justice",
+      "campaign": [
+        "APT38"
+      ]
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/beavertail-stage4-registrar/",
+      "publisher": "Full Check Security",
+      "campaign": [
+        "Contagious Interview"
+      ]
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/polinrider-stage3-nulstrip/",
+      "publisher": "Full Check Security",
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ]
     }
   ],
   "not_scraped": [
@@ -20855,212 +21025,65 @@
       "reason": "withdrawn",
       "checked": "2026-11-24",
       "notes": "Withdrawn on 2026-11-24 after it had been indexed under DPRK (cluster unattributed). The report attributes the Bisonal activity only to \"one group\", names no country, and never mentions North Korea; its lures and targets are Russian and South Korean defence and government bodies. Bisonal is usually attributed elsewhere to Tonto Team, a China-nexus actor."
-    }
-  ],
-  "discovered": [
-    {
-      "url": "https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean",
-      "publisher": "U.S. Department of Justice (press releases)",
-      "title": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Stolen by North Korean Cyber Actors in Binance Hack",
-      "published": "2026-11-23",
-      "feed": "https://www.justice.gov/news/rss?type=press_release&m=1",
-      "matched_terms": [
-        "North Korean"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://wezard4u.tistory.com/429925",
-      "publisher": "wezard4u (tistory)",
-      "title": "김수키(Kimsuky) 보험증권 으로 위장을 하고 있는 악성코드 분석-보험증권_20260909406108519804.lnk",
-      "published": "2026-11-22",
-      "feed": "https://wezard4u.tistory.com/rss",
-      "matched_terms": [
-        "Kimsuky",
-        "북한",
-        "김수키"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://asec.ahnlab.com/ko/96683/",
-      "publisher": "AhnLab ASEC (Korean)",
-      "title": "2026년 10월 APT 공격 동향 보고서(국내)",
-      "published": "2026-11-20",
-      "feed": "https://asec.ahnlab.com/ko/feed/",
-      "matched_terms": [
-        "Kimsuky"
-      ],
-      "discovered": "2026-11-23"
     },
     {
       "url": "https://x.com/somaxbt/status/2123789228106744232",
       "publisher": "SomaXBT",
-      "title": "Three Weeks After the $6.4B Binance Hack, Where Is the Money Now?",
-      "published": "2026-11-20",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "TraderTraitor"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://www.silentpush.com/blog/nk-construction/",
-      "publisher": "Silent Push",
-      "title": "Silent Push Exposes North Korean Fake Construction Company",
-      "published": "2026-11-19",
-      "feed": "https://www.silentpush.com/feed/",
-      "matched_terms": [
-        "North Korean",
-        "North Koreans"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://asec.ahnlab.com/en/96684",
-      "publisher": "Ahnlab",
-      "title": "October 2026 Threat Trend Report on APT Attacks (South Korea)",
-      "published": "2026-11-19",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "Kimsuky"
-      ],
-      "discovered": "2026-11-23"
+      "reason": "client-side-rendered",
+      "checked": "2026-12-01",
+      "note": "An X post on the movement of the Binance theft proceeds; X is read by hand (docs/x-dossiers.md)."
     },
     {
       "url": "https://www.levelblue.com/resources/research-reports/how-cyberwarfare-is-reshaping-the-connected-world",
       "publisher": "Levelblue",
-      "title": "How Cyberwarfare Is Reshaping the Connected World",
-      "published": "2026-11-19",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "North Korean",
-        "Lazarus",
-        "UNC1069"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
-      "publisher": "Cisco Talos",
-      "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
-      "published": "2026-11-18",
-      "feed": "https://blog.talosintelligence.com/rss/",
-      "matched_terms": [
-        "North Korea"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://wezard4u.tistory.com/429923",
-      "publisher": "wezard4u (tistory)",
-      "title": "김수키(Kimsuky) 한국블록체인협회 사칭 악성코드 분석-[한국블록체인협회] 활동서_작성양식_2026-0731.lnk",
-      "published": "2026-11-18",
-      "feed": "https://wezard4u.tistory.com/rss",
-      "matched_terms": [
-        "Kimsuky",
-        "김수키"
-      ],
-      "discovered": "2026-11-23"
+      "reason": "no-extractable-indicators",
+      "checked": "2026-12-01",
+      "note": "A general research report on cyberwarfare; the landing page names no DPRK activity and carries no indicators (checked 2026-12-01)."
     },
     {
       "url": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/",
       "publisher": "CiscoTalos",
-      "title": "The challenge of defending against bulletproof dead drops on public blockchains",
-      "published": "2026-11-18",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "North Korean",
-        "Lazarus",
-        "Contagious Interview",
-        "InvisibleFerret",
-        "EtherHiding",
-        "UNC5342"
-      ],
-      "discovered": "2026-11-23"
+      "reason": "no-extractable-indicators",
+      "checked": "2026-12-01",
+      "note": "Discusses UNC5342, UAT-12643 and Lazarus use of blockchain dead drops by malware family only; no indicators in the text (checked 2026-12-01)."
     },
     {
       "url": "https://lazarus.day/bsidespy26/",
       "publisher": "lazarusholic",
-      "title": "Tracking the DPRK threat actors for fun and profit",
-      "published": "2026-11-18",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "DPRK",
-        "Lazarus",
-        "Andariel",
-        "Contagious Interview"
-      ],
-      "discovered": "2026-11-23"
+      "reason": "no-extractable-indicators",
+      "checked": "2026-12-01",
+      "note": "A conference slide deck about the tracker; no indicators on the page (checked 2026-12-01)."
     },
     {
       "url": "https://andrewmohawk.com/2026/11/18/an-uninvited-delegation-from-dprk/",
       "publisher": "Privy",
-      "title": "An Uninvited Delegation from DPRK-Inside the Binance Hack",
-      "published": "2026-11-18",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "DPRK"
-      ],
-      "discovered": "2026-11-23"
+      "reason": "no-extractable-indicators",
+      "checked": "2026-12-01",
+      "note": "A narrative of the Binance theft; names no address or other indicator (checked 2026-12-01)."
     },
     {
       "url": "https://asec.ahnlab.com/ko/96578/",
       "publisher": "AhnLab ASEC (Korean)",
-      "title": "2026년 10월 다크웹 위협 행위자 동향 보고서",
-      "published": "2026-11-17",
-      "feed": "https://asec.ahnlab.com/ko/feed/",
-      "matched_terms": [
-        "북한"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://radar.securityalliance.org/seal-weekly-stats-11-17-2026",
-      "publisher": "SecurityAlliance",
-      "title": "SEAL weekly stats: 11-17, Nov. 2026",
-      "published": "2026-11-17",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "DPRK",
-        "Contagious Interview"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://asec.ahnlab.com/en/96569",
-      "publisher": "Ahnlab",
-      "title": "October 2026: Major APT Group Trends",
-      "published": "2026-11-17",
-      "feed": "https://lazarus.day/reports/2026/",
-      "matched_terms": [
-        "lazarus.day"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://asec.ahnlab.com/ko/96568/",
-      "publisher": "AhnLab ASEC (Korean)",
-      "title": "2026년 10월 주요 APT 그룹 동향",
-      "published": "2026-11-16",
-      "feed": "https://asec.ahnlab.com/ko/feed/",
-      "matched_terms": [
-        "Lazarus",
-        "Kimsuky"
-      ],
-      "discovered": "2026-11-23"
+      "reason": "no-extractable-indicators",
+      "checked": "2026-12-01",
+      "note": "Dark web threat-actor report for October 2026; mentions one exchange theft with suspected DPRK links and no indicators (checked 2026-12-01)."
     },
     {
       "url": "https://openattacks.ai/attacks/gtig-midnight-neptune-claude-settings-2026-11/",
       "publisher": "Open Attacks",
-      "title": "Suspected MIDNIGHT NEPTUNE uses SynthID recruiter lures and Claude Code settings to deploy SOMBERMEME",
-      "published": "2026-11-16",
-      "feed": "https://lazarus.day/reports/2026/",
-      "matched_terms": [
-        "lazarus.day"
-      ],
-      "discovered": "2026-11-23"
+      "reason": "no-extractable-indicators",
+      "checked": "2026-12-01",
+      "note": "An aggregator summary of GTIG reporting on MIDNIGHT NEPTUNE; behavioural detail only, no indicators (checked 2026-12-01). Read the GTIG original if it is published."
     },
+    {
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "publisher": "Microsoft Security Blog",
+      "reason": "no-extractable-indicators",
+      "checked": "2026-12-01",
+      "note": "Names Onyx Sleet and Pearl Sleet among several state actors abusing the framework; the indicators it lists are generic to the framework, not tied to DPRK activity (checked 2026-12-01)."
+    }
+  ],
+  "discovered": [
     {
       "url": "https://decodecybercrime.com/business-as-usual-how-an-iranian-hosting-operator-based-in-dubai-continues-to-enable-global-cyberattacks-and-cybercrime/",
       "publisher": "Deep Code",
@@ -21071,176 +21094,6 @@
         "lazarus.day"
       ],
       "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://vulone.com/blog/inside-a-setup-panel-linked-to-suspected-kimsuky-phishing-infrastructure",
-      "publisher": "Vulone",
-      "title": "Inside a setup panel linked to suspected Kimsuky phishing infrastructure",
-      "published": "2026-11-12",
-      "feed": "https://lazarus.day/reports/2026/",
-      "matched_terms": [
-        "Kimsuky"
-      ],
-      "discovered": "2026-11-23"
-    },
-    {
-      "url": "https://wezard4u.tistory.com/429930",
-      "publisher": "wezard4u (tistory)",
-      "title": "김수키(Kimsuky)건강검진 으로 위장한 악성코드-건강검진.lnk",
-      "published": "2026-11-29",
-      "feed": "https://wezard4u.tistory.com/rss",
-      "matched_terms": [
-        "Kimsuky",
-        "김수키"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
-      "publisher": "StepSecurity",
-      "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
-      "published": "2026-11-27",
-      "feed": "https://www.stepsecurity.io/blog/rss.xml",
-      "matched_terms": [
-        "PolinRider"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://opensourcemalware.com/blog/how-a-fake-job-interview-led-to-the-6-34-billion-binance-theft",
-      "publisher": "OpenSourceMalware",
-      "title": "How a Fake Job Interview Led to the $6.34 Billion Binance Theft",
-      "published": "2026-11-26",
-      "feed": "https://opensourcemalware.com/rss.xml",
-      "matched_terms": [
-        "North Korea",
-        "Contagious Interview",
-        "TraderTraitor"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://wezard4u.tistory.com/429929",
-      "publisher": "wezard4u (tistory)",
-      "title": "김수키(Kimsuky) 국세 고지서 파일 위장 악성코드 분석-국세환급금지급통지서.lnk",
-      "published": "2026-11-26",
-      "feed": "https://wezard4u.tistory.com/rss",
-      "matched_terms": [
-        "DPRK",
-        "Kimsuky",
-        "북한",
-        "김수키"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://fullchecksecurity.com/posts/polinrider-operator-pushes-hotpatch",
-      "publisher": "FullCheckSecurity",
-      "title": "The operator sent me their hot-patch: capturing PolinRider's py-clean v3 over a live Socket.IO command",
-      "published": "2026-11-26",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "DPRK",
-        "Contagious Interview",
-        "PolinRider",
-        "NullReceiver",
-        "EtherHiding"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://fullchecksecurity.com/posts/themeforest-vietnam-macbook-sinkhole",
-      "publisher": "FullCheckSecurity",
-      "title": "A MacBook in Vietnam has been beaconing to a Lazarus RAT for 50 hours. I know because I bought the C2.",
-      "published": "2026-11-26",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "Lazarus",
-        "Citrine Sleet",
-        "AppleJeus"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "publisher": "Microsoft Security Blog",
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "published": "2026-11-25",
-      "feed": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "matched_terms": [
-        "Onyx Sleet"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://jp.security.ntt/insights_resources/tech_blog/waterplum_git_clean_en",
-      "publisher": "NTTSecurity",
-      "title": "Attacks abusing Git clean filter by WaterPlum",
-      "published": "2026-11-25",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "lazarus.day"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
-      "publisher": "SafeDep",
-      "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
-      "published": "2026-11-24",
-      "feed": "https://safedep.io/rss.xml",
-      "matched_terms": [
-        "PolinRider"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://radar.securityalliance.org/seal-weekly-stats-18-24-nov-2026",
-      "publisher": "SecurityAlliance",
-      "title": "SEAL weekly stats: 18-24, Nov. 2026",
-      "published": "2026-11-24",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "DPRK",
-        "Contagious Interview",
-        "UNC1069"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://www.justice.gov/usao-dc/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-related-north",
-      "publisher": "USJustice",
-      "title": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Related to North Korean Cyber Actors in Binance Hack",
-      "published": "2026-11-23",
-      "feed": "https://lazarus.day/reports/feed/",
-      "matched_terms": [
-        "North Korean",
-        "Lazarus",
-        "APT38"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://fullchecksecurity.com/posts/beavertail-stage4-registrar/",
-      "publisher": "Full Check Security",
-      "title": "A registrar, a password, and node -e: a BeaverTail stage-4 with PBKDF2 and AES-256-CBC",
-      "published": "2026-11-22",
-      "feed": "https://lazarus.day/reports/2026/",
-      "matched_terms": [
-        "BeaverTail"
-      ],
-      "discovered": "2026-11-30"
-    },
-    {
-      "url": "https://fullchecksecurity.com/posts/polinrider-stage3-nulstrip/",
-      "publisher": "Full Check Security",
-      "title": "nginx eats the NULs: recovering PolinRider stage 3 from a detonation pcap",
-      "published": "2026-11-22",
-      "feed": "https://lazarus.day/reports/2026/",
-      "matched_terms": [
-        "PolinRider"
-      ],
-      "discovered": "2026-11-30"
     }
   ]
 }
