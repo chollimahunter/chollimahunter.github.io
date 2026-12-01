@@ -21082,6 +21082,165 @@
         "Kimsuky"
       ],
       "discovered": "2026-11-23"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429930",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky)건강검진 으로 위장한 악성코드-건강검진.lnk",
+      "published": "2026-11-29",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "김수키"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+      "publisher": "StepSecurity",
+      "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+      "published": "2026-11-27",
+      "feed": "https://www.stepsecurity.io/blog/rss.xml",
+      "matched_terms": [
+        "PolinRider"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://opensourcemalware.com/blog/how-a-fake-job-interview-led-to-the-6-34-billion-binance-theft",
+      "publisher": "OpenSourceMalware",
+      "title": "How a Fake Job Interview Led to the $6.34 Billion Binance Theft",
+      "published": "2026-11-26",
+      "feed": "https://opensourcemalware.com/rss.xml",
+      "matched_terms": [
+        "North Korea",
+        "Contagious Interview",
+        "TraderTraitor"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429929",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 국세 고지서 파일 위장 악성코드 분석-국세환급금지급통지서.lnk",
+      "published": "2026-11-26",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "DPRK",
+        "Kimsuky",
+        "북한",
+        "김수키"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/polinrider-operator-pushes-hotpatch",
+      "publisher": "FullCheckSecurity",
+      "title": "The operator sent me their hot-patch: capturing PolinRider's py-clean v3 over a live Socket.IO command",
+      "published": "2026-11-26",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Contagious Interview",
+        "PolinRider",
+        "NullReceiver",
+        "EtherHiding"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/themeforest-vietnam-macbook-sinkhole",
+      "publisher": "FullCheckSecurity",
+      "title": "A MacBook in Vietnam has been beaconing to a Lazarus RAT for 50 hours. I know because I bought the C2.",
+      "published": "2026-11-26",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "Lazarus",
+        "Citrine Sleet",
+        "AppleJeus"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+      "publisher": "Microsoft Security Blog",
+      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+      "published": "2026-11-25",
+      "feed": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "matched_terms": [
+        "Onyx Sleet"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://jp.security.ntt/insights_resources/tech_blog/waterplum_git_clean_en",
+      "publisher": "NTTSecurity",
+      "title": "Attacks abusing Git clean filter by WaterPlum",
+      "published": "2026-11-25",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "lazarus.day"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+      "publisher": "SafeDep",
+      "title": "PolinRider Moves to Python with an Ethereum Calldata Loader",
+      "published": "2026-11-24",
+      "feed": "https://safedep.io/rss.xml",
+      "matched_terms": [
+        "PolinRider"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://radar.securityalliance.org/seal-weekly-stats-18-24-nov-2026",
+      "publisher": "SecurityAlliance",
+      "title": "SEAL weekly stats: 18-24, Nov. 2026",
+      "published": "2026-11-24",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Contagious Interview",
+        "UNC1069"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://www.justice.gov/usao-dc/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-related-north",
+      "publisher": "USJustice",
+      "title": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Related to North Korean Cyber Actors in Binance Hack",
+      "published": "2026-11-23",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "North Korean",
+        "Lazarus",
+        "APT38"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/beavertail-stage4-registrar/",
+      "publisher": "Full Check Security",
+      "title": "A registrar, a password, and node -e: a BeaverTail stage-4 with PBKDF2 and AES-256-CBC",
+      "published": "2026-11-22",
+      "feed": "https://lazarus.day/reports/2026/",
+      "matched_terms": [
+        "BeaverTail"
+      ],
+      "discovered": "2026-11-30"
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/polinrider-stage3-nulstrip/",
+      "publisher": "Full Check Security",
+      "title": "nginx eats the NULs: recovering PolinRider stage 3 from a detonation pcap",
+      "published": "2026-11-22",
+      "feed": "https://lazarus.day/reports/2026/",
+      "matched_terms": [
+        "PolinRider"
+      ],
+      "discovered": "2026-11-30"
     }
   ]
 }
