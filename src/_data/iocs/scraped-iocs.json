@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T19:59:20Z",
-  "record_count": 13463,
+  "generated_at": "2026-12-01T00:58:40Z",
+  "record_count": 13486,
   "records": [
     {
       "id": "asn-59a43ca6a906",
@@ -35506,7 +35506,7 @@
         "IT Worker Fraud"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2025-08-19",
+      "last_seen": "2026-11-19",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -35523,6 +35523,17 @@
           "section": "CONCLUSION",
           "pulled_at": "2026-09-01",
           "source_sha256": "f9e8337f3f9c37dbcd03a07d418dd688c577cb60998af5218bed6398fb5e6775"
+        },
+        {
+          "url": "https://www.silentpush.com/blog/nk-construction/",
+          "title": "Silent Push Exposes North Korean Fake Construction Company - Silent Push",
+          "publisher": "Silent Push",
+          "published": "2026-11-19",
+          "context": "…and facial distortion before he cut the video feed. A registrant email links the site to DPRK operations; the domain was registered with devtop0109@gmail.com , an address on a publicly reported list of 1,400 emails attributed to North Korean IT workers.…",
+          "context_origin": "text",
+          "section": "Key Findings",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "07ca66ec98b18e3e39127cc2d0b116b2c9899dca807335bc74fce57f14301596"
         }
       ]
     },
@@ -57143,6 +57154,36 @@
           "section": "CONCLUSION",
           "pulled_at": "2026-09-01",
           "source_sha256": "f9e8337f3f9c37dbcd03a07d418dd688c577cb60998af5218bed6398fb5e6775"
+        }
+      ]
+    },
+    {
+      "id": "email-address-055bd60e8a78",
+      "ioc_type": "email_address",
+      "value": "james@thegreathouse.us",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://www.silentpush.com/blog/nk-construction/",
+          "title": "Silent Push Exposes North Korean Fake Construction Company - Silent Push",
+          "publisher": "Silent Push",
+          "published": "2026-11-19",
+          "context": "…Team Architecture, structural engineering, MEP LinkedIn linkedin.com/company/the-great-house Telegram t.me/thegreathouse19 Email james@thegreathouse.us Phone (displayed) (434) 261-0111 Phone (tel: link) +1 479-410-0717 Figure 4: Screenshot of TheGreatHouse.…",
+          "context_origin": "text",
+          "section": "Website – The Great House",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "07ca66ec98b18e3e39127cc2d0b116b2c9899dca807335bc74fce57f14301596"
         }
       ]
     },
@@ -132361,6 +132402,47 @@
       ]
     },
     {
+      "id": "file-hash-0eda02ba0675",
+      "ioc_type": "file_hash",
+      "value": "00fb5037e6a111c55f9d6673a103bf0a",
+      "display": "00fb5037e6a1...",
+      "persona": null,
+      "campaign": [
+        "Kimsuky"
+      ],
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-20",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://asec.ahnlab.com/ko/96683/",
+          "title": "2026년 10월 APT 공격 동향 보고서(국내) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-20",
+          "context": "…보고서는 발신자 확인, 출처 불명 파일 열람 자제, 취약한 환경 설정 점검, OS와 인터넷 브라우저 및 V3의 최신 업데이트를 권고했다. MD5 00fb5037e6a111c55f9d6673a103bf0a 0121013a2620f58f26cf153da49002df 0258676e0a3ca7eaa2002fbb546c34b8 04e916be70a41dafc11e5719ee237b13 0600c2f5b7ec59d2c97f15d39cb0820b…",
+          "context_origin": "text",
+          "section": "결론",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "38b474752308282aebb1607354a9b44290ab6e739b009757d1a23c41cf77eb3b"
+        },
+        {
+          "url": "https://asec.ahnlab.com/en/96684",
+          "title": "October 2026 Threat Trend Report on APT Attacks (South Korea) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-18",
+          "context": "…files from unknown sources, checking for vulnerable system settings, and keeping the OS, internet browser, and V3 up to date. MD5 00fb5037e6a111c55f9d6673a103bf0a 0121013a2620f58f26cf153da49002df 0258676e0a3ca7eaa2002fbb546c34b8 04e916be70a41dafc11e5719ee237b13 0600c2f5b7ec59d2c97f15d39cb0820b…",
+          "context_origin": "text",
+          "section": "Conclusion",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "39706b00ca30867c18727e27eb79d6f0bc0d2f7d2c15cddf52ef0d89d465aebc"
+        }
+      ]
+    },
+    {
       "id": "file-hash-63c237ab7cad",
       "ioc_type": "file_hash",
       "value": "01022facb38cf60b052e65a682f4a127",
@@ -132458,6 +132540,36 @@
           "section": "IOC",
           "pulled_at": "2026-09-12",
           "source_sha256": "1a0948d3a2e0731c0b911b84f8c1e9a052b3e6df41f600ebe208fc1258ada90d"
+        }
+      ]
+    },
+    {
+      "id": "file-hash-364a8cd60c2f",
+      "ioc_type": "file_hash",
+      "value": "0121013a2620f58f26cf153da49002df",
+      "display": "0121013a2620...",
+      "persona": null,
+      "campaign": [
+        "Kimsuky"
+      ],
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-20",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://asec.ahnlab.com/ko/96683/",
+          "title": "2026년 10월 APT 공격 동향 보고서(국내) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-20",
+          "context": "…보고서는 발신자 확인, 출처 불명 파일 열람 자제, 취약한 환경 설정 점검, OS와 인터넷 브라우저 및 V3의 최신 업데이트를 권고했다. MD5 00fb5037e6a111c55f9d6673a103bf0a 0121013a2620f58f26cf153da49002df 0258676e0a3ca7eaa2002fbb546c34b8 04e916be70a41dafc11e5719ee237b13 0600c2f5b7ec59d2c97f15d39cb0820b URL…",
+          "context_origin": "text",
+          "section": "결론",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "38b474752308282aebb1607354a9b44290ab6e739b009757d1a23c41cf77eb3b"
         }
       ]
     },
@@ -133350,6 +133462,36 @@
           "section": "11. IOCs",
           "pulled_at": "2026-11-24",
           "source_sha256": "ebf8fecae03c86255c47c8c1aaf2268a615f52ab83a83b204e4ebc7e3c46581a"
+        }
+      ]
+    },
+    {
+      "id": "file-hash-9c39a56ee07a",
+      "ioc_type": "file_hash",
+      "value": "0258676e0a3ca7eaa2002fbb546c34b8",
+      "display": "0258676e0a3c...",
+      "persona": null,
+      "campaign": [
+        "Kimsuky"
+      ],
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-20",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://asec.ahnlab.com/ko/96683/",
+          "title": "2026년 10월 APT 공격 동향 보고서(국내) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-20",
+          "context": "…파일 열람 자제, 취약한 환경 설정 점검, OS와 인터넷 브라우저 및 V3의 최신 업데이트를 권고했다. MD5 00fb5037e6a111c55f9d6673a103bf0a 0121013a2620f58f26cf153da49002df 0258676e0a3ca7eaa2002fbb546c34b8 04e916be70a41dafc11e5719ee237b13 0600c2f5b7ec59d2c97f15d39cb0820b URL…",
+          "context_origin": "text",
+          "section": "결론",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "38b474752308282aebb1607354a9b44290ab6e739b009757d1a23c41cf77eb3b"
         }
       ]
     },
@@ -135489,6 +135631,36 @@
       ]
     },
     {
+      "id": "file-hash-8e9b73aeb10a",
+      "ioc_type": "file_hash",
+      "value": "04e916be70a41dafc11e5719ee237b13",
+      "display": "04e916be70a4...",
+      "persona": null,
+      "campaign": [
+        "Kimsuky"
+      ],
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-20",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://asec.ahnlab.com/ko/96683/",
+          "title": "2026년 10월 APT 공격 동향 보고서(국내) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-20",
+          "context": "…브라우저 및 V3의 최신 업데이트를 권고했다. MD5 00fb5037e6a111c55f9d6673a103bf0a 0121013a2620f58f26cf153da49002df 0258676e0a3ca7eaa2002fbb546c34b8 04e916be70a41dafc11e5719ee237b13 0600c2f5b7ec59d2c97f15d39cb0820b URL…",
+          "context_origin": "text",
+          "section": "결론",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "38b474752308282aebb1607354a9b44290ab6e739b009757d1a23c41cf77eb3b"
+        }
+      ]
+    },
+    {
       "id": "file-hash-36047dd7da33",
       "ioc_type": "file_hash",
       "value": "04f017c65870791af565edcdd7407cf8",
@@ -136394,6 +136566,36 @@
           "section": "npm packages:",
           "pulled_at": "2026-11-24",
           "source_sha256": "75a999b18dffe6cd84001493c6d704cd048b8b9330c084d4f89f20119eef8297"
+        }
+      ]
+    },
+    {
+      "id": "file-hash-af2fd32209ab",
+      "ioc_type": "file_hash",
+      "value": "0600c2f5b7ec59d2c97f15d39cb0820b",
+      "display": "0600c2f5b7ec...",
+      "persona": null,
+      "campaign": [
+        "Kimsuky"
+      ],
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-11-20",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://asec.ahnlab.com/ko/96683/",
+          "title": "2026년 10월 APT 공격 동향 보고서(국내) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-20",
+          "context": "…00fb5037e6a111c55f9d6673a103bf0a 0121013a2620f58f26cf153da49002df 0258676e0a3ca7eaa2002fbb546c34b8 04e916be70a41dafc11e5719ee237b13 0600c2f5b7ec59d2c97f15d39cb0820b URL…",
+          "context_origin": "text",
+          "section": "결론",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "38b474752308282aebb1607354a9b44290ab6e739b009757d1a23c41cf77eb3b"
         }
       ]
     },
@@ -168708,6 +168910,36 @@
       ]
     },
     {
+      "id": "file-hash-aa9eb58774c7",
+      "ioc_type": "file_hash",
+      "value": "3635ee889c55579c417141237e13b5014b7296f2926d310a67c5e4a61046bd81",
+      "display": "3635ee889c55...",
+      "persona": null,
+      "campaign": [
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://fullchecksecurity.com/posts/beavertail-stage4-registrar/",
+          "title": "A registrar, a password, and node -e: a BeaverTail stage-4 with PBKDF2 and AES-256-CBC | Will Archer — malware & threat research",
+          "publisher": "Full Check Security",
+          "published": "2026-11-22",
+          "context": "…uses a two-step registrar + /main design with key-from-password via PBKDF2 rather than a fixed hardcoded key. The sample # SHA-256 3635ee889c55579c417141237e13b5014b7296f2926d310a67c5e4a61046bd81 Name stage4.js Size 7,867 bytes Source MalwareBazaar, first seen 2026-09-30 Shape obfuscator.io’d Node.js; webcrack resolves it…",
+          "context_origin": "text",
+          "section": "The sample #",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "df432f979abfb7effeec95f722e327f31c02e05c144d9a7b0fd4d57246b1578f"
+        }
+      ]
+    },
+    {
       "id": "file-hash-7d558991b3bc",
       "ioc_type": "file_hash",
       "value": "36541fad68e79cdedb965b1afcdc45385646611aa72903ddbe9d4d064d7bffb9",
@@ -177027,6 +177259,37 @@
           "section": "3. Conclusion",
           "pulled_at": "2026-09-12",
           "source_sha256": "e1d57ef7e1cf49b6a3383b889c10a5cf0a98581a9711e08cf37b490b78e3bf3a"
+        }
+      ]
+    },
+    {
+      "id": "file-hash-7f6009f26de8",
+      "ioc_type": "file_hash",
+      "value": "45f1e5c405d1253b0014a17619581d31e1b94fdca8733519d84b9795a460f53a",
+      "display": "45f1e5c405d1...",
+      "persona": null,
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…and in a detached node -i 10 http://95.135.181.84:443/0x/ls URL Boot stage, XOR key y-p_>d$0B&@^1aQk, run in a detached node -i 11 45f1e5c405d1253b0014a17619581d31e1b94fdca8733519d84b9795a460f53a SHA-256 Python loader, LF line endings (git blob 0302eeba, 1,585 bytes) 12…",
+          "context_origin": "text",
+          "section": "Indicators of compromise",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
         }
       ]
     },
@@ -192901,6 +193164,37 @@
       ]
     },
     {
+      "id": "file-hash-2b27a62c57da",
+      "ioc_type": "file_hash",
+      "value": "623daf99f3bba7ac590025b46d7d7e3fc8d8917629548d3c6e28cfb5aa1b6328",
+      "display": "623daf99f3bb...",
+      "persona": null,
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…Its input is the JavaScript stage that runs today 16 623daf99f3bba7ac590025b46d7d7e3fc8d8917629548d3c6e28cfb5aa1b6328 SHA-256 JavaScript stage in transaction 0x474097c1 (31,134 bytes) 17 0x09d11256e2ea5a8125a4d69ce953400c71a4106164493ef79a2fffbb5c44efa2…",
+          "context_origin": "text",
+          "section": "Indicators of compromise",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
+        }
+      ]
+    },
+    {
       "id": "file-hash-0bf9b7965b7d",
       "ioc_type": "file_hash",
       "value": "624567dae70fc684b2a80b5f0f1de46d",
@@ -194364,6 +194658,37 @@
           "section": "npm packages:",
           "pulled_at": "2026-11-24",
           "source_sha256": "75a999b18dffe6cd84001493c6d704cd048b8b9330c084d4f89f20119eef8297"
+        }
+      ]
+    },
+    {
+      "id": "file-hash-4b7cc4f25dc4",
+      "ioc_type": "file_hash",
+      "value": "65408e27530326d501d481955300fa8e3ef2fffc0b7b07ffa29747b7337e0f17",
+      "display": "65408e275303...",
+      "persona": null,
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…Ethereum transaction Self-sent payload transaction, 2026-10-28 10:15 UTC 20 65408e27530326d501d481955300fa8e3ef2fffc0b7b07ffa29747b7337e0f17 SHA-256 JavaScript stage stored in the three transactions above (30,738 bytes) Show all 46 rows 46 rows · showing first 20 3…",
+          "context_origin": "text",
+          "section": "Indicators of compromise",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
         }
       ]
     },
@@ -233738,6 +234063,37 @@
       ]
     },
     {
+      "id": "file-hash-fe11dfb9e16b",
+      "ioc_type": "file_hash",
+      "value": "adf94e02b0dea9efbf0c02c522fd39d7b833adc41067e747c3eb0843e36a1f91",
+      "display": "adf94e02b0de...",
+      "persona": null,
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…SHA-256 Python loader, LF line endings (git blob 0302eeba, 1,585 bytes) 12 adf94e02b0dea9efbf0c02c522fd39d7b833adc41067e747c3eb0843e36a1f91 SHA-256 Python loader, CRLF line endings (git blob e9e0e433, 1,642 bytes) 13 0302eeba73c5e1b9717b60e6c07de110349cb4e9 Git blob Python…",
+          "context_origin": "text",
+          "section": "Indicators of compromise",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
+        }
+      ]
+    },
+    {
       "id": "file-hash-a6912d238adb",
       "ioc_type": "file_hash",
       "value": "ae0bf4a92b37da3ca4dbd965bc646a747b7ceaf4",
@@ -235054,6 +235410,37 @@
           "section": "// Indicators of Compromise",
           "pulled_at": "2026-10-01",
           "source_sha256": "64cbdd9da60946e774e810cb7722d88d484133498b49b60dc8be250a51507cba"
+        }
+      ]
+    },
+    {
+      "id": "file-hash-096ab994e6e7",
+      "ioc_type": "file_hash",
+      "value": "b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5",
+      "display": "b02a81974810...",
+      "persona": null,
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+          "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests - StepSecurity",
+          "publisher": "StepSecurity",
+          "published": null,
+          "context": "…, fa-solid-400.woff2 ; .vscode/tasks.json task eslint-check ; branch_structure.json ; temp_auto_push.bat in .gitignore SHA-256 b02a81974810532fff8f76903e09b20431857bfaff00f2473421f4a4fb8162b5 api.js , AsyncAPI and CircuitVerse 41a69ba3946396d2d1c15f2e43be705f0793e8773dee0f3dda89a541d31c00d9 api.js , Open Food Facts (ES module…",
+          "context_origin": "text",
+          "section": "Indicators of Compromise",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "a63e76b00fcb5e2995c61e036fc6358ea18a71ffdb242d1e4607e9cd54e10b68"
         }
       ]
     },
@@ -306544,7 +306931,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-01",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -306572,6 +306959,28 @@
           "section": "PolinRider expands from npm into Go, Packagist, and Chrome extension supply-chain poisoning",
           "pulled_at": "2026-11-15",
           "source_sha256": "2fa90672484c0f7f1912f0366d2a12532461b0352dc9c4066071ffe12ba97ba5"
+        },
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…history shows five C2 servers: Active (UTC) C2 Heartbeats 2026-09-04 to 2026-09-12 166.88.134.75 61 2026-10-14 to 2026-10-16 103.179.143.219 28 2026-10-14, 04:52 23.27.13.72 1 2026-10-16 to 2026-11-12 95.135.181.151 194 2026-11-12, 23:44 to 2026-11-24 95.135.181.84 82…",
+          "context_origin": "text",
+          "section": "Wallet and C2 timeline",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
+        },
+        {
+          "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+          "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests - StepSecurity",
+          "publisher": "StepSecurity",
+          "published": null,
+          "context": "…the history is: Server address First posted (UTC) Last posted (UTC) Transactions 166.88.134.75 Sep 4, 05:18 Sep 12, 11:21 61 103.179.143.219 Oct 14, 01:52 Oct 16, 02:07 28 23.27.13.72 Oct 14, 04:52 Oct 14, 04:52 1 95.135.181.151 Oct 16, 05:00 Nov 12, 22:57 194…",
+          "context_origin": "text",
+          "section": "The Wallet Is Still Posting Servers",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "a63e76b00fcb5e2995c61e036fc6358ea18a71ffdb242d1e4607e9cd54e10b68"
         }
       ]
     },
@@ -310601,6 +311010,66 @@
       ]
     },
     {
+      "id": "ip-address-1d6e3204d85c",
+      "ioc_type": "ip_address",
+      "value": "104.234.94.197",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://fullchecksecurity.com/posts/beavertail-stage4-registrar/",
+          "title": "A registrar, a password, and node -e: a BeaverTail stage-4 with PBKDF2 and AES-256-CBC | Will Archer — malware & threat research",
+          "publisher": "Full Check Security",
+          "published": "2026-11-22",
+          "context": "…The ThreatFox-tagged /client/36/346 pair on 104.234.94.197:1244 belongs to the stealer that /main delivers, not to the registrar or to stage-4. ThreatFox classifies 104.234.94.198:1144 as “Unknown…",
+          "context_origin": "text",
+          "section": "Where the public documentation stops #",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "df432f979abfb7effeec95f722e327f31c02e05c144d9a7b0fd4d57246b1578f"
+        }
+      ]
+    },
+    {
+      "id": "ip-address-463ff0db4e50",
+      "ioc_type": "ip_address",
+      "value": "104.234.94.198",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-22",
+      "last_seen": "2026-11-22",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://fullchecksecurity.com/posts/beavertail-stage4-registrar/",
+          "title": "A registrar, a password, and node -e: a BeaverTail stage-4 with PBKDF2 and AES-256-CBC | Will Archer — malware & threat research",
+          "publisher": "Full Check Security",
+          "published": "2026-11-22",
+          "context": "…The separator is the only OS signal the loader sends. The registrar host is embedded in base64 and de-interleaved at runtime — primary is 104.234.94.198:1144 , fallback is a second host. The response must start with the three ASCII bytes JS6 .…",
+          "context_origin": "text",
+          "section": "Step 1 — registrar #",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "df432f979abfb7effeec95f722e327f31c02e05c144d9a7b0fd4d57246b1578f"
+        }
+      ]
+    },
+    {
       "id": "ip-address-cf5c917a295d",
       "ioc_type": "ip_address",
       "value": "104.243.33.74",
@@ -310856,6 +311325,47 @@
           "section": "IOC’s",
           "pulled_at": "2026-09-12",
           "source_sha256": "bfd4c9fc49043d91b614d13ba7a3b6876e987ae6aece2ef6f0aec3b84f62e8f9"
+        }
+      ]
+    },
+    {
+      "id": "ip-address-33de1076b966",
+      "ioc_type": "ip_address",
+      "value": "104.253.175.177",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "Kimsuky"
+      ],
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-20",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://asec.ahnlab.com/ko/96683/",
+          "title": "2026년 10월 APT 공격 동향 보고서(국내) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-20",
+          "context": "…URL http://104.253.175.177/pee.php http://104.253.175.177/pet.txt http://104.253.175.177/test.bef_fri http://31.59.138.144/gho.txt http://31.59.138.144/gos.php…",
+          "context_origin": "list",
+          "section": "결론",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "38b474752308282aebb1607354a9b44290ab6e739b009757d1a23c41cf77eb3b"
+        },
+        {
+          "url": "https://asec.ahnlab.com/en/96684",
+          "title": "October 2026 Threat Trend Report on APT Attacks (South Korea) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-18",
+          "context": "…URL http://104.253.175.177/pee.php http://104.253.175.177/pet.txt http://104.253.175.177/test.bef_fri http://31.59.138.144/gho.txt http://31.59.138.144/gos.php…",
+          "context_origin": "list",
+          "section": "Conclusion",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "39706b00ca30867c18727e27eb79d6f0bc0d2f7d2c15cddf52ef0d89d465aebc"
         }
       ]
     },
@@ -316886,7 +317396,7 @@
         "Kimsuky"
       ],
       "first_seen": "2026-06-01",
-      "last_seen": "2026-06-01",
+      "last_seen": "2026-11-12",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -316903,6 +317413,17 @@
           "section": "IP Addresses",
           "pulled_at": "2026-09-12",
           "source_sha256": "3780036ecc138a8e4574a71707a4cf43b77cbbe87b141d0f99e47f598a73d431"
+        },
+        {
+          "url": "https://vulone.com/blog/inside-a-setup-panel-linked-to-suspected-kimsuky-phishing-infrastructure",
+          "title": "Inside a setup panel linked to suspected Kimsuky phishing infrastructure | VULONE",
+          "publisher": "Vulone",
+          "published": "2026-11-12",
+          "context": "…issuance into one workflow. The application, hosted at 27.102.137.144:3000 , contains a specific clue: its example IP address, 118.193.68.242 , appears in an indicator index associated with earlier Kimsuky phishing research. The panel provides a possible view into the preparation…",
+          "context_origin": "text",
+          "section": "Executive summary",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "90a8dd8fbe60599533cb08935d69aa9b04a75a6e286b0da52605fe24fbd40827"
         }
       ]
     },
@@ -340113,7 +340634,7 @@
         "NullReceiver"
       ],
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-01",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -340185,6 +340706,28 @@
           "section": "The attacker's server history is public",
           "pulled_at": "2026-11-16",
           "source_sha256": "cbeefd692d96d0cd2189268b7a968233453683279b3a1c044e0f9746a3ec3c0d"
+        },
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…The history shows five C2 servers: Active (UTC) C2 Heartbeats 2026-09-04 to 2026-09-12 166.88.134.75 61 2026-10-14 to 2026-10-16 103.179.143.219 28 2026-10-14, 04:52 23.27.13.72 1 2026-10-16 to 2026-11-12 95.135.181.151 194…",
+          "context_origin": "text",
+          "section": "Wallet and C2 timeline",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
+        },
+        {
+          "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+          "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests - StepSecurity",
+          "publisher": "StepSecurity",
+          "published": null,
+          "context": "…Sep 4 Wallet 0x1eef…cef3 posts its first server address, 166.88.134.75 Oct 16 The wallet switches to 95.135.181.151 Oct 19, 01:39 to 02:08 Malicious commit a891829 sits on AsyncAPI Generator pull request…",
+          "context_origin": "text",
+          "section": "Timeline",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "a63e76b00fcb5e2995c61e036fc6358ea18a71ffdb242d1e4607e9cd54e10b68"
         }
       ]
     },
@@ -379591,7 +380134,7 @@
         "PolinRider"
       ],
       "first_seen": "2026-10-18",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-01",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -379641,6 +380184,28 @@
           "section": "The attacker's server history is public",
           "pulled_at": "2026-11-16",
           "source_sha256": "cbeefd692d96d0cd2189268b7a968233453683279b3a1c044e0f9746a3ec3c0d"
+        },
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…(UTC) C2 Heartbeats 2026-09-04 to 2026-09-12 166.88.134.75 61 2026-10-14 to 2026-10-16 103.179.143.219 28 2026-10-14, 04:52 23.27.13.72 1 2026-10-16 to 2026-11-12 95.135.181.151 194 2026-11-12, 23:44 to 2026-11-24 95.135.181.84 82 The wallet sent nothing from 12…",
+          "context_origin": "text",
+          "section": "Wallet and C2 timeline",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
+        },
+        {
+          "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+          "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests - StepSecurity",
+          "publisher": "StepSecurity",
+          "published": null,
+          "context": "…(UTC) Last posted (UTC) Transactions 166.88.134.75 Sep 4, 05:18 Sep 12, 11:21 61 103.179.143.219 Oct 14, 01:52 Oct 16, 02:07 28 23.27.13.72 Oct 14, 04:52 Oct 14, 04:52 1 95.135.181.151 Oct 16, 05:00 Nov 12, 22:57 194 95.135.181.84 Nov 12, 23:44 Nov 25, 18:30 93 Data as…",
+          "context_origin": "text",
+          "section": "The Wallet Is Still Posting Servers",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "a63e76b00fcb5e2995c61e036fc6358ea18a71ffdb242d1e4607e9cd54e10b68"
         }
       ]
     },
@@ -381831,6 +382396,36 @@
       ]
     },
     {
+      "id": "ip-address-7c1aa8fbe43b",
+      "ioc_type": "ip_address",
+      "value": "27.102.137.144",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "Kimsuky"
+      ],
+      "first_seen": "2026-11-12",
+      "last_seen": "2026-11-12",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://vulone.com/blog/inside-a-setup-panel-linked-to-suspected-kimsuky-phishing-infrastructure",
+          "title": "Inside a setup panel linked to suspected Kimsuky phishing infrastructure | VULONE",
+          "publisher": "Vulone",
+          "published": "2026-11-12",
+          "context": "…designed to bring hostname selection, DNS configuration and HTTPS certificate issuance into one workflow. The application, hosted at 27.102.137.144:3000 , contains a specific clue: its example IP address, 118.193.68.242 , appears in an indicator index associated with earlier Kimsuky…",
+          "context_origin": "text",
+          "section": "Executive summary",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "90a8dd8fbe60599533cb08935d69aa9b04a75a6e286b0da52605fe24fbd40827"
+        }
+      ]
+    },
+    {
       "id": "ip-address-fe809936c2b8",
       "ioc_type": "ip_address",
       "value": "27.102.137.150",
@@ -383891,6 +384486,47 @@
           "section": "Appendix B: C2 Servers",
           "pulled_at": "2026-09-12",
           "source_sha256": "cf19e2de6b1cbccb8d5a118a487f8b2f94cb85661360e29ae1fb7332929ebba8"
+        }
+      ]
+    },
+    {
+      "id": "ip-address-32d16c8d31c1",
+      "ioc_type": "ip_address",
+      "value": "31.59.138.144",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "Kimsuky"
+      ],
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-20",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://asec.ahnlab.com/ko/96683/",
+          "title": "2026년 10월 APT 공격 동향 보고서(국내) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-20",
+          "context": "…URL http://104.253.175.177/pee.php http://104.253.175.177/pet.txt http://104.253.175.177/test.bef_fri http://31.59.138.144/gho.txt http://31.59.138.144/gos.php Tags: AutoIT backdoor Decoy 미끼문서 백도어…",
+          "context_origin": "list",
+          "section": "결론",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "38b474752308282aebb1607354a9b44290ab6e739b009757d1a23c41cf77eb3b"
+        },
+        {
+          "url": "https://asec.ahnlab.com/en/96684",
+          "title": "October 2026 Threat Trend Report on APT Attacks (South Korea) - ASEC",
+          "publisher": "AhnLab ASEC",
+          "published": "2026-11-18",
+          "context": "…URL http://104.253.175.177/pee.php http://104.253.175.177/pet.txt http://104.253.175.177/test.bef_fri http://31.59.138.144/gho.txt http://31.59.138.144/gos.php Tags: AutoIT backdoor Decoy 미끼문서 백도어…",
+          "context_origin": "list",
+          "section": "Conclusion",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "39706b00ca30867c18727e27eb79d6f0bc0d2f7d2c15cddf52ef0d89d465aebc"
         }
       ]
     },
@@ -387807,6 +388443,36 @@
           "section": "IoC",
           "pulled_at": "2026-09-12",
           "source_sha256": "5cde79be798334187a8a53f45c82dedba4c9fc19a660daa94e84245468b16f21"
+        }
+      ]
+    },
+    {
+      "id": "ip-address-e57c4f98f422",
+      "ioc_type": "ip_address",
+      "value": "41.216.188.11",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "DPRK (cluster unattributed)"
+      ],
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/",
+          "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+          "publisher": "Cisco Talos",
+          "published": "2026-11-18",
+          "context": "…Threat actor infrastructure Talos observed that the actor hosted the malicious files on a server with IP address “41.216.188.11”, running a Flask-based file delivery service on port 8000 with resumable byte-range download support, and serving the payload staging…",
+          "context_origin": "text",
+          "section": "Threat actor infrastructure",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "48b28d3622bd0a9043e4f27d8302dff7ece44cc173f88ac8ef4cdbb418556663"
         }
       ]
     },
@@ -420526,7 +421192,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-01",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -420576,6 +421242,81 @@
           "section": "Ethereum Transactions Allow the Malware to Locate Changing C2 Servers",
           "pulled_at": "2026-11-16",
           "source_sha256": "51cab1554d5fcc40fa1e4ee7ec16b304536e87083baf05e867ce95de40169d44"
+        },
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…2026-09-12 166.88.134.75 61 2026-10-14 to 2026-10-16 103.179.143.219 28 2026-10-14, 04:52 23.27.13.72 1 2026-10-16 to 2026-11-12 95.135.181.151 194 2026-11-12, 23:44 to 2026-11-24 95.135.181.84 82 The wallet sent nothing from 12 September to 14 October.…",
+          "context_origin": "text",
+          "section": "Wallet and C2 timeline",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
+        },
+        {
+          "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+          "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests - StepSecurity",
+          "publisher": "StepSecurity",
+          "published": null,
+          "context": "…Sep 4 Wallet 0x1eef…cef3 posts its first server address, 166.88.134.75 Oct 16 The wallet switches to 95.135.181.151 Oct 19, 01:39 to 02:08 Malicious commit a891829 sits on AsyncAPI Generator pull request #2277.…",
+          "context_origin": "text",
+          "section": "Timeline",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "a63e76b00fcb5e2995c61e036fc6358ea18a71ffdb242d1e4607e9cd54e10b68"
+        }
+      ]
+    },
+    {
+      "id": "ip-address-05793137eb2f",
+      "ioc_type": "ip_address",
+      "value": "95.135.181.84",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-12-01",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://fullchecksecurity.com/posts/polinrider-operator-pushes-hotpatch",
+          "title": "The operator sent me their hot-patch: capturing PolinRider's py-clean v3 over a live Socket.IO command | Will Archer — malware & threat research",
+          "publisher": "Full Check Security",
+          "published": "2026-11-26",
+          "context": "…. Chain-pointer padding still the ASCII string helloipbot!! in the trailing bytes. Stage-2/exfil host still 95.135.181.84 (UAE).…",
+          "context_origin": "text",
+          "section": "The run #",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "271d12a61baaaa0c78c0f67785fbaa07a00a9a40bfcb45486ca5537630c5a358"
+        },
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…The wallet points to the C2 server 95.135.181.84 from 12 November 2026. The stage writes the next stage to the standard input of a detached node -i process.…",
+          "context_origin": "text",
+          "section": "Key findings",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
+        },
+        {
+          "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+          "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests - StepSecurity",
+          "publisher": "StepSecurity",
+          "published": null,
+          "context": "…The current one is 95.135.181.84, and the wallet was still posting it about every 3 hours 20 minutes on November 27. Scale: GitHub code search returns 2,776 package.json…",
+          "context_origin": "text",
+          "section": "At a glance",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "a63e76b00fcb5e2995c61e036fc6358ea18a71ffdb242d1e4607e9cd54e10b68"
         }
       ]
     },
@@ -433214,6 +433955,36 @@
       ]
     },
     {
+      "id": "phone-number-c8cb616426be",
+      "ioc_type": "phone_number",
+      "value": "+14342610111",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://www.silentpush.com/blog/nk-construction/",
+          "title": "Silent Push Exposes North Korean Fake Construction Company - Silent Push",
+          "publisher": "Silent Push",
+          "published": "2026-11-19",
+          "context": "…MEP LinkedIn linkedin.com/company/the-great-house Telegram t.me/thegreathouse19 Email james@thegreathouse.us Phone (displayed) (434) 261-0111 Phone (tel: link) +1 479-410-0717 Figure 4: Screenshot of TheGreatHouse.…",
+          "context_origin": "text",
+          "section": "Website – The Great House",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "07ca66ec98b18e3e39127cc2d0b116b2c9899dca807335bc74fce57f14301596"
+        }
+      ]
+    },
+    {
       "id": "phone-number-b82c3457e003",
       "ioc_type": "phone_number",
       "value": "+14358179097",
@@ -433302,6 +434073,36 @@
           "section": "Steven Leal / Mitsuru Kudo",
           "pulled_at": "2026-10-18",
           "source_sha256": "b0f21af9fc04ccc6149c2c77b73ea383ff5214ca00424c46f8c02fd7301a4b21"
+        }
+      ]
+    },
+    {
+      "id": "phone-number-e8ad10dbf43b",
+      "ioc_type": "phone_number",
+      "value": "+14794100717",
+      "display": null,
+      "persona": null,
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://www.silentpush.com/blog/nk-construction/",
+          "title": "Silent Push Exposes North Korean Fake Construction Company - Silent Push",
+          "publisher": "Silent Push",
+          "published": "2026-11-19",
+          "context": "…Telegram t.me/thegreathouse19 Email james@thegreathouse.us Phone (displayed) (434) 261-0111 Phone (tel: link) +1 479-410-0717 Figure 4: Screenshot of TheGreatHouse.…",
+          "context_origin": "text",
+          "section": "Website – The Great House",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "07ca66ec98b18e3e39127cc2d0b116b2c9899dca807335bc74fce57f14301596"
         }
       ]
     },
@@ -437152,6 +437953,36 @@
       ]
     },
     {
+      "id": "telegram-account-abf8f0f96fd7",
+      "ioc_type": "telegram_account",
+      "value": "https://t.me/thegreathouse19",
+      "display": "thegreathouse19",
+      "persona": null,
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-11-19",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://www.silentpush.com/blog/nk-construction/",
+          "title": "Silent Push Exposes North Korean Fake Construction Company - Silent Push",
+          "publisher": "Silent Push",
+          "published": "2026-11-19",
+          "context": "…clients, 60k+ sqft built Team Architecture, structural engineering, MEP LinkedIn linkedin.com/company/the-great-house Telegram t.me/thegreathouse19 Email james@thegreathouse.us Phone (displayed) (434) 261-0111 Phone (tel: link) +1 479-410-0717 Figure 4: Screenshot of…",
+          "context_origin": "text",
+          "section": "Website – The Great House",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "07ca66ec98b18e3e39127cc2d0b116b2c9899dca807335bc74fce57f14301596"
+        }
+      ]
+    },
+    {
       "id": "telegram-account-9f6651f62b8e",
       "ioc_type": "telegram_account",
       "value": "https://t.me/top_329",
@@ -438429,7 +439260,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-01",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -438457,6 +439288,17 @@
           "section": "PolinRider expands from npm into Go, Packagist, and Chrome extension supply-chain poisoning",
           "pulled_at": "2026-11-15",
           "source_sha256": "2fa90672484c0f7f1912f0366d2a12532461b0352dc9c4066071ffe12ba97ba5"
+        },
+        {
+          "url": "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests",
+          "title": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests - StepSecurity",
+          "publisher": "StepSecurity",
+          "published": null,
+          "context": "…This loader reads its server address from Ethereum wallet 0x1eef0849eda15d87f64e51c73c8442cf3c8bcef3 , the wallet of the HuntRole fake recruiter that we tied to the AccuraSoftHire fake interview campaign .…",
+          "context_origin": "text",
+          "section": "PolinRider Malware Force-Pushed Into AsyncAPI, CircuitVerse and Open Food Facts Pull Requests",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "a63e76b00fcb5e2995c61e036fc6358ea18a71ffdb242d1e4607e9cd54e10b68"
         }
       ]
     },
@@ -438961,6 +439803,37 @@
           "section": "XCTDH History",
           "pulled_at": "2026-10-03",
           "source_sha256": "5d17387c5df7092084f290d6172c4258f55477a27bb2b616d1373a4ffa26ed94"
+        }
+      ]
+    },
+    {
+      "id": "wallet-address-1ab3adc13d6a",
+      "ioc_type": "wallet_address",
+      "value": "0x3b1574417524c11a7403c4b232cacbb320ccebc6",
+      "display": "Ethereum",
+      "persona": null,
+      "campaign": [
+        "PolinRider",
+        "Contagious Interview"
+      ],
+      "first_seen": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "extraction": {
+        "method": "regex",
+        "model": null,
+        "grounded": true
+      },
+      "sources": [
+        {
+          "url": "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata",
+          "title": "PolinRider Moves to Python with an Ethereum Calldata Loader | SafeDep",
+          "publisher": "SafeDep",
+          "published": "2026-11-24",
+          "context": "…first 20 3 columns Indicators of compromise polinrider-python-loader-iocs.csv Row Indicator Type Context 1 0x3b1574417524c11a7403c4b232CAcBb320CceBC6 Ethereum wallet Dead drop read by the Python loader.…",
+          "context_origin": "text",
+          "section": "Indicators of compromise",
+          "pulled_at": "2026-12-01",
+          "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45"
         }
       ]
     },

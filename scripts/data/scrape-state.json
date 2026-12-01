@@ -550,6 +550,18 @@
       "source_sha256": "fb6f127bcbb26928308f203e9438abdac08c44b75d66a42c3e26ae6be991c85e",
       "last_fetched": "2026-11-13T04:31:15.502Z"
     },
+    "https://asec.ahnlab.com/en/96569": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "fbc2cde8ff9331d2dff9b99b09ee465555f70281455ff7e39ed02f643d95d223",
+      "last_fetched": "2026-12-01T00:56:01.438Z"
+    },
+    "https://asec.ahnlab.com/en/96684": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "39706b00ca30867c18727e27eb79d6f0bc0d2f7d2c15cddf52ef0d89d465aebc",
+      "last_fetched": "2026-12-01T00:55:59.042Z"
+    },
     "https://asec.ahnlab.com/ko/21873/": {
       "etag": null,
       "last_modified": null,
@@ -1197,6 +1209,18 @@
       "last_modified": "Thu, 12 Nov 2026 04:41:38 GMT",
       "source_sha256": "89bedfea49fb7315e026bcd70b84dd3a8b0750ceaedd1b8f66decf587d596d28",
       "last_fetched": "2026-11-13T04:31:17.022Z"
+    },
+    "https://asec.ahnlab.com/ko/96568/": {
+      "etag": null,
+      "last_modified": "Sun, 22 Nov 2026 01:00:13 GMT",
+      "source_sha256": "c0d13f2ddb713c423aa64525bf9505fc8693433eb1130c9fd8ccaba1906eef07",
+      "last_fetched": "2026-12-01T00:56:02.531Z"
+    },
+    "https://asec.ahnlab.com/ko/96683/": {
+      "etag": null,
+      "last_modified": "Fri, 27 Nov 2026 07:43:57 GMT",
+      "source_sha256": "38b474752308282aebb1607354a9b44290ab6e739b009757d1a23c41cf77eb3b",
+      "last_fetched": "2026-12-01T00:55:57.590Z"
     },
     "https://asec.ahnlab.com/wp-content/uploads/2023/05/ATIP_2023_Mar_Threat-Trend-Report-on-Kimsuky_20230407.pdf": {
       "etag": "\"6646e17f-ddfb9\"",
@@ -2149,6 +2173,12 @@
       "source_sha256": "cfcb1908d0ce831b0f0f036693b2dcf70cf353bc41e385c18862b0db3ebc17cf",
       "last_fetched": "2026-11-13T04:31:50.816Z"
     },
+    "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "48b28d3622bd0a9043e4f27d8302dff7ece44cc173f88ac8ef4cdbb418556663",
+      "last_fetched": "2026-12-01T00:56:01.296Z"
+    },
     "https://blog.thirdweb.com/metamask-dprk-contractor-breach-what-web3-developers-must-know-about-supply-chain-security/": {
       "etag": "W/\"8919-G0ZUQ4ej9nI3/fe3SGY8kdUUnLo\"",
       "last_modified": null,
@@ -2592,6 +2622,30 @@
       "source_sha256": "691aaa1aa483a63c1fcf3dad59e4921b6b9cfb23b479bab29c2f2545595b9a2e",
       "last_fetched": "2026-11-30T19:58:56.297Z",
       "last_error": "HTTP 403 Forbidden"
+    },
+    "https://fullchecksecurity.com/posts/beavertail-stage4-registrar/": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "df432f979abfb7effeec95f722e327f31c02e05c144d9a7b0fd4d57246b1578f",
+      "last_fetched": "2026-12-01T00:56:00.762Z"
+    },
+    "https://fullchecksecurity.com/posts/polinrider-operator-pushes-hotpatch": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "271d12a61baaaa0c78c0f67785fbaa07a00a9a40bfcb45486ca5537630c5a358",
+      "last_fetched": "2026-12-01T00:55:57.591Z"
+    },
+    "https://fullchecksecurity.com/posts/polinrider-stage3-nulstrip/": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "909c456c1e75fb6a4386430c5cd78314daf359dc052d1b3a33e5ddd60bd1ca6e",
+      "last_fetched": "2026-12-01T00:56:01.889Z"
+    },
+    "https://fullchecksecurity.com/posts/themeforest-vietnam-macbook-sinkhole": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "c6ca7f261e6b93166e8df79ed4724963f026cf2ace609640f7fd5d5dc01f331e",
+      "last_fetched": "2026-12-01T00:55:59.531Z"
     },
     "https://g-les.github.io/yara/2024/01/03/100DaysofYARA_SpectralBlur.html": {
       "etag": "W/\"659828e4-3b37\"",
@@ -3526,6 +3580,12 @@
       "source_sha256": "0e2711da63e63e06b598fc20b853abc6bbac45bc9d9d974c5b3f76890d838228",
       "last_fetched": "2026-11-09T17:13:04.436Z"
     },
+    "https://opensourcemalware.com/blog/how-a-fake-job-interview-led-to-the-6-34-billion-binance-theft": {
+      "etag": "W/\"46869d24a854360a40b5a80f39a9a677\"",
+      "last_modified": "Mon, 30 Nov 2026 22:38:36 GMT",
+      "source_sha256": "26513d6098bfe331654754d9bec6be16855fb1c89cb25f0d1a8c51eb2e8d67b2",
+      "last_fetched": "2026-12-01T00:56:02.219Z"
+    },
     "https://opensourcemalware.com/blog/introducing-weaselbiscuit": {
       "etag": "W/\"fc6205ba9ba4563bfdaa2146ed274f43\"",
       "last_modified": "Sat, 07 Nov 2026 09:01:41 GMT",
@@ -3820,11 +3880,23 @@
       "source_sha256": "022980fe2e54c3e60d7eb6b80068e55375d96689937793ab51df9eb64cad7498",
       "last_fetched": "2026-11-16T16:48:12.173Z"
     },
+    "https://radar.securityalliance.org/seal-weekly-stats-11-17-2026": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "94824b39b525d16fdde7776b69bf8bf2209d749db26fb5d120f62240bc06702f",
+      "last_fetched": "2026-12-01T00:55:59.420Z"
+    },
     "https://radar.securityalliance.org/seal-weekly-stats-13-20-oct-2026": {
       "etag": null,
       "last_modified": null,
       "source_sha256": "a1e2a6ff6fc6c15b75278248e629eb426c082be83dd3119931af2ad4a0301294",
       "last_fetched": "2026-11-16T16:48:15.790Z"
+    },
+    "https://radar.securityalliance.org/seal-weekly-stats-18-24-nov-2026": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "532efd275db08f88c3164be2d5faa9df2f7a1cab31a4f429ee9eb9200aa4f056",
+      "last_fetched": "2026-12-01T00:56:00.871Z"
     },
     "https://radar.securityalliance.org/seal-weekly-stats-28-oct-3-nov-2026": {
       "etag": null,
@@ -4317,6 +4389,12 @@
       "last_modified": null,
       "source_sha256": "7e7608225d5155344652e91a7c28f256fe17e817130551a2d84b13041a1326ed",
       "last_fetched": "2026-11-13T04:31:28.909Z"
+    },
+    "https://safedep.io/blog/polinrider-python-loader-ethereum-calldata": {
+      "etag": "W/\"npws22kf71ec37\"",
+      "last_modified": null,
+      "source_sha256": "4f8aa66366aee958634229de8b5129313c726859d567f2675f344172c6c96e45",
+      "last_fetched": "2026-12-01T00:56:02.444Z"
     },
     "https://safedep.io/joyfill-npm-blockchain-c2-supply-chain": {
       "etag": "W/\"2fbf25ee3fe9b043f4157c100c2ad11a\"",
@@ -5087,6 +5165,12 @@
       "last_modified": "Tue, 13 May 2025 07:32:31 GMT",
       "source_sha256": "1d6e5b021419695f18a82244c8ecbd22c76a7baf18bc6258e15604e864759649",
       "last_fetched": "2026-11-30T19:58:57.446Z"
+    },
+    "https://vulone.com/blog/inside-a-setup-panel-linked-to-suspected-kimsuky-phishing-infrastructure": {
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 00:55:54 GMT",
+      "source_sha256": "90a8dd8fbe60599533cb08935d69aa9b04a75a6e286b0da52605fe24fbd40827",
+      "last_fetched": "2026-12-01T00:56:01.468Z"
     },
     "https://web-assets.esetstatic.com/wls/en/papers/threat-reports/eset-apt-activity-report-q4-2025-q1-2026.pdf": {
       "etag": "\"6a17ef7d-19981a\"",
@@ -6488,6 +6572,30 @@
       "source_sha256": "582d2f693aae3e141dd7d62036f80d8cdc05b21522c19b1f15a493fe05e6e527",
       "last_fetched": "2026-11-16T16:49:06.170Z"
     },
+    "https://wezard4u.tistory.com/429923": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "073a6e81c49f0fe99b1ab6cd92e9fc7126d8a495edbb485a6716766e432afe2c",
+      "last_fetched": "2026-12-01T00:56:01.533Z"
+    },
+    "https://wezard4u.tistory.com/429925": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "37e7298c27512e6782692d140300d0f3c040bba4677ea3ae0cbdfb6485504235",
+      "last_fetched": "2026-12-01T00:55:57.538Z"
+    },
+    "https://wezard4u.tistory.com/429929": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "e9a4b6c072233a32190b4791d3393484168735b1d85a54a4c9652e21bb81c176",
+      "last_fetched": "2026-12-01T00:56:05.807Z"
+    },
+    "https://wezard4u.tistory.com/429930": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "fdec227623777be4bf7f60f29cbb562192f24d50f24ca4224339a4fb6e528a2b",
+      "last_fetched": "2026-12-01T00:56:03.805Z"
+    },
     "https://wezard4u.tistory.com/5847": {
       "etag": null,
       "last_modified": null,
@@ -7758,6 +7866,12 @@
       "source_sha256": "4859824ca29bfcc93e539df06a99efd6969f63956e4408e3b3a3f8f49161928d",
       "last_fetched": "2026-11-23T19:00:48.460Z"
     },
+    "https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean": {
+      "etag": "\"1796079399-gzip\"",
+      "last_modified": "Mon, 30 Nov 2026 22:56:39 GMT",
+      "source_sha256": "39bd8b4840c436b24eb7c9e00dae1998f24a8dc7602f471e4633de1e6961a185",
+      "last_fetched": "2026-12-01T00:55:57.593Z"
+    },
     "https://www.justice.gov/usao-dc/media/1402691/dl": {
       "etag": null,
       "last_modified": "Thu, 05 Jun 2025 17:36:13 GMT",
@@ -8536,6 +8650,12 @@
       "source_sha256": "54f43f19eca4334639e5f4e16c7df89813d9f9f9fdb03c6367fffab938ad3c78",
       "last_fetched": "2026-11-16T16:48:25.427Z"
     },
+    "https://www.silentpush.com/blog/nk-construction/": {
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 00:55:53 GMT",
+      "source_sha256": "07ca66ec98b18e3e39127cc2d0b116b2c9899dca807335bc74fce57f14301596",
+      "last_fetched": "2026-12-01T00:56:01.058Z"
+    },
     "https://www.silentpush.com/blog/nk-it-worker/": {
       "etag": null,
       "last_modified": "Mon, 16 Nov 2026 16:48:28 GMT",
@@ -8607,6 +8727,12 @@
       "last_modified": "Mon, 16 Nov 2026 06:15:26 GMT",
       "source_sha256": "cbeefd692d96d0cd2189268b7a968233453683279b3a1c044e0f9746a3ec3c0d",
       "last_fetched": "2026-11-16T16:49:06.265Z"
+    },
+    "https://www.stepsecurity.io/blog/polinrider-malware-open-source-pull-requests": {
+      "etag": null,
+      "last_modified": "Mon, 30 Nov 2026 16:49:09 GMT",
+      "source_sha256": "a63e76b00fcb5e2995c61e036fc6358ea18a71ffdb242d1e4607e9cd54e10b68",
+      "last_fetched": "2026-12-01T00:56:02.023Z"
     },
     "https://www.stormshield.com/news/cti-trigram-campaign": {
       "etag": null,
