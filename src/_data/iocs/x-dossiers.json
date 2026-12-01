@@ -166,6 +166,10 @@
     "pcaversaccio": {
       "publisher": "pcaversaccio (HackMD)",
       "account": "https://hackmd.io/@pcaversaccio"
+    },
+    "hackingbutlegal": {
+      "publisher": "Hacking But Legal (Jackie Singh)",
+      "account": "https://www.hackingbutlegal.com/"
     }
   },
   "dossiers": [
@@ -22392,6 +22396,138 @@
         }
       ],
       "note": "Analysis of the macOS application bundle 1inch-analysis.app, which the write-up says targeted Anton Bukov of 1inch and was sent by the fake security researcher Nick L. Franklin, attributed with high confidence to the AppleJeus / Citrine Sleet / UNC4736 team. The digests are MD5, SHA-1 and SHA-256 of 1inch-analysis.app.zip and of its main.jsbundle, in that order. The bundle fetches https://shelfai.io/api/config, evaluates the response, and downloads and opens the files it names; the two api/img paths are the ones the analysis recorded. The payloads had been removed before the analysis. Filed by hand: the scraper reads this source but its malicious-context gate does not reach the hash table, which sits under a directory listing."
+    },
+    {
+      "researcher": "hackingbutlegal",
+      "label": "Ritual / MetaPlay fake-interview repository fleet: operator organisations, Vercel loaders, C2",
+      "campaign": [
+        "Contagious Interview"
+      ],
+      "transcribed": "2026-12-01",
+      "posts": [
+        {
+          "url": "https://www.hackingbutlegal.com/p/north-korea-is-hiring",
+          "date": "2026-07-15"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/RitualProg",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/RitualGame",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/Bluwhale-Games",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/ritualPlay-Net",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/0G-Labs-IO",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "RitualProg/MetaPlay",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "RitualGame/MetaPlay",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "Bluwhale-Games/DeepWhale",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "ritualPlay-Net/RitualPlay",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "0G-Labs-IO/MGVerse",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "bitbucket.org/0g_labs/rollplay-i",
+          "post": 0
+        },
+        {
+          "ioc_type": "domain",
+          "value": "ritualhub.net",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "gamboracle.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "apiformeta.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "ip-testcheck.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "project-mjecx.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "oracle-reg-check.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "hosted_site",
+          "value": "ip-checking-notification-pic.vercel.app",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://gamboracle.vercel.app/api",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://apiformeta.vercel.app/api",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://ip-testcheck.vercel.app/api",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://project-mjecx.vercel.app/api",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "http://51.178.11.181:1224/api/checkStatus",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed from the indicator appendix of a first-hand account of a fake job approach impersonating Ritual, in which the author's business partner was asked to clone and run a trojanized fork. The scraper filed the post's addresses, IP addresses and loader hash but not its repositories, Vercel loaders or lookalike domain, which the appendix writes without a scheme. The five GitHub owners are the attacker-controlled organisations the post names (0G-Labs-IO impersonates 0G Labs, ritualPlay-Net, RitualProg and RitualGame impersonate Ritual, Bluwhale-Games impersonates Bluwhale); the repositories share base commit dab886d and the committer coinstar@gmail.com across a fleet of 40+ repositories. The Vercel hosts are stage-1 loaders (gamboracle and ipcheck-six first, then apiformeta, ip-testcheck and project-mjecx live on 12 July 2026, plus the stagers oracle-reg-check and ip-checking-notification-pic); stage 2 is port 1224 at /api/checkStatus. The post gives the same-actor tell as the config.js secrets Espsoft123# (MySQL password) and ly27lg35kci85tvgvl0zgbod4 (JWT secret), byte-identical across copies, the campaign ID env070722 and the base64 tag Y3Jhc2ggdGhlIGJhZCBndXlz. Not recorded: the reverse-DNS names the post marks as camouflage that belong to others (scimedopenpublisher.info, stayinsunshine.com, wanderingboxbar.com), and loader project names given without a full host. The recruiter the post names is held for review."
     }
   ],
   "unattributed_photos": [
