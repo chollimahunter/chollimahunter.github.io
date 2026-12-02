@@ -21175,6 +21175,30 @@
         "lazarus.day"
       ],
       "discovered": "2026-11-23"
+    },
+    {
+      "url": "https://x.com/moonlock_lab/status/2127391906976153626",
+      "publisher": "Moonlock",
+      "title": "Expanded BeaverTail sample collection and stage analysis",
+      "published": "2026-11-30",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Contagious Interview",
+        "BeaverTail"
+      ],
+      "discovered": "2026-12-02"
+    },
+    {
+      "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026",
+      "publisher": "Databricks",
+      "title": "What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk in 2026",
+      "published": "2026-11-23",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK"
+      ],
+      "discovered": "2026-12-02"
     }
   ]
 }
