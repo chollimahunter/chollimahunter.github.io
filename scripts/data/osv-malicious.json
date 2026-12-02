@@ -1,6 +1,6 @@
 {
   "_comment": "Written by scripts/enrich-osv-malicious.js: the OSV malicious-package advisories (MAL- ids) held for each indexed npm and PyPI package, looked up by name. An empty advisories list means OSV held none when checked. Packages the lookup could not answer are absent.",
-  "checked": "2026-11-30",
+  "checked": "2026-12-02",
   "items": [
     {
       "type": "npm_package",
@@ -230,6 +230,18 @@
           "published": "2026-04-23",
           "modified": "2026-07-09",
           "summary": "Malicious code in @nklkas/hyperliquid (npm)"
+        }
+      ]
+    },
+    {
+      "type": "npm_package",
+      "name": "@nomicsfoundation/hardhat-config",
+      "advisories": [
+        {
+          "id": "MAL-2025-5745",
+          "published": "2025-07-09",
+          "modified": "2025-07-11",
+          "summary": "Malicious code in @nomicsfoundation/hardhat-config (npm)"
         }
       ]
     },
@@ -3367,7 +3379,14 @@
     {
       "type": "npm_package",
       "name": "js-integer-log",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-20797",
+          "published": "2026-11-30",
+          "modified": "2026-11-30",
+          "summary": "Malicious code in js-integer-log (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -3432,7 +3451,14 @@
     {
       "type": "npm_package",
       "name": "js-tree-integer",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-20798",
+          "published": "2026-11-30",
+          "modified": "2026-11-30",
+          "summary": "Malicious code in js-tree-integer (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
