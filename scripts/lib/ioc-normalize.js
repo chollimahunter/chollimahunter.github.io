@@ -688,6 +688,9 @@ const HOSTED_SITE_HOSTS = [
   // InfinityFree's xo.je (its root page says so). The same Konni operator
   // moved its C2 to four xo.je subdomains in October 2026, per Frost's list.
   "xo.je",
+  // Another InfinityFree subdomain host; the watchlisted GitHub account
+  // phcamai lists chamai.wuaze.com as its website.
+  "wuaze.com",
 ];
 const HOSTED_SITE_PATTERN = new RegExp(
   String.raw`\b(?:https?:\/\/)?([a-z0-9][a-z0-9-]{1,60}\.(?:` +

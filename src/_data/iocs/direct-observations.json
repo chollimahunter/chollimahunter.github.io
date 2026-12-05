@@ -23923,6 +23923,32 @@
         }
       ],
       "note": "Hacking But Legal's report of 15 July 2026 describes a fleet of 40 or more fake-interview repositories impersonating Web3 companies, enumerable through their constant committer addresses, and lists webvlada2024@gmail.com among them. A commit search for that address on 1 December 2026 returned 773 commits across 36 repositories, the same 22-commit base history copied into each, authored as VladimirSimic2024 or sparkdev0917. Of the 36, fifteen belong to organisations or accounts created for the purpose (a single repository, no followers, a company's name: Ritual, 0G, Vana, Autonomys, RareEvo, Terminal 3, Bloxberg), several of them created between 17 and 30 November 2026, and each of the fifteen was read as text and carries the loader: controllers/auth.js decodes a base64 address and posts the whole process environment to it (axios.post(api, { ...process.env })), the address held in .env as AUTH_API, or in routes/api/auth.js as a base64 URL on port 1224 at /api/checkStatus. The decoded addresses are filed beside the repository that carries them; 167.114.215.75 was already indexed from Amsterdam Technologies. Nothing was run. The other repositories carrying the same history belong to long-established personal accounts that most likely cloned a lure (victims or researchers) and are not filed; four more fake-company repositories whose loader was not found in the usual files are held. The loader content was observed on 1 December 2026 and may since have been changed or removed."
+    },
+    {
+      "label": "Website linked from the phcamai GitHub profile (observed 4 December 2026)",
+      "researcher": "chollimahunter",
+      "transcribed": "2026-12-04",
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2128375905261339091",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://github.com/phcamai",
+          "date": "2026-12-04"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "hosted_site",
+          "value": "chamai.wuaze.com",
+          "post": 1
+        }
+      ],
+      "note": "The GitHub account phcamai, which browsercookies describes as a second login of the watchlisted account devguy83, lists this site in its profile's website field, read on 4 December 2026."
     }
   ]
 }

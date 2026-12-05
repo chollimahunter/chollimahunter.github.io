@@ -22528,6 +22528,219 @@
         }
       ],
       "note": "Transcribed from the indicator appendix of a first-hand account of a fake job approach impersonating Ritual, in which the author's business partner was asked to clone and run a trojanized fork. The scraper filed the post's addresses, IP addresses and loader hash but not its repositories, Vercel loaders or lookalike domain, which the appendix writes without a scheme. The five GitHub owners are the attacker-controlled organisations the post names (0G-Labs-IO impersonates 0G Labs, ritualPlay-Net, RitualProg and RitualGame impersonate Ritual, Bluwhale-Games impersonates Bluwhale); the repositories share base commit dab886d and the committer coinstar@gmail.com across a fleet of 40+ repositories. The Vercel hosts are stage-1 loaders (gamboracle and ipcheck-six first, then apiformeta, ip-testcheck and project-mjecx live on 12 July 2026, plus the stagers oracle-reg-check and ip-checking-notification-pic); stage 2 is port 1224 at /api/checkStatus. The post gives the same-actor tell as the config.js secrets Espsoft123# (MySQL password) and ly27lg35kci85tvgvl0zgbod4 (JWT secret), byte-identical across copies, the campaign ID env070722 and the base64 tag Y3Jhc2ggdGhlIGJhZCBndXlz. Not recorded: the reverse-DNS names the post marks as camouflage that belong to others (scimedopenpublisher.info, stayinsunshine.com, wanderingboxbar.com), and loader project names given without a full host. The recruiter the post names is held for review."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "konan-5/six-devs: npm postinstall dropper added by CoderPEPE",
+      "campaign": [
+        "DPRK (cluster unattributed)"
+      ],
+      "transcribed": "2026-12-04",
+      "aliases": [
+        "CoderPEPE",
+        "parikhpreyash4"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2128358913217343859",
+          "date": "2026-12-03"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "malicious_repository",
+          "value": "konan-5/six-devs",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/CoderPEPE",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/parikhpreyash4",
+          "post": 0
+        },
+        {
+          "ioc_type": "malicious_repository",
+          "value": "parikhpreyash4/systemd-network-helper-aa5c751f",
+          "post": 0
+        },
+        {
+          "ioc_type": "payload_url",
+          "value": "https://github.com/parikhpreyash4/systemd-network-helper-aa5c751f/releases/latest/download/gvfsd-network",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed by hand from the two images attached to the post, read at full resolution. The researcher describes the repository konan-5/six-devs, a Vite and TypeScript site for an agency called Sixdevs, as carrying a DPRK install-time dropper: an npm \"postinstall\" script that downloads the release asset gvfsd-network from parikhpreyash4/systemd-network-helper-aa5c751f to /tmp/.sshd and runs it in the background. According to the post the hook was added on 22 May 2026 by a single commit (5cd014b, \"chore: postinstall validation\") from the account CoderPEPE (GitHub id 160760406), and on 2 December 2026 the payload account, its repository and CoderPEPE no longer existed. The post does not say the repository owner konan-5 or the other committer to it wrote the hook, and neither account is recorded here."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "devguy83 and phcamai: watchlisted accounts collecting drone-navigation research",
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "transcribed": "2026-12-04",
+      "aliases": [
+        "devguy83",
+        "Sr.FS Engineer",
+        "Mikhailaa",
+        "phcamai",
+        "PowerDev",
+        "Powerhouse",
+        "blinkeye-lcm"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2128375905261339091",
+          "date": "2026-12-03"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/devguy83",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/phcamai",
+          "post": 0
+        },
+        {
+          "ioc_type": "github_profile",
+          "value": "https://github.com/blinkeye-lcm",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "skybluegis0508@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "allendable.song@mailfence.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "powerhouse.song@gmail.com",
+          "post": 0
+        },
+        {
+          "ioc_type": "email_address",
+          "value": "powerhouse.song@outlook.com",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed by hand from the four images attached to the post, read at full resolution; the addresses are shown defanged and are restored here. The researcher assesses as probable, not proven, that the people working through the GitHub account devguy83 (id 54128191, created 15 August 2019, earlier login Mikhailaa) and the second login phcamai (id 166808890) are North Korean IT workers, on the grounds that each of the three mailboxes behind the account appears on several researcher-compiled IT-worker watchlists, and on build artefacts tying both logins to one workstation whose 2024 clock ran nine hours ahead of GMT. blinkeye-lcm is described as a third login, signing as phcamai. The post says the account holds code and papers on GPS-free drone positioning, offline maps, thermal drone cameras and routing stealth drones past radar, and states that no North Korean state tasking is proven. A Mapbox account, a Skype display name, a Medium name and an Estonian-style commit name are also shown and are not recorded here."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "Alex Jin / Silver Tech: browser wallet on an operator workstation",
+      "campaign": [
+        "IT Worker Fraud"
+      ],
+      "transcribed": "2026-12-04",
+      "aliases": [
+        "Alex Jin",
+        "Silver Tech",
+        "Liu YingJie",
+        "Nicholas Goh"
+      ],
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2128344142451474654",
+          "date": "2026-12-03"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x20155f42FF373f9b1B1c82cc8d381bc532F039c7",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x0fa660f173A584D3E42CE101f9c8a02C057AF614",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x89B334C43952246a763193465439BF823CffC7c1",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0xa56F2979aAdEEBe292499Fb5DFB01B8Af2F45d51",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "TFpbKMPhExRFxcFJe3q33TSx9MfeUuyMEq",
+          "post": 0
+        },
+        {
+          "ioc_type": "wallet_address",
+          "value": "0x97Dee6068fDfD33e82385024B43018b476caD6F4",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed by hand from the images attached to the post, read at full resolution. The researcher describes one browser wallet on an operator workstation, under the persona set \"Alex Jin\" / \"Silver Tech\", holding four Ethereum-format accounts named Alex Jin, Alex Jin - 2, Liu YingJie and Nicholas Goh, and a TRON account; those five are the first five values here. The sixth is the address the operator gave a client in a message (\"My Metamask address\"). The post also lists 36 saved contacts from the wallet's address book, labelled with initials, nicknames and exchange names; they are counterparties and exchange deposit addresses rather than the operator's own accounts, and are not recorded here."
+    },
+    {
+      "researcher": "browsercookies",
+      "label": "One operator, three jobs: IT-worker mailboxes ending in 918",
+      "campaign": [
+        "IT Worker Fraud",
+        "Contagious Interview"
+      ],
+      "transcribed": "2026-12-04",
+      "posts": [
+        {
+          "url": "https://x.com/browsercookies/status/2128335425475612785",
+          "date": "2026-12-03"
+        }
+      ],
+      "indicators": [
+        {
+          "ioc_type": "username",
+          "value": "naomifujimura918",
+          "post": 0
+        },
+        {
+          "ioc_type": "username",
+          "value": "juhakoskinen918",
+          "post": 0
+        },
+        {
+          "ioc_type": "username",
+          "value": "masarufurushima918",
+          "post": 0
+        },
+        {
+          "ioc_type": "username",
+          "value": "rarosdev",
+          "post": 0
+        },
+        {
+          "ioc_type": "username",
+          "value": "arosgordan",
+          "post": 0
+        },
+        {
+          "ioc_type": "username",
+          "value": "liliukastepan",
+          "post": 0
+        },
+        {
+          "ioc_type": "username",
+          "value": "stepanliulkadev",
+          "post": 0
+        }
+      ],
+      "note": "Transcribed by hand from the five images attached to the post, read at full resolution. The researcher says all of the data comes from a single DPRK operator who worked as a remote IT worker from 2023 to 2026, ran a Contagious Interview lure from 17 to 25 September 2025 under a fake tutoring start-up, and recruited human fronts in May 2025. The values are the seven persona mailbox names the operator filed in September 2023; the post gives them without their mail domains, so they are recorded as user names. The post also lists six GitHub accounts whose repositories carry Contagious Interview-style loaders in their build-configuration files; it does not say the operator owns them, and they are not recorded here."
     }
   ],
   "unattributed_photos": [
