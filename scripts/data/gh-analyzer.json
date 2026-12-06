@@ -36216,6 +36216,18 @@
         "infraform"
       ]
     },
+    "nixfroasty": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "nixfroasty",
+      "status": "no report"
+    },
+    "nixsora": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "nixsora",
+      "status": "no report"
+    },
     "noahstoner": {
       "analyzed": "2026-10-07",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -36400,6 +36412,137 @@
       "mutual_indexed": [],
       "organizations": []
     },
+    "nova-blockchain": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "nova-blockchain",
+      "created_at": "2023-05-23T14:22:09Z",
+      "public_repos": 1,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 0,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "novustechllc": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "novustechllc",
+      "status": "no report"
+    },
+    "nulidev": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "nulidev",
+      "created_at": "2024-02-07T06:34:05Z",
+      "public_repos": 3,
+      "followers": 27,
+      "following": 20,
+      "original_repos": 3,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "dedicatedsoftdev@gmail.com"
+      ],
+      "commit_names": [
+        "Jan Kowalski",
+        "nulidev"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [
+        "CleverSofter",
+        "SoftwarePassioner",
+        "SrDev36428",
+        "TopRatedDev36428",
+        "VeteranSoftDev",
+        "blockbusterdev",
+        "eros1006",
+        "websparkledev"
+      ],
+      "followers_indexed": [
+        "CleverSofter",
+        "SoftwarePassioner",
+        "SrDev36428",
+        "TopRatedDev36428",
+        "blockbusterdev",
+        "eros1006",
+        "websparkledev"
+      ],
+      "mutual_indexed": [
+        "CleverSofter",
+        "SoftwarePassioner",
+        "SrDev36428",
+        "TopRatedDev36428",
+        "blockbusterdev",
+        "eros1006",
+        "websparkledev"
+      ],
+      "organizations": []
+    },
+    "nullbranches": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "nullbranches",
+      "created_at": "2024-04-11T06:25:44Z",
+      "public_repos": 1,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 1,
+      "forked_repos": 0,
+      "backdated_repos": 26,
+      "backdated_examples": [
+        {
+          "repo": "kazukitanaka78/mern-gymPanel",
+          "first_commit": "2021-10-27"
+        },
+        {
+          "repo": "kazukitanaka78/react-firebase-cardazon2",
+          "first_commit": "2021-09-18"
+        },
+        {
+          "repo": "kazukitanaka78/mern-alcoding-web-portal",
+          "first_commit": "2021-10-26"
+        },
+        {
+          "repo": "kazukitanaka78/react-tour-viewer",
+          "first_commit": "2021-10-06"
+        },
+        {
+          "repo": "anatolii0123/EducaFeedback_Laravel_Website",
+          "first_commit": "2021-11-22"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "darkhorse03111@gmail.com"
+      ],
+      "commit_names": [
+        "Darkhorse03111",
+        "nullbranches"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "oba24": {
       "analyzed": "2026-10-07",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -36422,6 +36565,115 @@
       "names_per_email_max": 0,
       "emails_per_name_max": 0,
       "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "oceandev610": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "OceanDev610",
+      "created_at": "2022-04-18T15:18:22Z",
+      "public_repos": 1,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 1,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "fairdev610@gmail.com"
+      ],
+      "commit_names": [
+        "Lazar",
+        "Lazar Petrovic"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "octa-pan": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "octa-pan",
+      "created_at": "2022-04-17T18:37:45Z",
+      "public_repos": 4,
+      "followers": 0,
+      "following": 4,
+      "original_repos": 3,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "aichannode",
+        "partnerofyou26"
+      ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "oleh-vu": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "oleh-vu",
+      "created_at": "2023-09-15T10:48:15Z",
+      "public_repos": 0,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 0,
+      "forked_repos": 0,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "DevWar777/Youtube-automaker",
+          "first_commit": "2023-04-22"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "oleksandr0811": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Oleksandr0811",
+      "created_at": "2021-12-29T15:55:15Z",
+      "public_repos": 5,
+      "followers": 4,
+      "following": 1,
+      "original_repos": 4,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [
+        "Oleksandr"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "oleksandr0811"
+      ],
       "following_indexed": [],
       "followers_indexed": [],
       "mutual_indexed": [],
@@ -36485,6 +36737,63 @@
       ],
       "organizations": []
     },
+    "oleksytn": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "oleksytn",
+      "status": "no report"
+    },
+    "omardiaz202": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "omardiaz202",
+      "status": "no report"
+    },
+    "omskiwdcvoiuyfd0998": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "omskiwdcvoiuyfd0998",
+      "status": "no report"
+    },
+    "onedev0411": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "OneDev0411",
+      "created_at": "2022-04-27T12:29:43Z",
+      "public_repos": 32,
+      "followers": 30,
+      "following": 62,
+      "original_repos": 32,
+      "forked_repos": 0,
+      "backdated_repos": 2,
+      "backdated_examples": [
+        {
+          "repo": "OneDev0411/Python-Django-ecommerce",
+          "first_commit": "2019-04-26"
+        },
+        {
+          "repo": "OneDev0411/staking-launchpad",
+          "first_commit": "2020-01-27"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "cryptoapple1109@gmail.com"
+      ],
+      "commit_names": [
+        "Full Stack Web Engineer",
+        "OneDev0411"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "onedev0411"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "onedev425": {
       "analyzed": "2026-10-07",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -36532,6 +36841,73 @@
         "Design-and-Code",
         "infraform"
       ]
+    },
+    "onlinedev-601": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "onlinedev-601",
+      "created_at": "2023-01-31T07:12:22Z",
+      "public_repos": 22,
+      "followers": 265,
+      "following": 52,
+      "original_repos": 20,
+      "forked_repos": 2,
+      "backdated_repos": 16,
+      "backdated_examples": [
+        {
+          "repo": "Advance-Ecommerce-in-laravel-7",
+          "first_commit": "2020-07-10"
+        },
+        {
+          "repo": "Canvas_LMS",
+          "first_commit": "2019-07-30"
+        },
+        {
+          "repo": "chatgpt-demo",
+          "first_commit": "2022-12-16"
+        },
+        {
+          "repo": "E-commerce-project-springBoot",
+          "first_commit": "2022-04-10"
+        },
+        {
+          "repo": "Health-O-Meter",
+          "first_commit": "2020-10-04"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "happysuperevil601@gmail.com"
+      ],
+      "commit_names": [
+        "anatoli",
+        "happysuperevil",
+        "happysuperevil601",
+        "onlinedev-601",
+        "onlinedev601",
+        "shappysuperevil601"
+      ],
+      "names_per_email_max": 5,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [
+        "SkyCaptainess",
+        "hdev505",
+        "uniwaydev"
+      ],
+      "followers_indexed": [
+        "AI0228",
+        "Luisa-m17",
+        "YouthDream0925",
+        "livedeveloper823",
+        "paramountsky9990",
+        "revoltig4sg",
+        "superdev947",
+        "vhkechichian",
+        "windev0609"
+      ],
+      "mutual_indexed": [],
+      "organizations": []
     },
     "onmetafox": {
       "analyzed": "2026-10-07",
@@ -36581,6 +36957,186 @@
         "SirBang"
       ],
       "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "oracle071": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "oracle071",
+      "created_at": "2024-09-20T13:32:40Z",
+      "public_repos": 5,
+      "followers": 0,
+      "following": 2,
+      "original_repos": 4,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 2,
+      "commit_emails": [
+        "mentholmenthy@gmail.com"
+      ],
+      "commit_names": [
+        "Oracle",
+        "oracle071"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "zerox-toml"
+      ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "ordinalking": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "OrdinalKing",
+      "created_at": "2022-08-02T18:54:06Z",
+      "public_repos": 117,
+      "followers": 71,
+      "following": 333,
+      "original_repos": 94,
+      "forked_repos": 23,
+      "backdated_repos": 17,
+      "backdated_examples": [
+        {
+          "repo": "OrdinalKing/ecommerce-by-react",
+          "first_commit": "2019-05-07"
+        },
+        {
+          "repo": "OrdinalKing/ecommerce-laravel-vue",
+          "first_commit": "2018-04-17"
+        },
+        {
+          "repo": "OrdinalKing/react-tic-tac-toe",
+          "first_commit": "2021-07-25"
+        },
+        {
+          "repo": "OrdinalKing/React-blabla-car",
+          "first_commit": "2021-08-31"
+        },
+        {
+          "repo": "OrdinalKing/commerce",
+          "first_commit": "2020-09-21"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "ordinal.king.9472@gmail.com"
+      ],
+      "commit_names": [
+        "OrdinalKing"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "ChallengeDev210",
+        "alexiva0806",
+        "dybbuk-dev",
+        "srfullstackwebdev",
+        "techwizard210"
+      ],
+      "followers_indexed": [
+        "ChallengeDev210",
+        "Thomas-Kebin",
+        "lovelyBestDev",
+        "techwizard210",
+        "uniwaydev"
+      ],
+      "mutual_indexed": [
+        "ChallengeDev210",
+        "techwizard210"
+      ],
+      "organizations": []
+    },
+    "oresttytarchuck1": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "OrestTytarchuck1",
+      "created_at": "2026-02-07T12:14:29Z",
+      "public_repos": 4,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 4,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "autumnhappyfamily@gmail.com"
+      ],
+      "commit_names": [
+        "OrestTytarchuck1"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "orgastrabytesync": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "orgastrabytesync",
+      "created_at": "2025-10-22T07:19:29Z",
+      "public_repos": 12,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 1,
+      "forked_repos": 11,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "sub-web3-social-platform",
+          "first_commit": "2017-12-03"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "ororopickpocket": {
+      "analyzed": "2026-12-06",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ororopickpocket",
+      "created_at": "2020-08-10T08:57:23Z",
+      "public_repos": 2,
+      "followers": 6,
+      "following": 1,
+      "original_repos": 0,
+      "forked_repos": 2,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "ororopickpocket@protonmail.com",
+        "ororosovryn@protonmail.com"
+      ],
+      "commit_names": [
+        "Ororo Pickpocket",
+        "ororopickpocket",
+        "ororosovryn"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [
+        "capitalist42"
+      ],
       "mutual_indexed": [],
       "organizations": []
     },
@@ -39388,5 +39944,5 @@
     }
   },
   "_comment": "gh-fake-analyzer (github.com/shortdoom/gh-fake-analyzer, by the Ketman Project) run over GitHub accounts in this index by .github/workflows/gh-analyzer.yml, summarized by scripts/gh-analyzer-summarize.js. Signals only: an account flagged here is not thereby attributed to anyone, and one that passes is not cleared. See docs/gh-fake-analyzer.md.",
-  "updated": "2026-12-05"
+  "updated": "2026-12-06"
 }
