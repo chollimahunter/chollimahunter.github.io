@@ -1,6 +1,6 @@
 {
   "_comment": "Written by scripts/enrich-osv-malicious.js: the OSV malicious-package advisories (MAL- ids) held for each indexed npm and PyPI package, looked up by name. An empty advisories list means OSV held none when checked. Packages the lookup could not answer are absent.",
-  "checked": "2026-11-30",
+  "checked": "2026-12-06",
   "items": [
     {
       "type": "npm_package",
@@ -230,6 +230,18 @@
           "published": "2026-04-23",
           "modified": "2026-07-09",
           "summary": "Malicious code in @nklkas/hyperliquid (npm)"
+        }
+      ]
+    },
+    {
+      "type": "npm_package",
+      "name": "@nomicsfoundation/hardhat-config",
+      "advisories": [
+        {
+          "id": "MAL-2025-5745",
+          "published": "2025-07-09",
+          "modified": "2025-07-11",
+          "summary": "Malicious code in @nomicsfoundation/hardhat-config (npm)"
         }
       ]
     },
@@ -669,7 +681,14 @@
     {
       "type": "npm_package",
       "name": "awesome-cli-builders",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21114",
+          "published": "2026-12-04",
+          "modified": "2026-12-04",
+          "summary": "Malicious code in awesome-cli-builders (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -1679,7 +1698,14 @@
     {
       "type": "npm_package",
       "name": "classnames-sub-folk",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21116",
+          "published": "2026-12-04",
+          "modified": "2026-12-04",
+          "summary": "Malicious code in classnames-sub-folk (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -3109,7 +3135,14 @@
     {
       "type": "npm_package",
       "name": "http-errors-cli",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21067",
+          "published": "2026-12-03",
+          "modified": "2026-12-03",
+          "summary": "Malicious code in http-errors-cli (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -3367,7 +3400,14 @@
     {
       "type": "npm_package",
       "name": "js-integer-log",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-20797",
+          "published": "2026-11-30",
+          "modified": "2026-11-30",
+          "summary": "Malicious code in js-integer-log (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -3432,7 +3472,14 @@
     {
       "type": "npm_package",
       "name": "js-tree-integer",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-20798",
+          "published": "2026-11-30",
+          "modified": "2026-11-30",
+          "summary": "Malicious code in js-tree-integer (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -4023,7 +4070,14 @@
     {
       "type": "npm_package",
       "name": "logs-bin",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21119",
+          "published": "2026-12-04",
+          "modified": "2026-12-04",
+          "summary": "Malicious code in logs-bin (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -4040,7 +4094,14 @@
     {
       "type": "npm_package",
       "name": "logs-dump",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21120",
+          "published": "2026-12-04",
+          "modified": "2026-12-04",
+          "summary": "Malicious code in logs-dump (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -5213,7 +5274,14 @@
     {
       "type": "npm_package",
       "name": "pino-pretty-logger",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21070",
+          "published": "2026-12-03",
+          "modified": "2026-12-03",
+          "summary": "Malicious code in pino-pretty-logger (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -5446,7 +5514,14 @@
     {
       "type": "npm_package",
       "name": "prettier-resolver",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21071",
+          "published": "2026-12-03",
+          "modified": "2026-12-03",
+          "summary": "Malicious code in prettier-resolver (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -6570,12 +6645,26 @@
     {
       "type": "npm_package",
       "name": "result-type-tool",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21123",
+          "published": "2026-12-04",
+          "modified": "2026-12-04",
+          "summary": "Malicious code in result-type-tool (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
       "name": "rjs-biginteger",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21124",
+          "published": "2026-12-04",
+          "modified": "2026-12-04",
+          "summary": "Malicious code in rjs-biginteger (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
@@ -9680,7 +9769,14 @@
     {
       "type": "npm_package",
       "name": "web-http-errors",
-      "advisories": []
+      "advisories": [
+        {
+          "id": "MAL-2026-21074",
+          "published": "2026-12-03",
+          "modified": "2026-12-03",
+          "summary": "Malicious code in web-http-errors (npm)"
+        }
+      ]
     },
     {
       "type": "npm_package",
