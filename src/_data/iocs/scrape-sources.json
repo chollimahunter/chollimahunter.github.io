@@ -21175,6 +21175,185 @@
         "lazarus.day"
       ],
       "discovered": "2026-11-23"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429937",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 법률사무소 경유 서울 동작경찰서 표적 공격을 의심이 되는 LNK 악성코드 분석-2026-xxxx 조X영님_고소인 의견서.lnk",
+      "published": "2026-12-06",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "북한",
+        "김수키"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://michalkoczwara.substack.com/p/tracking-lazarus-group-cryptocore",
+      "publisher": "MichaelKoczwara",
+      "title": "Tracking Lazarus Group CryptoCore Infrastructure Through Certificates and Historical Records",
+      "published": "2026-12-06",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "Lazarus",
+        "BlueNoroff"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://research.veryserious.systems/dprk-infrastructure-mapped",
+      "publisher": "VerySeriousSystems",
+      "title": "Putting DPRK infrastructure on the map",
+      "published": "2026-12-06",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Kimsuky",
+        "Moonstone Sleet",
+        "PolinRider",
+        "UNC5342"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://opensourcemalware.com/blog/the-opensourcemalwareshow-episode32",
+      "publisher": "OpenSourceMalware",
+      "title": "The OpenSourceMalware Show #32",
+      "published": "2026-12-05",
+      "feed": "https://opensourcemalware.com/rss.xml",
+      "matched_terms": [
+        "PolinRider"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/polinrider-otter-warrior-hirelens",
+      "publisher": "FullCheckSecurity",
+      "title": "One day mapping PolinRider from both ends: Otter Warrior, a recruiter tool that asks for your GitHub token, and what the operators are doing this week",
+      "published": "2026-12-05",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Contagious Interview",
+        "OtterCookie",
+        "PolinRider",
+        "UNC5342"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://fullchecksecurity.com/posts/polinrider-bot-server-editor-injection/",
+      "publisher": "FullCheckSecurity",
+      "title": "PolinRider hands its victims to a second server that rewrites VS Code, Cursor and npm on its own",
+      "published": "2026-12-04",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Famous Chollima",
+        "Chollima",
+        "Contagious Interview",
+        "PolinRider"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://opensourcemalware.com/blog/polinrider-redundancy-eslint-gitlab",
+      "publisher": "OpenSourceMalware",
+      "title": "PolinRider Improves Redundancy with Fake ESLint Task and Fake API Key",
+      "published": "2026-12-03",
+      "feed": "https://opensourcemalware.com/rss.xml",
+      "matched_terms": [
+        "North Korea",
+        "PolinRider"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://www.dtex.ai/blog/michael-barnhart-joins-dtex/",
+      "publisher": "DTEX Systems",
+      "title": "DTEX Taps Intelligence Expert Michael Barnhart to Counter Nation State Insider Threats",
+      "published": "2026-12-03",
+      "feed": "https://www.dtex.ai/sitemap_index.xml",
+      "matched_terms": [
+        "DPRK"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429935",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 두나무 업비트 준법 감시팀으로 위장한 악성코드-자금출처 소명서",
+      "published": "2026-12-03",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "북한",
+        "김수키"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://www.securonix.com/blog/threatwatch-monthly-intelligence-insights-october-2026",
+      "publisher": "Securonix",
+      "title": "Securonix ThreatWatch Monthly Intelligence Insights – October 2026",
+      "published": "2026-12-02",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "Lazarus",
+        "Kimsuky"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://research.veryserious.systems/inside-the-dprks-overlord-campaign/",
+      "publisher": "VerySeriousSystems",
+      "title": "Inside the DPRK's Overlord campaign",
+      "published": "2026-12-02",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Kimsuky"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+      "publisher": "SecurityAlliance",
+      "title": "SEAL weekly stats: 25 Nov - 1 Dec, 2026",
+      "published": "2026-12-01",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Konni",
+        "Contagious Interview",
+        "UNC1069"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://medium.com/@shubhandrew/analysis-of-a-javascript-file-attributed-to-dprk-actors-7b774e4154d9",
+      "publisher": "Shubho57",
+      "title": "Analysis of a Javascript File (Attributed to DPRK Actors)",
+      "published": "2026-11-30",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK"
+      ],
+      "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://x.com/moonlock_lab/status/2127391906976153626",
+      "publisher": "Moonlock",
+      "title": "Expanded BeaverTail sample collection and stage analysis",
+      "published": "2026-11-30",
+      "feed": "https://lazarus.day/reports/feed/",
+      "matched_terms": [
+        "DPRK",
+        "Contagious Interview",
+        "BeaverTail"
+      ],
+      "discovered": "2026-12-07"
     }
   ]
 }
