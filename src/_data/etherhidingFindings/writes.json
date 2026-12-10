@@ -1,6 +1,6 @@
 {
   "_comment": "Written by scripts/hunt-etherhiding.js --writes: each watchlisted contract's write transactions, keyed chain:address, decoded from calldata and rotation events as text. Shown on the contract's indicator page.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-09",
   "contracts": {
     "bsc:0x0dc18c881a46e37de9703c390535cdb285d37a16": [
       {
@@ -56,6 +56,15 @@
         "values": [
           "STARTKXJFr+OU2YJ3Gqx/vNehUKcajLew0V+421JREU7ihyI=FINISH"
         ]
+      },
+      {
+        "tx": "0x9a2ada4f7e32b0f9fd4a10b91979a1bb68c9471b0b7c9e2331204e1136274a33",
+        "date": "2026-12-03",
+        "from": "0xe6975e14513283a5161ca883437a4e4b7298f1ca",
+        "method": "0x3d7403a3",
+        "values": [
+          "START7Y9oUU9VJ4xX2CAF3NdbW06UKaldZj9UG6vujpnzOAY=FINISH"
+        ]
       }
     ],
     "bsc:0x1088cd8bb283bc88e72bf74d26c817a232b177db": [
@@ -93,6 +102,15 @@
         "method": "0x3d7403a3",
         "values": [
           "STARTgc+y6dga2zCGBweEfKEsR+p8fy+Ls7xHN8SHIHNw8YA=FINISH"
+        ]
+      },
+      {
+        "tx": "0xbb7a4914c0630e43b66e483506038d136d00bad88cfba9836513206ae1c8862d",
+        "date": "2026-12-03",
+        "from": "0xe6975e14513283a5161ca883437a4e4b7298f1ca",
+        "method": "0x3d7403a3",
+        "values": [
+          "STARTxurQdXK22/sEuJvtm9B8mEhuibdg6w3/m3GhDGTV6vY=FINISH"
         ]
       }
     ],
@@ -7334,6 +7352,15 @@
         "values": [
           "STARTmAIZQe/Wv4hfACGGArLpVm5AOxSUZh6xpEW3h0jJ4AQ=FINISH"
         ]
+      },
+      {
+        "tx": "0x2e6365470c0e109c25d796749f620310a4d6d819ecc67358d0118200e7c7f342",
+        "date": "2026-12-03",
+        "from": "0xe6975e14513283a5161ca883437a4e4b7298f1ca",
+        "method": "0x3d7403a3",
+        "values": [
+          "STARTfsEq6atn6Fh3l0Qr+jlOzYS+sjw9ILdTNteEnhOo1oI=FINISH"
+        ]
       }
     ],
     "bsc:0xd210e8a9f22bc5b4c9b3982ed1c2e702d66a8a5e": [
@@ -7428,6 +7455,15 @@
         "values": [
           "STARTiZp3nUZkX39SomOruhZcFMxAkv97YaX5P7jbj1NBeAE=FINISH"
         ]
+      },
+      {
+        "tx": "0x67bb6bbb9f4b5a58c3e228ff94a12016c7bb2fa8a394a01c5275a0e711c02f50",
+        "date": "2026-12-03",
+        "from": "0xe6975e14513283a5161ca883437a4e4b7298f1ca",
+        "method": "0x3d7403a3",
+        "values": [
+          "STARTV4mEQrHTS5uypw8t/hLRwmodg3eyrYHZz5+krdBuGTI=FINISH"
+        ]
       }
     ],
     "bsc:0xf4852d108394a87c5a595d522683be586cf0cb4f": [
@@ -7501,6 +7537,15 @@
         "method": "0x3d7403a3",
         "values": [
           "START8QhlprQLYkwVaikntxRFk0lLxuSm1fTVUFDPSOVIdjc=FINISH"
+        ]
+      },
+      {
+        "tx": "0x33b26fc217026eca29cffeb1bb0255466a7f5288fcb03c7dbef82ce85c3bb586",
+        "date": "2026-12-03",
+        "from": "0xe6975e14513283a5161ca883437a4e4b7298f1ca",
+        "method": "0x3d7403a3",
+        "values": [
+          "STARTUjBMVs6FLXaAgduZW7f7yxdfX2i8wxv0XITQZsRXXRg=FINISH"
         ]
       }
     ],
@@ -9345,6 +9390,15 @@
         "method": "0xebaac771",
         "values": [
           "https://tefhvibe.com"
+        ]
+      },
+      {
+        "tx": "0x0b799ae5b5001c73eac68b83e64f40fd8d540e00da7ed019a18864180de0aa82",
+        "date": "2026-12-05",
+        "from": "0xbecfc3f9eb36e6ec0e54f7a6627da7ef648f8f01",
+        "method": "0xebaac771",
+        "values": [
+          "https://licrafta.com"
         ]
       }
     ],
