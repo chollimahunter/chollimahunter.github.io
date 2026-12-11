@@ -2334,6 +2334,20 @@ function isEmailFragment(prose, index, match) {
   return UUID_IN_LOCAL_PART.test(local);
 }
 
+/**
+ * A dotted quad that is only a run of labels inside a hostname: the reverse-DNS
+ * names hosting providers give their servers, such as
+ * 104.225.126.216.static.cloudzy.com or static.186.37.216.95.clients.your-server.de.
+ * The quad there is the server's address written backwards, so reading it as
+ * an IP publishes an address nobody reported.
+ */
+function isIpv4InHostname(prose, index, match) {
+  const text = String(prose);
+  const end = index + String((Array.isArray(match) ? match[0] : match) || "").length;
+  if (/^\.[A-Za-z]/.test(text.slice(end, end + 2))) return true;
+  return index >= 2 && /[A-Za-z0-9-]\.$/.test(text.slice(index - 2, index));
+}
+
 function isExcludedEmail(email, opts = {}) {
   const [local, domain] = email.split("@");
   if (!local || !domain) return true;
@@ -2744,6 +2758,7 @@ module.exports = {
   normalizeAsn,
   isExcludedEmail,
   isEmailFragment,
+  isIpv4InHostname,
   isExcludedUrl,
   accountsOwningSources,
   withScheme,

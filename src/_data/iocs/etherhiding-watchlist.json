@@ -18677,5 +18677,29 @@
       }
     ],
     "date_added": "2026-12-01"
+  },
+  {
+    "id": "ncctl-macos-clickfix-contract-f7ca7d36",
+    "ioc_type": "smart_contract_address",
+    "value": "0xf7ca7d3614224f807202696ecfe32de055a38832",
+    "chain": "ethereum",
+    "campaign": [
+      "EtherHiding"
+    ],
+    "description": "Ethereum contract from which a Rust macOS implant (ncctl), delivered by ClickFix, reads an encrypted list of its servers over public RPC: two Tor onion services and one clearnet host (api.magicrypt.org, per SEAL). SEAL reports the contract also holds per-target enable flags; the implant sat on a victim host from July 2026 at the latest until the wallet was drained in late November. This site confirmed on 10 December 2026 that the address holds deployed contract code (a proxy) on Ethereum mainnet.",
+    "malware_family": "ncctl",
+    "confidence_level": "low",
+    "attribution_doubt": "SEAL lists this case among the week's incidents and tags its delivery domain ClearFake; it names no actor for it, and its one DPRK incident that week is a separate case. No published source ties this contract to North Korea.",
+    "sources": [
+      {
+        "title": "SEAL weekly stats: 25 Nov - 1 Dec, 2026",
+        "url": "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026",
+        "publisher": "Security Alliance",
+        "date": "2026-12-01",
+        "type": "threat_intel_report",
+        "quote": "Implant (ncctl): no hardcoded C2. It reads an encrypted server list from an Ethereum mainnet contract over public RPC (EtherHiding): two onion services, reached with an embedded Tor client, and one clearnet host. The contract also holds per-target enable flags."
+      }
+    ],
+    "date_added": "2026-12-10"
   }
 ]

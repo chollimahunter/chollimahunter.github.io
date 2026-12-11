@@ -104,6 +104,7 @@ const {
   isVictimSection,
   isExcludedEmail,
   isEmailFragment,
+  isIpv4InHostname,
   isExcludedUrl,
   accountsOwningSources,
   hostOf,
@@ -411,7 +412,9 @@ const EXTRACTORS = [
     display: (value, raw) => (raw && String(raw).toLowerCase() !== value ? String(raw) : null),
   },
   {
-    // No guard, the same shape as email_address: normalizeIpv4 already drops
+    // The one guard drops a quad that is part of a hostname (a reverse-DNS
+    // name such as 104.225.126.216.static.cloudzy.com); see isIpv4InHostname.
+    // No context gate, the same shape as email_address: normalizeIpv4 already drops
     // private, loopback, reserved and documentation ranges (isReservedIpv4 in
     // ioc-normalize.js), and that exclusion is doing the same job the seed-host
     // and role-address denylists do for other types. A positive malicious-
@@ -425,6 +428,7 @@ const EXTRACTORS = [
     ioc_type: "ip_address",
     pattern: IPV4_PATTERN,
     normalize: normalizeIpv4,
+    guard: (prose, index, match) => !isIpv4InHostname(prose, index, match),
     display: () => null,
   },
   {
