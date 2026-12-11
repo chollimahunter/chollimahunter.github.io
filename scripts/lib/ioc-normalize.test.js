@@ -392,6 +392,19 @@ test("the payload URL host list is apexes, and a service host alone is not a dom
   assert.equal(isExcludedDomain("api.npoint.io"), true);
 });
 
+test("ip_address extraction skips a quad that is part of a reverse-DNS hostname", () => {
+  const { extractFrom } = require("../scrape-dprk-iocs.js");
+  const ips = (prose) =>
+    extractFrom(prose, [], {})
+      .filter((a) => a.ioc_type === "ip_address")
+      .map((a) => a.value);
+
+  assert.deepEqual(ips("The C2 at 216.126.225.104 has rDNS 104.225.126.216.static.cloudzy.com and stays live."), ["216.126.225.104"]);
+  assert.deepEqual(ips("Hetzner host 95.216.37.186 static.186.37.216.95.clients.your-server.de was used for staging."), ["95.216.37.186"]);
+  // An address closing a sentence is still an address.
+  assert.deepEqual(ips("The malware beacons to 45.61.150.31. It then sleeps."), ["45.61.150.31"]);
+});
+
 test("payload_url extraction: listed hosts in malicious context, and hostile table rows", () => {
   const { extractFrom } = require("../scrape-dprk-iocs.js");
   const values = (prose) =>
