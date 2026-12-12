@@ -41399,6 +41399,478 @@
       ],
       "organizations": []
     },
+    "ripaelit": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ripaelit",
+      "created_at": "2022-09-04T05:52:58Z",
+      "public_repos": 64,
+      "followers": 264,
+      "following": 344,
+      "original_repos": 64,
+      "forked_repos": 0,
+      "backdated_repos": 30,
+      "backdated_examples": [
+        {
+          "repo": ".NET-CORE-5.0-Microservice-TicketSellingPlatform",
+          "first_commit": "2021-04-08"
+        },
+        {
+          "repo": "2048",
+          "first_commit": "2022-01-08"
+        },
+        {
+          "repo": "alpine-php-wordpress",
+          "first_commit": "2015-04-20"
+        },
+        {
+          "repo": "alura-imersao-java",
+          "first_commit": "2022-07-24"
+        },
+        {
+          "repo": "cariber-nestjs",
+          "first_commit": "2021-12-24"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "ripaelit1111@gmail.com"
+      ],
+      "commit_names": [
+        "Colin Svensson",
+        "DESKTOP-KF9U84V\\Administrator",
+        "Teofil K",
+        "ripaelit"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [
+        "Forest410",
+        "bstar0406",
+        "lovelyBestDev",
+        "smartgeek1003",
+        "strong-728",
+        "webgently"
+      ],
+      "followers_indexed": [
+        "Forest410",
+        "dev8118",
+        "hiddenmyth",
+        "ironcg20",
+        "smartgeek1003",
+        "super124dev",
+        "uniwaydev"
+      ],
+      "mutual_indexed": [
+        "Forest410",
+        "smartgeek1003"
+      ],
+      "organizations": []
+    },
+    "risingdeveloper1982": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "risingdeveloper1982",
+      "created_at": "2023-04-06T18:47:50Z",
+      "public_repos": 19,
+      "followers": 33,
+      "following": 135,
+      "original_repos": 10,
+      "forked_repos": 9,
+      "backdated_repos": 4,
+      "backdated_examples": [
+        {
+          "repo": "invoice-generator",
+          "first_commit": "2021-09-06"
+        },
+        {
+          "repo": "landing-page-gatsby",
+          "first_commit": "2021-11-30"
+        },
+        {
+          "repo": "nova-google-analytics",
+          "first_commit": "2018-08-24"
+        },
+        {
+          "repo": "Shopify",
+          "first_commit": "2021-08-16"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "sprysoul0908@gmail.com"
+      ],
+      "commit_names": [
+        "JohnWickle",
+        "Mona Lisa",
+        "Pablo Yorio",
+        "Rising Developer",
+        "risingdeveloper1982"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 2,
+      "dprk_naming": [
+        "risingdeveloper1982"
+      ],
+      "following_indexed": [
+        "windev0609"
+      ],
+      "followers_indexed": [
+        "AI0228",
+        "windev0609"
+      ],
+      "mutual_indexed": [
+        "windev0609"
+      ],
+      "organizations": []
+    },
+    "ritualai-hub": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ritualai-hub",
+      "status": "no report"
+    },
+    "ritualaihub": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ritualaihub",
+      "status": "no report"
+    },
+    "ritualtech-game": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ritualtech-game",
+      "status": "no report"
+    },
+    "ritualzhub": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ritualzhub",
+      "status": "no report"
+    },
+    "rizzolib": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rizzolib",
+      "status": "no report"
+    },
+    "rkama411": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rkama411",
+      "status": "no report"
+    },
+    "rmonet1203": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rmonet1203",
+      "created_at": "2023-04-20T17:59:52Z",
+      "public_repos": 14,
+      "followers": 193,
+      "following": 51,
+      "original_repos": 14,
+      "forked_repos": 0,
+      "backdated_repos": 3,
+      "backdated_examples": [
+        {
+          "repo": "docker_nginx",
+          "first_commit": "2020-12-09"
+        },
+        {
+          "repo": "shopping_cart_mern",
+          "first_commit": "2016-04-15"
+        },
+        {
+          "repo": "web-dialer",
+          "first_commit": "2022-06-14"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "rmonet1203@gmail.com"
+      ],
+      "commit_names": [
+        "Everyone2017123",
+        "dev_master",
+        "rmonet1203"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 2,
+      "dprk_naming": [
+        "rmonet1203"
+      ],
+      "following_indexed": [
+        "lovelyBestDev"
+      ],
+      "followers_indexed": [
+        "TopCodeBeast",
+        "YehorSamafalov"
+      ],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "robanet": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "robanet",
+      "created_at": "2020-10-29T07:40:44Z",
+      "public_repos": 11,
+      "followers": 0,
+      "following": 7,
+      "original_repos": 4,
+      "forked_repos": 7,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "robanet@gmx.com"
+      ],
+      "commit_names": [
+        "robanet"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "robpark04": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "robpark04",
+      "status": "no report"
+    },
+    "rochaevertondev": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rochaevertondev",
+      "created_at": "2022-04-26T00:30:36Z",
+      "public_repos": 19,
+      "followers": 16,
+      "following": 56,
+      "original_repos": 15,
+      "forked_repos": 4,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "rochaevertondev@gmail.com"
+      ],
+      "commit_names": [
+        "Rocha Everton",
+        "RochaEverton",
+        "everton",
+        "rochaevertondev"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "rochelle128": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Rochelle128",
+      "created_at": "2025-12-18T05:11:27Z",
+      "public_repos": 1,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 1,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "rockdev055": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rockdev055",
+      "created_at": "2017-07-22T04:44:22Z",
+      "public_repos": 85,
+      "followers": 10,
+      "following": 11,
+      "original_repos": 42,
+      "forked_repos": 43,
+      "backdated_repos": 3,
+      "backdated_examples": [
+        {
+          "repo": "laravel-mix",
+          "first_commit": "2017-01-27"
+        },
+        {
+          "repo": "silent-auction",
+          "first_commit": "2017-04-16"
+        },
+        {
+          "repo": "yoap",
+          "first_commit": "2017-05-01"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "rockdev055@gmail.com"
+      ],
+      "commit_names": [
+        "rockdev",
+        "rockdev055"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "dybbuk-dev",
+        "lionguru",
+        "mlhiq"
+      ],
+      "followers_indexed": [
+        "lionguru"
+      ],
+      "mutual_indexed": [
+        "lionguru"
+      ],
+      "organizations": []
+    },
+    "rocktxoi": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rocktxoi",
+      "status": "no report"
+    },
+    "rockydanielrichard": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rockydanielrichard",
+      "status": "no report"
+    },
+    "rom84u": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Rom84U",
+      "created_at": "2024-02-05T08:42:55Z",
+      "public_repos": 1,
+      "followers": 29,
+      "following": 22,
+      "original_repos": 0,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "RealDiligent"
+      ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "romanharazha": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "RomanHarazha",
+      "created_at": "2022-10-25T08:41:27Z",
+      "public_repos": 6,
+      "followers": 11,
+      "following": 11,
+      "original_repos": 3,
+      "forked_repos": 3,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "EmilLa1",
+        "SeanJones11",
+        "ThePinion",
+        "belbazanas",
+        "cristttt",
+        "eddieda1",
+        "girlbuzz",
+        "itayplav",
+        "jocadefichain",
+        "kanbei0605",
+        "shanelka-here"
+      ],
+      "followers_indexed": [
+        "EmilLa1",
+        "SeanJones11",
+        "ThePinion",
+        "belbazanas",
+        "cristttt",
+        "eddieda1",
+        "girlbuzz",
+        "itayplav",
+        "jocadefichain",
+        "kanbei0605",
+        "shanelka-here"
+      ],
+      "mutual_indexed": [
+        "EmilLa1",
+        "SeanJones11",
+        "ThePinion",
+        "belbazanas",
+        "cristttt",
+        "eddieda1",
+        "girlbuzz",
+        "itayplav",
+        "jocadefichain",
+        "kanbei0605",
+        "shanelka-here"
+      ],
+      "organizations": []
+    },
+    "romanobichi": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "romanobichi",
+      "created_at": "2025-05-30T18:30:55Z",
+      "public_repos": 3,
+      "followers": 0,
+      "following": 5,
+      "original_repos": 2,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "romandoroshenko456@gmail.com"
+      ],
+      "commit_names": [
+        "romanobichi"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "devpulse-star",
+        "oxtechdare"
+      ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "romansiuma": {
       "analyzed": "2026-11-19",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -41451,6 +41923,12 @@
       "followers_indexed": [],
       "mutual_indexed": [],
       "organizations": []
+    },
+    "rominamabelramirez": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rominamabelramirez",
+      "status": "no report"
     },
     "rossryuli": {
       "analyzed": "2026-10-07",
