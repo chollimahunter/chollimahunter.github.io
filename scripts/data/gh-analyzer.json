@@ -40265,6 +40265,198 @@
       "mutual_indexed": [],
       "organizations": []
     },
+    "raulrivas302": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "RaulRivas302",
+      "created_at": "2022-12-07T16:17:45Z",
+      "public_repos": 51,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 50,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "raulrivas.pro24@gmail.com",
+        "raulrivas.works@gmail.com"
+      ],
+      "commit_names": [
+        "Raul",
+        "Raul Rivas",
+        "RaulRivas302",
+        "raul",
+        "unknown"
+      ],
+      "names_per_email_max": 5,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "realdiligent": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "RealDiligent",
+      "created_at": "2024-03-19T21:05:29Z",
+      "public_repos": 60,
+      "followers": 958,
+      "following": 2308,
+      "original_repos": 8,
+      "forked_repos": 52,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "RealDiligent/react-diagrams",
+          "first_commit": "2018-01-18"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "brave.challenge007@gmail.com"
+      ],
+      "commit_names": [
+        "RealDiligent",
+        "RealDiligentDev"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [
+        "Forest410",
+        "bstar0406",
+        "firstninja111",
+        "morganm94",
+        "web3batman"
+      ],
+      "followers_indexed": [
+        "Forest410",
+        "Luisa-m17",
+        "PixelPanther714",
+        "Pookie0717",
+        "Rom84U",
+        "TopSecretStar",
+        "apollon282",
+        "artemsyvko",
+        "bestengineer1112",
+        "dreamsoft07",
+        "hi-tech-AI",
+        "rustsol114"
+      ],
+      "mutual_indexed": [
+        "Forest410"
+      ],
+      "organizations": []
+    },
+    "realfraction": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "realfraction",
+      "status": "no report"
+    },
+    "realhardworkingdeveloper": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "realhardworkingdeveloper",
+      "status": "no report"
+    },
+    "realitian": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Realitian",
+      "created_at": "2016-12-08T04:45:17Z",
+      "public_repos": 238,
+      "followers": 20,
+      "following": 231,
+      "original_repos": 32,
+      "forked_repos": 206,
+      "backdated_repos": 2,
+      "backdated_examples": [
+        {
+          "repo": "Realitian/Killer",
+          "first_commit": "2015-05-15"
+        },
+        {
+          "repo": "Realitian/PowerSystem3D",
+          "first_commit": "2008-11-10"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "infinite.reality.solution@gmail.com"
+      ],
+      "commit_names": [
+        "Infinite Reality",
+        "Infinite Reality Solution",
+        "InfiniteReality",
+        "Realitian",
+        "Realtian",
+        "Technical Provider",
+        "realitian"
+      ],
+      "names_per_email_max": 7,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "realtoma": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "realtoma",
+      "status": "no report"
+    },
+    "reauheau": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "reauheau",
+      "status": "no report"
+    },
+    "red-rose515": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "RED-ROSE515",
+      "created_at": "2023-09-26T18:51:28Z",
+      "public_repos": 45,
+      "followers": 8,
+      "following": 20,
+      "original_repos": 10,
+      "forked_repos": 35,
+      "backdated_repos": 2,
+      "backdated_examples": [
+        {
+          "repo": "RED-ROSE515/Fake-S3",
+          "first_commit": "2016-09-04"
+        },
+        {
+          "repo": "RED-ROSE515/BCR",
+          "first_commit": "2023-02-11"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "albertchess990919@gmail.com"
+      ],
+      "commit_names": [
+        "AlbertCHess",
+        "Red Rose",
+        "Red-Rose515"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [
+        "together320"
+      ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "redbird1218": {
       "analyzed": "2026-10-07",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -40302,6 +40494,590 @@
       ],
       "organizations": []
     },
+    "redmon540": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "redmon540",
+      "status": "no report"
+    },
+    "reichenausteve-cloud": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "reichenausteve-cloud",
+      "created_at": "2025-09-03T10:06:55Z",
+      "public_repos": 8,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 7,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "reichenausteve@gmail.com"
+      ],
+      "commit_names": [
+        "reichenausteve-cloud"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "relforce": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "relforce",
+      "created_at": "2023-09-28T15:54:38Z",
+      "public_repos": 18,
+      "followers": 6,
+      "following": 0,
+      "original_repos": 7,
+      "forked_repos": 11,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "ren-418": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ren-418",
+      "created_at": "2018-04-11T08:13:10Z",
+      "public_repos": 40,
+      "followers": 55,
+      "following": 53,
+      "original_repos": 39,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 1,
+      "commit_emails": [
+        "mrsteevtvw418@gmail.com"
+      ],
+      "commit_names": [
+        "Ren",
+        "maestro418",
+        "ren-418",
+        "unknown"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [
+        "BeautifulMoon211",
+        "maestro418",
+        "shinytrend"
+      ],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "renawolford6": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "renawolford6",
+      "created_at": "2021-12-21T14:12:53Z",
+      "public_repos": 51,
+      "followers": 1,
+      "following": 0,
+      "original_repos": 47,
+      "forked_repos": 4,
+      "backdated_repos": 42,
+      "backdated_examples": [
+        {
+          "repo": "Angular-ng2-module",
+          "first_commit": "2017-01-02"
+        },
+        {
+          "repo": "asset-relocator-loader-webpack",
+          "first_commit": "2019-06-26"
+        },
+        {
+          "repo": "C-Sharp-Functional-Extension",
+          "first_commit": "2021-07-19"
+        },
+        {
+          "repo": "changelog-maker-javascript",
+          "first_commit": "2015-07-23"
+        },
+        {
+          "repo": "config-array-repo",
+          "first_commit": "2021-03-19"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "amber.gapinski8@gmail.com",
+        "anna.bartel826@gmail.com",
+        "renawolford.dev@gmail.com"
+      ],
+      "commit_names": [
+        "=",
+        "Aaron Chong",
+        "Adam Vernon",
+        "Adlan Razalan",
+        "Alberto Iglesias",
+        "Alex Ivanov",
+        "Alex Kio",
+        "Alex Wolf",
+        "AlexMost",
+        "Alexander Fenster",
+        "AlexanderLihodievskiy",
+        "Ally Murray",
+        "Alper Ebicoglu",
+        "Amber Gapinski",
+        "Andrei Andreev",
+        "Andrew Bromwich",
+        "Andrew Clark",
+        "Andrew Murray",
+        "Anna Bartel",
+        "Anthony Bronkema",
+        "Anton",
+        "Anton Litvinov",
+        "Anze Vavpetic",
+        "Aras Pranckevicius",
+        "Arjun Mehta",
+        "Arthur Silva",
+        "Austin Mason",
+        "Ben Hardill",
+        "Ben Villalobos",
+        "Benjo Kho",
+        "Beth Griggs",
+        "Bob Linthorst",
+        "Borewit",
+        "Briggs Elsperger",
+        "Bryan English",
+        "Casey Dallavalle",
+        "Cathal Colgan",
+        "Chen Fengyuan",
+        "Chet Husk",
+        "Chris Buckley",
+        "Chris Watts",
+        "Christian James Welly",
+        "Cody Loyd",
+        "Cody Swartz",
+        "Colin McDonnell",
+        "Cristiano Suzuki",
+        "DESKTOP-HSO41AP\\Vlad",
+        "Dan Abramov",
+        "Daniel Hirtzbruch",
+        "Daniel Hompanera",
+        "Daniel Wirtz",
+        "Dave Conway-Jones",
+        "Dave Moore",
+        "David Whitaker",
+        "Dawid Treściński",
+        "DerekMa",
+        "Devin Canterberry",
+        "Diede Exterkate",
+        "Diego Rocha",
+        "Dominik Oswald",
+        "DouglasMV",
+        "Dāvis",
+        "Ecksi",
+        "Ed Parry",
+        "Edwin Anciani",
+        "Elise Shanholtz",
+        "Elmer Thomas",
+        "Eric Erhardt",
+        "Erik Silkensen",
+        "Evgeniy Lazarev",
+        "Farid Bekran",
+        "Federico Brigante",
+        "Fengyuan Chen",
+        "Filip Tammergård",
+        "Gabriel Genê",
+        "Gabriel Munteanu",
+        "Gareth Whittaker",
+        "Garett Bass",
+        "GitHub",
+        "Giuseppe",
+        "Giuseppe Gurgone",
+        "Guy",
+        "Guy Bedford",
+        "Gökhan Şengün",
+        "Hafez",
+        "Halil İbrahim Kalkan",
+        "Hannah Hudson",
+        "Heather Faerber",
+        "Henrik Bergqvist",
+        "Hiroyasu Nishiyama",
+        "ICX\\Tatsiana.Hashtold",
+        "Iago Cavalcante",
+        "Ian Worthington",
+        "Idan",
+        "Ignas Ziberkas",
+        "Ismail Yilmaz",
+        "Jairo Calleja",
+        "Jake Turner",
+        "Jakub Broz",
+        "James Clarke",
+        "James Roper",
+        "James Simpson",
+        "Jarosław Kopczyński",
+        "Jay Oster",
+        "Jeff Handley",
+        "Jeremy Myers",
+        "Jesse Tolj",
+        "Jiachi Liu",
+        "Jimb Esser",
+        "Joe Haddad",
+        "JoeLee",
+        "John Gee",
+        "John Morgan",
+        "Jon Fortescue",
+        "Jon Webb",
+        "Jonas Drewsen",
+        "Joop Lammerts",
+        "Jorge Morante",
+        "José Carneiro",
+        "Juan José Arboleda",
+        "Juan Manuel Cruz",
+        "Justin",
+        "Justin Beckwith",
+        "Justinas",
+        "Justinas Pliuskys",
+        "Kalizi",
+        "Kayla Wood",
+        "Kazuhito Yokoi",
+        "Kevin",
+        "Kevin Mulhern",
+        "Khalid Williams",
+        "Kirk Larkin",
+        "Koen Klaren",
+        "Kris Foss",
+        "Kris Johnson",
+        "Kris Sparks",
+        "Kunihiko Toumura",
+        "Kyle Martin",
+        "LS8",
+        "Larry Ewing",
+        "Leandro Martins Guimarães",
+        "Lee Richardson",
+        "Leon de Pruyssenaere de la Woestijne",
+        "Leta Keane",
+        "Lewis Zou",
+        "Logan Bussell",
+        "Logan Kahler",
+        "Lovisa Svallingson",
+        "Luke Westendorf",
+        "Luna Ruan",
+        "Lutz Roeder",
+        "Manjiri Tapaswi",
+        "Mantas Domaševičius",
+        "Marcel Roozekrans",
+        "Mark Wainwright",
+        "Markus Nißl",
+        "Marvin Gay",
+        "Matt Stenerson",
+        "Matthew Windwer",
+        "Matthew-Cravinhos",
+        "Maxence Bouret",
+        "Maxime Peloquin",
+        "Mclilzee",
+        "Melena Suliteanu",
+        "Michael Fenwick",
+        "Michael Frank",
+        "Michael Horn",
+        "Michal Kuklis",
+        "Michaël Zasso",
+        "Miguel G. Sanguino",
+        "Miguel González",
+        "Mike Esposito",
+        "MikelThief",
+        "Minh Nguyen",
+        "MorganGeek",
+        "MrBogomips",
+        "Muhammed Ali ÖZKAYA",
+        "Musa Demir",
+        "Myles Borins",
+        "Nathaniel Foster",
+        "Nicholas C. Zakas",
+        "Nick Borbe",
+        "Nick Kasten",
+        "Nick O'Leary",
+        "Nicolas DUBIEN",
+        "Nikola Milosavljevic",
+        "Nikola Milosavljevic (CLR)",
+        "Nizar Khalife Iglesias",
+        "NoriSte",
+        "Olivier Biot",
+        "Otavio Araujo",
+        "Pablo Bayarri",
+        "Pamela Lovett",
+        "Paul Williams",
+        "Pete Feltham",
+        "Peter Springer",
+        "Philip Silva",
+        "Piotr Karasinski",
+        "Prashanth Govindarajan",
+        "Priefy",
+        "Priyank Patel",
+        "Prophet Lamb",
+        "ProphetLamb",
+        "Pyry Kontio",
+        "Qingxiao_Ren",
+        "RafaelGSS",
+        "Rain Byun",
+        "Rainer Sigwald",
+        "Rashiduddin Yoldash",
+        "Rena Wolford",
+        "Renovate Bot",
+        "Rich Trott",
+        "Richard Lau",
+        "Richard Livingston",
+        "Rick Anderson",
+        "Ricky McCallum",
+        "Rob Jessop",
+        "Rob Jessop (work)",
+        "Rob Wu",
+        "Robbie Jaeger",
+        "Robert Jessop",
+        "Rod Vagg",
+        "Roger",
+        "Rohit Daryanani",
+        "Rory O’Kane",
+        "Ruy Maraventano",
+        "Ryan",
+        "Sam Harrison",
+        "Sam Viesselman",
+        "Samson Amaugo",
+        "SamuelViesselman",
+        "Scott Anderson",
+        "Scott Ertmer",
+        "Sean Wright",
+        "Shelley Vohr",
+        "Shu Ding",
+        "Simon Warta",
+        "Sindre Sorhus",
+        "Staffan Wingren",
+        "Steven",
+        "Stratos",
+        "Sunil Pai",
+        "Suresh Patil",
+        "Szymon Marczak",
+        "Sébastien Rombauts",
+        "T.M",
+        "TanyaGashtold",
+        "Tatiana",
+        "Thomas Krause",
+        "Tim Cowley",
+        "Tim Neutkens",
+        "Tim Schneider",
+        "Tomas Kucinskas",
+        "Tommy",
+        "Travis Rollins",
+        "Travis Tidwell",
+        "Turadg Aleahmad",
+        "Twilio",
+        "Tzikas",
+        "Uldis Baurovskis",
+        "Victor Arza",
+        "Vishant Nambiar",
+        "Vladimir",
+        "Washington Acero",
+        "Washyn",
+        "Whitney Rosenberg",
+        "Xavier Hahn",
+        "Y2zz",
+        "Yehuda Arkin Adar",
+        "Yeoh Joer",
+        "Yoni",
+        "Yoni Goldberg",
+        "Yunus Emre Kalkan",
+        "Yury Selivanov",
+        "achingbrain",
+        "alexandraRamanenka",
+        "ali",
+        "alirizaadiyahsi",
+        "alirıza adıyahşi",
+        "aman1403",
+        "artemlvov",
+        "augenao",
+        "boblinthorst",
+        "catcherwong",
+        "ccccccmd",
+        "chantlong",
+        "code-jar",
+        "conor",
+        "cuibty",
+        "daniel-hompanera",
+        "danielhompanera",
+        "dcodeIO",
+        "dillon",
+        "dmitriy.litichevskiy",
+        "dotnet-maestro[bot]",
+        "epgeroy",
+        "eps1lon",
+        "fontcuberta",
+        "gerijeb",
+        "github-actions[bot]",
+        "hankovich",
+        "hausthy",
+        "huseyingoztok",
+        "i0natan",
+        "ismail.yilmaz",
+        "iyilm4z",
+        "jaimemendozadev",
+        "jfernandezpe",
+        "jonasd",
+        "kevin.wong",
+        "lina",
+        "liujinfu",
+        "ljc",
+        "lukas.taparauskas",
+        "mainlyetcetera",
+        "maliming",
+        "mary marchini",
+        "mattdesl",
+        "mdh1418",
+        "mel-mouk",
+        "mjarraya",
+        "nacimgoura",
+        "nathan78906",
+        "obiot",
+        "pandaboy00",
+        "personball",
+        "phi2039",
+        "plskz",
+        "pushkyn",
+        "qhh",
+        "richard",
+        "ross-u",
+        "rutkowskit",
+        "ruudhe",
+        "ryancyq",
+        "sandrabosk",
+        "semantic-release-bot",
+        "sertmer",
+        "surajondev",
+        "swyx",
+        "thepriefy",
+        "unknown",
+        "wfurt",
+        "yekalkan",
+        "yjc",
+        "yubintw",
+        "Étienne Boisseau-Sierra",
+        "İsmail ÇAGDAŞ",
+        "İsmail ÇAĞDAŞ",
+        "奕夫",
+        "彭伟",
+        "杨云洲",
+        "角落的白板报",
+        "黄文清"
+      ],
+      "names_per_email_max": 309,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "renning100": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "renning100",
+      "created_at": "2022-08-10T14:32:52Z",
+      "public_repos": 26,
+      "followers": 2,
+      "following": 1,
+      "original_repos": 24,
+      "forked_repos": 2,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "leonado1204@outlook.com",
+        "leonado124@outlook.com"
+      ],
+      "commit_names": [
+        "TIGON",
+        "leonado1204",
+        "renning100"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "reo0603": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "reo0603",
+      "created_at": "2025-03-03T08:36:07Z",
+      "public_repos": 8,
+      "followers": 2,
+      "following": 1,
+      "original_repos": 7,
+      "forked_repos": 1,
+      "backdated_repos": 5,
+      "backdated_examples": [
+        {
+          "repo": "Chatify",
+          "first_commit": "2021-04-14"
+        },
+        {
+          "repo": "my_portfolio",
+          "first_commit": "2020-03-29"
+        },
+        {
+          "repo": "react_icon",
+          "first_commit": "2016-12-19"
+        },
+        {
+          "repo": "react_native_calenders",
+          "first_commit": "2022-08-23"
+        },
+        {
+          "repo": "TypeScript-Cheatsheet",
+          "first_commit": "2022-06-11"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "charliereo565@gmail.com"
+      ],
+      "commit_names": [
+        "Aurora",
+        "Casey McCoy",
+        "Don Wang",
+        "GitHub",
+        "Hiten1708",
+        "Pheonix DEV",
+        "Soumyajit Behera",
+        "mspronesti",
+        "reo0603",
+        "soumyajit4419"
+      ],
+      "names_per_email_max": 10,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "reo0603"
+      ],
+      "following_indexed": [
+        "buddy0323"
+      ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "resplegend": {
       "analyzed": "2026-10-07",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -40330,6 +41106,297 @@
       "following_indexed": [],
       "followers_indexed": [],
       "mutual_indexed": [],
+      "organizations": []
+    },
+    "revoltig4sg": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "revoltig4sg",
+      "created_at": "2023-05-23T19:53:26Z",
+      "public_repos": 34,
+      "followers": 1165,
+      "following": 1354,
+      "original_repos": 33,
+      "forked_repos": 1,
+      "backdated_repos": 25,
+      "backdated_examples": [
+        {
+          "repo": "blockchain",
+          "first_commit": "2018-01-20"
+        },
+        {
+          "repo": "daruma",
+          "first_commit": "2020-03-27"
+        },
+        {
+          "repo": "free-apps-store-system",
+          "first_commit": "2017-06-27"
+        },
+        {
+          "repo": "go-master",
+          "first_commit": "2018-08-05"
+        },
+        {
+          "repo": "go-play",
+          "first_commit": "2018-02-15"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "thomasj0830@gmail.com",
+        "thomasj0830@gmail.comm"
+      ],
+      "commit_names": [
+        "Thomas Johnson",
+        "codemaster05330",
+        "revoltig4sg"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [
+        "AringoldX",
+        "TopCodeBeast",
+        "bestengineer1112",
+        "bstar0406",
+        "darkmandev103",
+        "swdreams",
+        "wenMoonx"
+      ],
+      "followers_indexed": [
+        "Phoenix-Genius",
+        "bestengineer1112",
+        "bstar0406",
+        "codetechie-G",
+        "cryptostar7",
+        "noahstoner",
+        "swdreams",
+        "windev0609"
+      ],
+      "mutual_indexed": [
+        "bestengineer1112",
+        "bstar0406",
+        "swdreams"
+      ],
+      "organizations": [
+        "Design-and-Code",
+        "DevCrafta-Team",
+        "EddieHubCommunity",
+        "Magic-Academy",
+        "Your-brainstorming",
+        "chryz-hub"
+      ]
+    },
+    "rhettbutler0529": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "RhettButler0529",
+      "created_at": "2020-03-31T16:48:45Z",
+      "public_repos": 77,
+      "followers": 19,
+      "following": 5,
+      "original_repos": 48,
+      "forked_repos": 29,
+      "backdated_repos": 3,
+      "backdated_examples": [
+        {
+          "repo": "RhettButler0529/travel-backend",
+          "first_commit": "2019-07-10"
+        },
+        {
+          "repo": "aichannode/gitpython-example",
+          "first_commit": "2018-06-26"
+        },
+        {
+          "repo": "aichannode/bitcoin-token-smart-contracts",
+          "first_commit": "2018-07-30"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "rhettbutler0529"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [
+        "TechSavvyNinja",
+        "webgalaxy315"
+      ],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "richdev0724": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "richdev0724",
+      "created_at": "2024-10-21T10:33:27Z",
+      "public_repos": 6,
+      "followers": 119,
+      "following": 146,
+      "original_repos": 4,
+      "forked_repos": 2,
+      "backdated_repos": 3,
+      "backdated_examples": [
+        {
+          "repo": "noahstoner/ble-react",
+          "first_commit": "2019-08-29"
+        },
+        {
+          "repo": "Finalgoal231/ble-react",
+          "first_commit": "2019-06-14"
+        },
+        {
+          "repo": "Finalgoal231/mui-nextjs-admin",
+          "first_commit": "2024-03-15"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "richdev0724@hotmail.com"
+      ],
+      "commit_names": [
+        "Rich Dev",
+        "richdev0724"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "richdev0724"
+      ],
+      "following_indexed": [
+        "EmersonCosta0915",
+        "Finalgoal231",
+        "basitali717",
+        "felipedev418",
+        "git25126",
+        "guilmola724",
+        "hotshinydev",
+        "lucatosc",
+        "noahstoner",
+        "passionatedev724",
+        "popstar7",
+        "thinkingdev9"
+      ],
+      "followers_indexed": [
+        "EmersonCosta0915",
+        "Luisa-m17",
+        "basitali717",
+        "felipedev418",
+        "git25126",
+        "guilmola724",
+        "hotshinydev",
+        "lucatosc",
+        "noahstoner",
+        "passionatedev724",
+        "popstar7",
+        "thinkingdev9"
+      ],
+      "mutual_indexed": [
+        "EmersonCosta0915",
+        "basitali717",
+        "felipedev418",
+        "git25126",
+        "guilmola724",
+        "hotshinydev",
+        "lucatosc",
+        "noahstoner",
+        "passionatedev724",
+        "popstar7",
+        "thinkingdev9"
+      ],
+      "organizations": [
+        "Finalgoal231"
+      ]
+    },
+    "rickt": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rickt",
+      "created_at": "2011-11-01T16:49:55Z",
+      "public_repos": 9,
+      "followers": 7,
+      "following": 4,
+      "original_repos": 8,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "rick.tait@hypermediasystems.com",
+        "rickt@rickt.org"
+      ],
+      "commit_names": [
+        "rick",
+        "rick tait"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "rider0211": {
+      "analyzed": "2026-12-12",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "rider0211",
+      "created_at": "2021-11-08T14:16:46Z",
+      "public_repos": 61,
+      "followers": 317,
+      "following": 493,
+      "original_repos": 44,
+      "forked_repos": 17,
+      "backdated_repos": 4,
+      "backdated_examples": [
+        {
+          "repo": "Angular_frontend_design",
+          "first_commit": "2018-08-08"
+        },
+        {
+          "repo": "Healthcare_vue",
+          "first_commit": "2020-07-13"
+        },
+        {
+          "repo": "laravel",
+          "first_commit": "2021-01-29"
+        },
+        {
+          "repo": "test_repo",
+          "first_commit": "2017-09-15"
+        }
+      ],
+      "duplicate_commit_repos": 1,
+      "commit_emails": [
+        "codemaster9428@gmail.com",
+        "smartdev0211@gmail.com"
+      ],
+      "commit_names": [
+        "SeniorDev",
+        "rider0211"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 2,
+      "dprk_naming": [
+        "rider0211"
+      ],
+      "following_indexed": [
+        "Daniel-Kennison",
+        "Pookie0717",
+        "topsecretagent007"
+      ],
+      "followers_indexed": [
+        "apollon282",
+        "silvershiny",
+        "topsecretagent007",
+        "windev0609"
+      ],
+      "mutual_indexed": [
+        "topsecretagent007"
+      ],
       "organizations": []
     },
     "romansiuma": {
@@ -42727,5 +43794,5 @@
     }
   },
   "_comment": "gh-fake-analyzer (github.com/shortdoom/gh-fake-analyzer, by the Ketman Project) run over GitHub accounts in this index by .github/workflows/gh-analyzer.yml, summarized by scripts/gh-analyzer-summarize.js. Signals only: an account flagged here is not thereby attributed to anyone, and one that passes is not cleared. See docs/gh-fake-analyzer.md.",
-  "updated": "2026-12-11"
+  "updated": "2026-12-12"
 }
