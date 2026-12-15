@@ -196,14 +196,14 @@
     "https://asec.ahnlab.com/993": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "e8cc54bbedec753813ce2d0bc00818c211be1a805bad63abf520f660c0773cb5",
-      "last_fetched": "2026-12-02T06:18:25.184Z"
+      "source_sha256": "9027a1a8c2e7fba77311d89b62a170916904fd89728a3bfdb5d85f9be037f779",
+      "last_fetched": "2026-12-15T03:13:59.360Z"
     },
     "https://asec.ahnlab.com/en/27346": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:14:06 GMT",
-      "source_sha256": "a59b8a421ba1645ca08ad657197bff8f796dc5de50dbca2d63b810d86b5d0ccb",
-      "last_fetched": "2026-12-02T06:18:28.565Z"
+      "last_modified": null,
+      "source_sha256": "efb59906a7c3ee60fcba1fbc025b1d640f1e91a2a5225a3dbcdcaf190fb80e61",
+      "last_fetched": "2026-12-15T03:14:03.164Z"
     },
     "https://asec.ahnlab.com/en/45437/": {
       "etag": null,
@@ -219,45 +219,45 @@
     },
     "https://asec.ahnlab.com/en/47585": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:18:33 GMT",
-      "source_sha256": "98a6a2622b961ca5b1126c42b6631afb333c4a6d8a7a24da1b5261cc8c2e14bd",
-      "last_fetched": "2026-12-02T06:18:30.544Z"
+      "last_modified": null,
+      "source_sha256": "772c51e6a6f5ea42d9fa50306e6dbc75a239eb3152d4beab261a8a371711a058",
+      "last_fetched": "2026-12-15T03:14:05.489Z"
     },
     "https://asec.ahnlab.com/en/53046": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:18:36 GMT",
-      "source_sha256": "d499f30bda42aa2208f9df916444232fcafd3d3d63a025a5f962f6ec643e66b4",
-      "last_fetched": "2026-12-02T06:18:34.189Z"
+      "last_modified": null,
+      "source_sha256": "53e003de35a6ff846ecb72dd2ec7df4d47d1d1ebd74e313bf1519fa28144b22a",
+      "last_fetched": "2026-12-15T03:14:07.652Z"
     },
     "https://asec.ahnlab.com/en/53132": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:18:40 GMT",
-      "source_sha256": "e4ab93a48714c5e9a4494d8aa224d30ca0c94d5ddf9205d51418379ce9f6bbbc",
-      "last_fetched": "2026-12-02T06:18:38.019Z"
+      "last_modified": null,
+      "source_sha256": "4fc2fb1cf7ec889f3e2d51c18b66a15e6ed63491d61b1e897c74fd7727bb7ce7",
+      "last_fetched": "2026-12-15T03:14:09.917Z"
     },
     "https://asec.ahnlab.com/en/54349": {
       "etag": null,
-      "last_modified": null,
-      "source_sha256": "1ffed9f3c01fa00c9a3930656ff01a50ffe5ab45126c06878b6f6f95a3e619ec",
-      "last_fetched": "2026-12-02T06:18:41.618Z"
+      "last_modified": "Fri, 11 Dec 2026 16:50:25 GMT",
+      "source_sha256": "70c2d3e33fa60480d87bb25c47f2ccfd08ad672c768cd6c21ccf6799746869c6",
+      "last_fetched": "2026-12-15T03:14:13.511Z"
     },
     "https://asec.ahnlab.com/en/54678": {
       "etag": null,
-      "last_modified": null,
-      "source_sha256": "1fc7dbad164eac1fc3a9508ef8799b157afe97880cbb19107529e6f7081fd75c",
-      "last_fetched": "2026-12-02T06:18:45.554Z"
+      "last_modified": "Tue, 15 Dec 2026 03:14:18 GMT",
+      "source_sha256": "e1d3731906f45ccd9713b2804d48b86f32ab7d089ded8f61f56e556313b32753",
+      "last_fetched": "2026-12-15T03:14:15.518Z"
     },
     "https://asec.ahnlab.com/en/54736": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:18:51 GMT",
-      "source_sha256": "152885d941a6f096d13968622b9bcf3160ef6dd0c1d3470452545eb4a90628e5",
-      "last_fetched": "2026-12-02T06:18:49.195Z"
+      "last_modified": null,
+      "source_sha256": "6674b4df0e0c13534b0b9b5491a3c03a842d69e0aec7c6c9dd376978ddf4d09d",
+      "last_fetched": "2026-12-15T03:14:19.709Z"
     },
     "https://asec.ahnlab.com/en/55145": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "a5856b2c7fc704e579d23999d49b5bcd64c97bf8b6fc71d3ce25090c4b861f8b",
-      "last_fetched": "2026-12-02T06:18:52.917Z"
+      "source_sha256": "db09bf0d4dc6bc57780292c2d6ccedfc3a01b2b5443e25400027867ea87e2100",
+      "last_fetched": "2026-12-15T03:14:23.618Z"
     },
     "https://asec.ahnlab.com/en/55219/": {
       "etag": null,
@@ -267,9 +267,9 @@
     },
     "https://asec.ahnlab.com/en/55369": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:18:59 GMT",
-      "source_sha256": "cdc7bfd4e3e2798877b747e5702a4fe81cf5ddf398ed1047fee5342e9266bed6",
-      "last_fetched": "2026-12-02T06:18:56.687Z"
+      "last_modified": null,
+      "source_sha256": "0e8f251191f45e2e2c8cd1d8d6875cef3b0841975d7a7bd0439325907f79e43b",
+      "last_fetched": "2026-12-15T03:14:27.461Z"
     },
     "https://asec.ahnlab.com/en/55944/": {
       "etag": null,
@@ -279,9 +279,9 @@
     },
     "https://asec.ahnlab.com/en/56405": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:19:03 GMT",
-      "source_sha256": "19de82dc5905f61cc54cd6968d3b5b0637a6f69a10107c99fe662a9c4de2dc91",
-      "last_fetched": "2026-12-02T06:19:00.400Z"
+      "last_modified": null,
+      "source_sha256": "915a6052bc14a504cb69b794deb323f0b0c2d48325a64f449bc69a30f59ce12a",
+      "last_fetched": "2026-12-15T03:14:29.552Z"
     },
     "https://asec.ahnlab.com/en/56756/": {
       "etag": null,
@@ -292,20 +292,20 @@
     "https://asec.ahnlab.com/en/56857": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "b9043f9c0362ca0431d8e63bcc506768055479e9f8587eb2ee1952630d2a2e0e",
-      "last_fetched": "2026-12-02T06:19:04.236Z"
+      "source_sha256": "618f2b9f22c6004daa1f1fa03ca86a731ed7b26c20061d2e5e1e3dbd92fabce9",
+      "last_fetched": "2026-12-15T03:14:33.371Z"
     },
     "https://asec.ahnlab.com/en/57685": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:19:10 GMT",
-      "source_sha256": "2f5efcaf01b26791ad5971d2faf45c1eca59c90d77ee1042a46b8f980f28c41d",
-      "last_fetched": "2026-12-02T06:19:07.543Z"
+      "last_modified": "Sat, 12 Dec 2026 07:06:50 GMT",
+      "source_sha256": "6810b4822756a5968b920b7b2b907bf04d32b716d91492eb97078fc08ead41bb",
+      "last_fetched": "2026-12-15T03:14:37.069Z"
     },
     "https://asec.ahnlab.com/en/57873": {
       "etag": null,
-      "last_modified": null,
-      "source_sha256": "3f2bd0481098352de4b6223c8399e8048a5d15c69459946c8a4fab36a8cda81d",
-      "last_fetched": "2026-12-02T06:19:11.120Z"
+      "last_modified": "Tue, 15 Dec 2026 03:14:42 GMT",
+      "source_sha256": "9ef35e092610815ecc82ab53e524bcdded46223148613a8cf897505c9368484b",
+      "last_fetched": "2026-12-15T03:14:39.417Z"
     },
     "https://asec.ahnlab.com/en/59042/": {
       "etag": null,
@@ -316,62 +316,62 @@
     "https://asec.ahnlab.com/en/59073": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "12deed346e7063026c45b49773de91ce1986530bd4cf93bc62b2ec334132a9de",
-      "last_fetched": "2026-12-02T06:19:14.637Z"
+      "source_sha256": "4a1c60f8def1a2e4e49e056ff354059348eff1ae5d82f56ad02bc29b3f8d5fc0",
+      "last_fetched": "2026-12-15T03:14:43.288Z"
     },
     "https://asec.ahnlab.com/en/59318": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:19:20 GMT",
-      "source_sha256": "d0335aa637a7bb9f5f9fb67286eebf264153369b04134803fd9751295fb363a0",
-      "last_fetched": "2026-12-02T06:19:18.275Z"
+      "last_modified": null,
+      "source_sha256": "5f1d3c64ec070fe175afff26542785f89d00fcf82091067d0251ac574a7e03d2",
+      "last_fetched": "2026-12-15T03:14:47.069Z"
     },
     "https://asec.ahnlab.com/en/59590": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:19:24 GMT",
-      "source_sha256": "3dde1c54679f2e2c7b8f3798e9c45aadcfcf35e29a55845b505d20447252ead7",
-      "last_fetched": "2026-12-02T06:19:21.878Z"
+      "last_modified": null,
+      "source_sha256": "0e705ebb5deeaea83e9f360597824c8b839203a1a84a7cd2143fb9a49c6043a1",
+      "last_fetched": "2026-12-15T03:14:50.792Z"
     },
     "https://asec.ahnlab.com/en/59763": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:19:27 GMT",
-      "source_sha256": "4c612a09064b81843621bc4a2d9dd6ad6b1537225461d11c9a60495711a9b201",
-      "last_fetched": "2026-12-02T06:19:25.490Z"
+      "last_modified": null,
+      "source_sha256": "f275cb336e7980849f326fd9d116a728ee912f6b94d361e7045c1558c384f111",
+      "last_fetched": "2026-12-15T03:14:54.284Z"
     },
     "https://asec.ahnlab.com/en/60054": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:19:31 GMT",
-      "source_sha256": "e98ab1d8390d5587307f208868718bc5c30e0fb1499889d0ddef18b141c29622",
-      "last_fetched": "2026-12-02T06:19:29.033Z"
+      "last_modified": null,
+      "source_sha256": "587fbecba2668c7f2863047d10b7bd0aa1c0bdd7d43de167ca222627c74e751c",
+      "last_fetched": "2026-12-15T03:14:57.955Z"
     },
     "https://asec.ahnlab.com/en/60792": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "844bf6c7d2848822cf2918339ca3725496c8a2f955d65a4fee998d40ff2320f1",
-      "last_fetched": "2026-12-02T06:19:32.667Z"
+      "source_sha256": "e4f215ebe42fa356edc0ffd3ec70075eda20633fd17fc6c282b0560812529d2f",
+      "last_fetched": "2026-12-15T03:15:01.253Z"
     },
     "https://asec.ahnlab.com/en/61631": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "bc2eb080fd0d80876ae42de0319f56a683246897ed4945a1068d7151b1605588",
-      "last_fetched": "2026-12-02T06:19:36.645Z"
+      "source_sha256": "ae9e0ceec8665c6ba1a33e7da6965cb2a76a25685c038c15997f8af451a24c93",
+      "last_fetched": "2026-12-15T03:15:04.830Z"
     },
     "https://asec.ahnlab.com/en/61934": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "bde3a6b2597a41c9699d87616ae60230bdae41b68de6fda308cd4de962c3afef",
-      "last_fetched": "2026-12-02T06:19:40.353Z"
+      "source_sha256": "2cd71aad473819c1b4a36890d310296049cc7cc57fb73c878b405b14b0f5f6b9",
+      "last_fetched": "2026-12-15T03:15:08.775Z"
     },
     "https://asec.ahnlab.com/en/63192": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "963762afb00b30e5a6f4872a3c26f156913f3cc922c20986caf99965eb0529ec",
-      "last_fetched": "2026-12-02T06:19:43.798Z"
+      "source_sha256": "c5af6f164d7368c84b246b9d82177f15851af66e3cb3939c954fc314347d3e92",
+      "last_fetched": "2026-12-15T03:15:11.138Z"
     },
     "https://asec.ahnlab.com/en/63396": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:19:49 GMT",
-      "source_sha256": "d850e319f1360d029462e8a320ecf81a2322079843f248e69a0b136d47581738",
-      "last_fetched": "2026-12-02T06:19:47.404Z"
+      "last_modified": "Tue, 15 Dec 2026 03:15:17 GMT",
+      "source_sha256": "bf007a711e291b74bbe549248c3c553dc3eb89b719a8dd7d940eb0322752aa62",
+      "last_fetched": "2026-12-15T03:15:15.081Z"
     },
     "https://asec.ahnlab.com/en/65076/": {
       "etag": null,
@@ -381,33 +381,33 @@
     },
     "https://asec.ahnlab.com/en/65245": {
       "etag": null,
-      "last_modified": null,
-      "source_sha256": "318235de5c865658df89d0421c8b0f3960229135e45ff3ffe5fd9787cacc78c0",
-      "last_fetched": "2026-12-02T06:19:50.825Z"
+      "last_modified": "Tue, 15 Dec 2026 03:15:21 GMT",
+      "source_sha256": "f63af7a754e18ed992327210216d7446e87bc0f60153bd1edfcc5117e08fd0cd",
+      "last_fetched": "2026-12-15T03:15:19.047Z"
     },
     "https://asec.ahnlab.com/en/66088": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:19:58 GMT",
-      "source_sha256": "c86ea82ef0d3aeb7f6c6ec2e481f684019b666922386da3da703a96c0e67a0db",
-      "last_fetched": "2026-12-02T06:19:54.623Z"
+      "last_modified": "Tue, 15 Dec 2026 03:15:25 GMT",
+      "source_sha256": "6961494f9d9770aacfc6d1b507841caa47726f0b7f9b7ec3df3a1db006ab57b2",
+      "last_fetched": "2026-12-15T03:15:22.443Z"
     },
     "https://asec.ahnlab.com/en/66546": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "6a675fc9f2f20cb2433d520f2cc7b59899e673752e65e0cca0d3ce9570f66a7c",
-      "last_fetched": "2026-12-02T06:19:59.048Z"
+      "source_sha256": "e0a11eeed6f2b29ce75be0f035490b5ea9aff29d5e8f40b208355228d5281dc5",
+      "last_fetched": "2026-12-15T03:15:26.142Z"
     },
     "https://asec.ahnlab.com/en/66720": {
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 06:20:04 GMT",
-      "source_sha256": "c5d3dc461db12e3996851fc939d41f6bcc38d8c743a1d865be14a2d85b5e6665",
-      "last_fetched": "2026-12-02T06:20:01.036Z"
+      "last_modified": "Tue, 15 Dec 2026 03:15:32 GMT",
+      "source_sha256": "e48d99dc9d6a3ad8baea1d1fc1e3c0fd58ad7bd26d8c15bac3e9c8e92bb62acd",
+      "last_fetched": "2026-12-15T03:15:29.270Z"
     },
     "https://asec.ahnlab.com/en/67558": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "00739aa085f22d045a13ae07bfcf73adbf37865fb54f93ec96f8a8787b0f39e7",
-      "last_fetched": "2026-12-02T06:20:05.532Z"
+      "source_sha256": "73c7efb76c0f98d05ded78a8f673db965efce976f349882c210523bb51940c95",
+      "last_fetched": "2026-12-15T03:15:33.989Z"
     },
     "https://asec.ahnlab.com/en/67660": {
       "etag": null,
@@ -1282,9 +1282,8 @@
     "https://blog.alyac.co.kr/1446": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "2a66c530dc0886a0efa61add6fcc7a0c8e83a4ef01c675c21e5d24fea411970b",
-      "last_fetched": "2026-12-02T06:18:44.626Z",
-      "last_error": "no DPRK-related keyword found on page; refusing to extract"
+      "source_sha256": "238937c10d08904b0c494521a43bc64b5ce6c014b52c8423aa9f98ac2018aee8",
+      "last_fetched": "2026-12-15T03:15:41.852Z"
     },
     "https://blog.alyac.co.kr/1448": {
       "etag": null,
@@ -1379,8 +1378,8 @@
     "https://blog.alyac.co.kr/2004": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "26d96256aa57ae54dc47bf36e6955e2fb3e0b23267d084e3149df4ee2b8606ef",
-      "last_fetched": "2026-12-02T06:18:43.033Z"
+      "source_sha256": "90e2a8a50085a3e4287a99f523d4e423d853af6dbaf71ca3b5630bbf81531242",
+      "last_fetched": "2026-12-15T03:15:40.299Z"
     },
     "https://blog.alyac.co.kr/2061": {
       "etag": null,
@@ -1391,8 +1390,8 @@
     "https://blog.alyac.co.kr/2063": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "08c0c331a152cc15dbfb529e46b812557d7aeba0831095a614c9bdc937f528bb",
-      "last_fetched": "2026-12-02T06:18:41.484Z"
+      "source_sha256": "1935abbc1c36c6f3738e7ff8b7614fa52667f9e9f25c5ee8f5c8806ab97657bc",
+      "last_fetched": "2026-12-15T03:15:38.762Z"
     },
     "https://blog.alyac.co.kr/2105": {
       "etag": null,
@@ -1499,8 +1498,8 @@
     "https://blog.alyac.co.kr/2474": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "5a8859cb022291d3341b3b5dee8152402234c969bf15c3f8c649d7ceb62f79a2",
-      "last_fetched": "2026-12-02T06:18:39.923Z"
+      "source_sha256": "8b22821635dfefb43689e36c86099b2adbedcf5fb8507502d96c96f6e60e2168",
+      "last_fetched": "2026-12-15T03:15:37.107Z"
     },
     "https://blog.alyac.co.kr/2486": {
       "etag": null,
@@ -1553,8 +1552,8 @@
     "https://blog.alyac.co.kr/3014": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "2a8a3852311e630eae4e2fa5f8038657b90ea97d7ac6f06848c12b0fb7598517",
-      "last_fetched": "2026-12-02T06:18:38.307Z"
+      "source_sha256": "72afcb0bb1b9e85974d7896f04790ae2186483f91c7a7c0a653427250b4e0641",
+      "last_fetched": "2026-12-15T03:15:35.503Z"
     },
     "https://blog.alyac.co.kr/3018": {
       "etag": null,
@@ -1619,14 +1618,14 @@
     "https://blog.alyac.co.kr/3489": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "6ddb3410c455dea80a77f47657ba67cfd82e5b4e827cb3755b65b6c889523ce0",
-      "last_fetched": "2026-12-02T06:18:36.707Z"
+      "source_sha256": "43c0570f1e2f9a4222bf99be898a55a2547460aeed6eb13af210da92631b3a88",
+      "last_fetched": "2026-12-15T03:15:33.902Z"
     },
     "https://blog.alyac.co.kr/3525": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "4f4be6b1a1b25f6cf30e3e7e909b959b7571b266403fd09b7756618464267f11",
-      "last_fetched": "2026-12-02T06:18:35.167Z"
+      "source_sha256": "17f6b1f4a29ee906477918a51ba2938d6114b1ee1550f905180004b51a7f0b97",
+      "last_fetched": "2026-12-15T03:15:32.292Z"
     },
     "https://blog.alyac.co.kr/3536": {
       "etag": null,
@@ -1643,14 +1642,14 @@
     "https://blog.alyac.co.kr/3624": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "c1b6f85538fdbb36711ef4189d55d7f1080140a2b2d51eb8fc196e043a4b111e",
-      "last_fetched": "2026-12-02T06:18:33.585Z"
+      "source_sha256": "07504fd774000a0f8a6c159fa1e86f5b0cce3d88a7879b3c23727421120fd574",
+      "last_fetched": "2026-12-15T03:15:30.672Z"
     },
     "https://blog.alyac.co.kr/3754": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "41609262719203ff0df631a8f893d273557095fd9851e87c11a33deb6cc8ad0c",
-      "last_fetched": "2026-12-02T06:18:32.050Z"
+      "source_sha256": "69abd3418783716cc83e22485b8ca826dc7908b51a1d6b803509cfa71f775652",
+      "last_fetched": "2026-12-15T03:15:29.077Z"
     },
     "https://blog.alyac.co.kr/3868": {
       "etag": null,
@@ -1661,8 +1660,8 @@
     "https://blog.alyac.co.kr/4262": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "3e6b01f5804f18b5d7eb904fb1706c57aa02a2182427d725379e9de32f8287c5",
-      "last_fetched": "2026-12-02T06:18:30.554Z"
+      "source_sha256": "ab88ad60b5f14dd552d35bb65a01b765ab0bd187f698a3d808c7b8d2ffecae7e",
+      "last_fetched": "2026-12-15T03:15:27.508Z"
     },
     "https://blog.alyac.co.kr/4417": {
       "etag": null,
@@ -1673,8 +1672,8 @@
     "https://blog.alyac.co.kr/4501": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "3f93ed96774fe96d2077d0202b5a756152cc7cbe3fa08484a55e7af0eb857971",
-      "last_fetched": "2026-12-02T06:18:28.981Z"
+      "source_sha256": "bf4b7095663b50588df5223020a24be557615c40e5859357df32a2c8587926db",
+      "last_fetched": "2026-12-15T03:15:25.923Z"
     },
     "https://blog.alyac.co.kr/4570": {
       "etag": null,
@@ -1727,14 +1726,14 @@
     "https://blog.alyac.co.kr/4946": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "e4ec1aed497305f2071b5d518c3d392b86a0ca781eabb2cc24a30e85550d392c",
-      "last_fetched": "2026-12-02T06:18:27.486Z"
+      "source_sha256": "8e070478d9bce0c86a3ef7519b359273c47addb55f7ef69ed6061ec16f08e4d2",
+      "last_fetched": "2026-12-15T03:15:24.216Z"
     },
     "https://blog.alyac.co.kr/4960": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "e56a07999f0aaa61334423a7858585526e332f6975e1b331f21663f8aba6b33f",
-      "last_fetched": "2026-12-02T06:18:25.922Z"
+      "source_sha256": "026b7901736d1e45d23f4f11d90a3793acf267b6a945b961cb3a70be7878e972",
+      "last_fetched": "2026-12-15T03:15:22.562Z"
     },
     "https://blog.alyac.co.kr/5002": {
       "etag": null,
@@ -1745,14 +1744,14 @@
     "https://blog.alyac.co.kr/5009": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "8822cf65d2155c4d5436fa77befa9585e266132471f00440a89fd7bf40fe17f7",
-      "last_fetched": "2026-12-02T06:18:24.351Z"
+      "source_sha256": "490bd49a3ad8aaa33181c7e206e638682ac94beb50d851c3b9a854eef1749bd4",
+      "last_fetched": "2026-12-15T03:15:20.842Z"
     },
     "https://blog.alyac.co.kr/5043": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "fe5ef1ddfc7c54409cd3714281774fed4667b99a310d26be7e1f53d6b2a67914",
-      "last_fetched": "2026-12-02T06:18:22.780Z"
+      "source_sha256": "b984ca0a5ad444f043cdeccaae2c04aff112fb0dd641016de37ca1fac9a30dcf",
+      "last_fetched": "2026-12-15T03:15:17.110Z"
     },
     "https://blog.alyac.co.kr/5045": {
       "etag": null,
@@ -3513,142 +3512,148 @@
       "last_fetched": "2026-12-02T06:23:08.020Z"
     },
     "https://opensourcemalware.com/blog/chainveil-and-vitevenom-dprk-polinrider-campaign": {
-      "etag": "W/\"3a02c0e5fda1c6e83902c7f9cd6601ab\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:29 GMT",
-      "source_sha256": "0f6b6e9bbeefb59bb814aed92715e1d9b7ee2d62bf26c8bcf7cd00f2b05c0f28",
-      "last_fetched": "2026-12-02T06:19:29.067Z"
+      "etag": "W/\"abb0712c501bd9e92ff0fbf22aefee23\"",
+      "last_modified": "Mon, 14 Dec 2026 19:18:44 GMT",
+      "source_sha256": "65bd7551b3f3e7afa2172af3ec6c492c74f63c90491192ce11c3ddfd6a8627e4",
+      "last_fetched": "2026-12-15T03:14:56.095Z"
     },
     "https://opensourcemalware.com/blog/contagious-code-fake-font": {
-      "etag": "W/\"2a3027e67a69830a11281d02dde50bab\"",
-      "last_modified": "Wed, 02 Dec 2026 01:53:19 GMT",
-      "source_sha256": "4288f500b37cca97756b7bac5cfcdebd583aa2396dafbc0df2ace60e4548c81c",
-      "last_fetched": "2026-12-02T06:19:33.500Z"
+      "etag": "W/\"4f45090ea15c8be61265d6f8efef87c4\"",
+      "last_modified": "Mon, 14 Dec 2026 18:25:25 GMT",
+      "source_sha256": "9f3716f9c0eb6707e4bfafb1aed44478a8d1fefca83aa34c705cd612e720257d",
+      "last_fetched": "2026-12-15T03:15:00.239Z"
     },
     "https://opensourcemalware.com/blog/contagious-interview-gets-an-upgrade-for-2026": {
-      "etag": "W/\"3abba16ff258d0cc27d843f81c84d1a2\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:45 GMT",
-      "source_sha256": "b8d2f140ebfac6b5e823fc90a22db959b8138a3bc9b815ce168f69c41640196c",
-      "last_fetched": "2026-12-02T06:19:45.117Z"
+      "etag": "W/\"3d3515bb8c67244dedb3c01e489d8439\"",
+      "last_modified": "Mon, 14 Dec 2026 18:57:20 GMT",
+      "source_sha256": "b0982d707ddfe5d9c52f51355e4095514fe650d4a26cf29bedcfd79329f6aa14",
+      "last_fetched": "2026-12-15T03:15:09.826Z"
     },
     "https://opensourcemalware.com/blog/contagious-interview-vscode": {
-      "etag": "W/\"6a747892c1767f435076a616bf0025d8\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:34 GMT",
-      "source_sha256": "f33a4ae7c6a9005fea8cff9bd6ae83e27a2b461579bfaf4060d4f74dab569fc1",
-      "last_fetched": "2026-12-02T06:19:34.582Z"
+      "etag": "W/\"123ad250863373176d07f2d3d26fc337\"",
+      "last_modified": "Mon, 14 Dec 2026 18:57:52 GMT",
+      "source_sha256": "2db54461bea43165a8794e198aff5c6c55baf16f4990ef4c9365ec2c830a5660",
+      "last_fetched": "2026-12-15T03:15:01.372Z"
     },
     "https://opensourcemalware.com/blog/developer-guide-getting-over-polinrider": {
-      "etag": "W/\"2da68d434739c1e83013c9429a3079d3\"",
-      "last_modified": "Wed, 02 Dec 2026 04:42:34 GMT",
-      "source_sha256": "5dbc17fa49a20258ad66b0a801696980baf32b13e33a3821d319022491743d98",
-      "last_fetched": "2026-12-02T06:19:35.788Z"
+      "etag": "W/\"f4551fdb63add54694a7818645ef22f7\"",
+      "last_modified": "Tue, 15 Dec 2026 00:35:52 GMT",
+      "source_sha256": "70e02025ee266b53de47f20724375541af0b6b0bd5b1dd81e0cf01dfc90667e3",
+      "last_fetched": "2026-12-15T03:15:02.488Z"
     },
     "https://opensourcemalware.com/blog/dprk-git-hooks-malware": {
-      "etag": "W/\"c987bbdc0fd0b0a8a64e8512efcdc4d6\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:36 GMT",
-      "source_sha256": "0e2711da63e63e06b598fc20b853abc6bbac45bc9d9d974c5b3f76890d838228",
-      "last_fetched": "2026-12-02T06:19:36.820Z"
+      "etag": "W/\"71aeec950a19286ed540d4fdc0eebcb3\"",
+      "last_modified": "Mon, 14 Dec 2026 18:23:54 GMT",
+      "source_sha256": "ba2f5acf15ce226330507878d1f7e4bb173384fc7ecd3b4fd1df6341a91ac3c1",
+      "last_fetched": "2026-12-15T03:15:03.512Z"
     },
     "https://opensourcemalware.com/blog/how-a-fake-job-interview-led-to-the-6-34-billion-binance-theft": {
-      "etag": "W/\"f07ce3bbfefd2e6fe3a84d03088bbde4\"",
-      "last_modified": "Wed, 02 Dec 2026 01:31:40 GMT",
-      "source_sha256": "26513d6098bfe331654754d9bec6be16855fb1c89cb25f0d1a8c51eb2e8d67b2",
-      "last_fetched": "2026-12-02T06:19:52.620Z"
+      "etag": "W/\"423706459711fba5f0a78a8fc8fc6f86\"",
+      "last_modified": "Mon, 14 Dec 2026 17:38:05 GMT",
+      "source_sha256": "d120a55e0a60e6c2f3a67666933c07dee471602ec1323059a5581ce77af5f4dd",
+      "last_fetched": "2026-12-15T03:15:17.089Z"
     },
     "https://opensourcemalware.com/blog/introducing-weaselbiscuit": {
-      "etag": "W/\"a4ef2b802a88e2c466e0991886f7519a\"",
-      "last_modified": "Wed, 02 Dec 2026 06:11:02 GMT",
-      "source_sha256": "dbebc39621299aea6e79289f3305e70f07f8381161951482882f9ee2e3cbd349",
-      "last_fetched": "2026-12-02T06:19:47.280Z"
+      "etag": "W/\"59b204f0a57815c48ad558bf78e7caf1\"",
+      "last_modified": "Mon, 14 Dec 2026 18:19:13 GMT",
+      "source_sha256": "ac7697e1dcd1d2184a6c6330c61502c70dd15522f5ae53da01c0137439bb7f39",
+      "last_fetched": "2026-12-15T03:15:11.901Z"
     },
     "https://opensourcemalware.com/blog/malware-abuses-vscode-lifecycle-scripts": {
-      "etag": "W/\"9093d62fa57271de59fa8d96d89cb674\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:44 GMT",
-      "source_sha256": "83d41008fea3014be184cdfb2ec6580da3723cf75124cee030190b782321e4fc",
-      "last_fetched": "2026-12-02T06:19:43.966Z"
+      "etag": "W/\"07d7eb926272b49989cd41a6256e155c\"",
+      "last_modified": "Mon, 14 Dec 2026 23:44:18 GMT",
+      "source_sha256": "f7491f68246178dab68264113723f8c6ed2ad1ba6f9bc5fd4b6842bf53d3a1b1",
+      "last_fetched": "2026-12-15T03:15:08.796Z"
     },
     "https://opensourcemalware.com/blog/mastra-npm-malware": {
-      "etag": "W/\"341d9a7cc1434656033e1ac30c1c76bb\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:30 GMT",
-      "source_sha256": "b7607315352f2f4f7b7bd2b794187db8c044c6b683ad06b9625cc69db769e095",
-      "last_fetched": "2026-12-02T06:19:30.201Z"
+      "etag": "W/\"b3ac2ae274d9f26c3ce6d00a78f9f7da\"",
+      "last_modified": "Tue, 15 Dec 2026 03:14:57 GMT",
+      "source_sha256": "bd5ed852480960d393e055cd5df5aa8fea06ee697f9d267e2317226c67e8a97e",
+      "last_fetched": "2026-12-15T03:14:57.117Z"
     },
     "https://opensourcemalware.com/blog/neutralinojs-compromise": {
-      "etag": "W/\"afaf006f16ce786d2a1abbada7158f02\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:38 GMT",
-      "source_sha256": "4b4926e995b2cf4403230f8926af7f4561fc1c101558896d1075d216f943c267",
-      "last_fetched": "2026-12-02T06:19:38.007Z"
+      "etag": "W/\"40bae3f4022267c63baa46a272b17b14\"",
+      "last_modified": "Mon, 14 Dec 2026 17:33:04 GMT",
+      "source_sha256": "f5a682212fcd964f332e39b6abcfe838d8450301fb04181aabbd5a7fd949042a",
+      "last_fetched": "2026-12-15T03:15:04.612Z"
     },
     "https://opensourcemalware.com/blog/nullreceiver-dprk-c2-technique": {
-      "etag": "W/\"34028152aec5e7fc66b81b92897f6b09\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:28 GMT",
-      "source_sha256": "3aff604aa6a15278870c9c8a969af910cf732951c57867897e02b2cf0dc63ce5",
-      "last_fetched": "2026-12-02T06:19:27.933Z"
+      "etag": "W/\"3e4fe4971abee4d6aa0223ea8d84e8a4\"",
+      "last_modified": "Mon, 14 Dec 2026 18:14:00 GMT",
+      "source_sha256": "78420f28473e43ffd6b27fe481cadf9e120f3a46ab50d5dbe246841ad6fd2021",
+      "last_fetched": "2026-12-15T03:14:55.069Z"
     },
     "https://opensourcemalware.com/blog/opensourcemalware-show-episode03": {
-      "etag": "W/\"fdd2e7437b04f9bdf44744564ced9686\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:39 GMT",
-      "source_sha256": "a23d0962460b2d094698575329e192b5dfd8060fbe5b2266255bd254f651bcb1",
-      "last_fetched": "2026-12-02T06:19:39.168Z"
+      "etag": "W/\"e23b236824e04d786bba6f584675f913\"",
+      "last_modified": "Mon, 14 Dec 2026 18:45:45 GMT",
+      "source_sha256": "be98b97541e226aed59ffc1371523f3f53b50a25827160e9185413f23d8b0982",
+      "last_fetched": "2026-12-15T03:15:05.643Z"
     },
     "https://opensourcemalware.com/blog/oss-maintainters-vscode-tasks-compromised": {
-      "etag": "W/\"36e79f59abd1ba45e591e32c96b2678d\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:40 GMT",
-      "source_sha256": "43e4a816547462cf46d0fac8eccfd4697e3814bb1979cc8a4f7828604fb746fd",
-      "last_fetched": "2026-12-02T06:19:40.295Z"
+      "etag": "W/\"20861415e7185f252e9aebd74b1347b0\"",
+      "last_modified": "Tue, 15 Dec 2026 03:15:06 GMT",
+      "source_sha256": "dcd698f097e272950806ff1391d09e96765db01719813d6115afae5975baf609",
+      "last_fetched": "2026-12-15T03:15:06.669Z"
     },
     "https://opensourcemalware.com/blog/polinrider-caused-dozens-of-npm-and-go-compromises": {
-      "etag": "W/\"a0004990b4301e33f5e54df0365fffc4\"",
-      "last_modified": "Wed, 02 Dec 2026 06:05:48 GMT",
-      "source_sha256": "25a68c24052fccc7b2a43765b502a686a6997647ace5ef82e9a52b292749dca4",
-      "last_fetched": "2026-12-02T06:19:31.333Z"
+      "etag": "W/\"ebec41252a666216eef822c86befb406\"",
+      "last_modified": "Tue, 15 Dec 2026 01:42:54 GMT",
+      "source_sha256": "d45cb1a0cfa8475c945635ca93c49b3576fb31ce74b39a77eca857090579f430",
+      "last_fetched": "2026-12-15T03:14:58.167Z"
     },
     "https://opensourcemalware.com/blog/polinrider-dprk-compromised-hundreds-of-github-repos": {
-      "etag": "W/\"d8de6e234795afa288d26df6bb4a0bb8\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:51 GMT",
-      "source_sha256": "269dc843584b6a26079f395b7878d6441c81f9489cffe4ef2150080a3e8d31eb",
-      "last_fetched": "2026-12-02T06:19:51.477Z"
+      "etag": "W/\"a552c7097183843db11ef8386b7f6963\"",
+      "last_modified": "Mon, 14 Dec 2026 19:18:56 GMT",
+      "source_sha256": "7ed6348f6c93fd0f71e7f987001b0a1c923f744f79bba3f686efbce8d23d01ee",
+      "last_fetched": "2026-12-15T03:15:16.042Z"
     },
     "https://opensourcemalware.com/blog/polinrider-is-a-b-testing-its-way-past-your-detections": {
-      "etag": "W/\"99444a13d8bf72d3396d98f11a10ae30\"",
-      "last_modified": "Wed, 02 Dec 2026 04:42:35 GMT",
-      "source_sha256": "c0ac92876bb18ade4048c2c650c8cbb618376fa110cfcc3d3ec90150e9a921b7",
-      "last_fetched": "2026-12-02T06:19:46.250Z"
+      "etag": "W/\"e97000822537f2e41d051e42105e32d3\"",
+      "last_modified": "Mon, 14 Dec 2026 18:00:13 GMT",
+      "source_sha256": "0dec5c93a971dea60b1e68195fa187a28a881b77fb2ba2d761bc17a39364d345",
+      "last_fetched": "2026-12-15T03:15:10.862Z"
     },
     "https://opensourcemalware.com/blog/polinrider-jumps-the-fence": {
-      "etag": "W/\"af7d14ed6c65e8cff4f54a03e3812604\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:32 GMT",
-      "source_sha256": "a44fb45fbdcb7018c1e660023bdd2b587f56910f51458ed87649f48abae04b5a",
-      "last_fetched": "2026-12-02T06:19:32.362Z"
+      "etag": "W/\"a0cfdc994e6f3eeb919d2c1ada499fa0\"",
+      "last_modified": "Tue, 15 Dec 2026 03:14:59 GMT",
+      "source_sha256": "69583d391c2cea33ce1f3045002b773fc64ff8e32fbb881e04196b8ce610d7eb",
+      "last_fetched": "2026-12-15T03:14:59.192Z"
     },
     "https://opensourcemalware.com/blog/polinrider-malware-found-in-2025-npm-packages": {
-      "etag": "W/\"6292a048eb5d3c3d37db862516818904\"",
-      "last_modified": "Wed, 02 Dec 2026 04:42:41 GMT",
-      "source_sha256": "46eb8ca835420c533deee19f489787a4453fb80443f121062395f74836f298aa",
-      "last_fetched": "2026-12-02T06:19:50.454Z"
+      "etag": "W/\"6cae10e328138346a81289e786cdd4ff\"",
+      "last_modified": "Mon, 14 Dec 2026 18:53:39 GMT",
+      "source_sha256": "cabbc7d015dc2eff011d95e3015098c74806380326420b7f0ac6686fca8c6f5c",
+      "last_fetched": "2026-12-15T03:15:15.017Z"
     },
     "https://opensourcemalware.com/blog/polinrider-npm-case-study-dprk-attack": {
-      "etag": "W/\"1c57f5b3a74d4f96f85ebd89df972afe\"",
-      "last_modified": "Wed, 02 Dec 2026 06:05:40 GMT",
-      "source_sha256": "f8e1191bc189789c9c48344771b82c04b9e47c26ca30fb5424b7a453ee5e9014",
-      "last_fetched": "2026-12-02T06:19:26.875Z"
+      "etag": "W/\"515dedc303ae5bc1a4fb787ec9b38710\"",
+      "last_modified": "Tue, 15 Dec 2026 03:14:54 GMT",
+      "source_sha256": "1da11ebeeca57d9e1834a49ba370634d7291b8997157d5e235aef847ca9658cb",
+      "last_fetched": "2026-12-15T03:14:53.993Z"
+    },
+    "https://opensourcemalware.com/blog/polinrider-redundancy-eslint-gitlab": {
+      "etag": "W/\"ce3a64bc616839d3177866932f2236ff\"",
+      "last_modified": "Mon, 14 Dec 2026 17:38:05 GMT",
+      "source_sha256": "43c90902f912b8fe7b83e496374b625ee4e2d76285543b9f6537feec954a72ee",
+      "last_fetched": "2026-12-15T03:14:52.874Z"
     },
     "https://opensourcemalware.com/blog/polinrider-rides-again": {
-      "etag": "W/\"6dd7bb0ba1d3e6ef6454a41b6df96a04\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:41 GMT",
-      "source_sha256": "5b03b180d1f5da8c297d92bc94a3edb75e4b2b1190f9abb07df07dcbc8a22b02",
-      "last_fetched": "2026-12-02T06:19:41.446Z"
+      "etag": "W/\"a5e3ba9890a9007ec54e27e006658500\"",
+      "last_modified": "Mon, 14 Dec 2026 18:24:36 GMT",
+      "source_sha256": "94999b06cb137444409473b7ca5e0b840adcaf53bc6a96beef293fe7068d9100",
+      "last_fetched": "2026-12-15T03:15:07.720Z"
     },
     "https://opensourcemalware.com/blog/the-opensourcemalwareshow-episode28": {
-      "etag": "W/\"7571a0721bd0e5099929e0c113992b45\"",
-      "last_modified": "Wed, 02 Dec 2026 06:05:07 GMT",
-      "source_sha256": "ceb3a7f2f2710452684054955089476aa74ac628208865b16bef3f5b19900dfc",
-      "last_fetched": "2026-12-02T06:19:48.303Z"
+      "etag": "W/\"03cc20303ea654e9c50046d6fa967a61\"",
+      "last_modified": "Tue, 15 Dec 2026 03:15:12 GMT",
+      "source_sha256": "00277242fe05c2254775a0abcb4d28e06bc71bbe2e855e9b22ee0183bb0f4e2e",
+      "last_fetched": "2026-12-15T03:15:12.922Z"
     },
     "https://opensourcemalware.com/blog/why-conventional-reputation-feeds-miss-software-supply-chain-attacks": {
-      "etag": "W/\"8cdacaf7a48b2b1b7906d9510fc6038f\"",
-      "last_modified": "Wed, 02 Dec 2026 06:19:49 GMT",
-      "source_sha256": "74dce20e464800857c48e114ed3ce9f5dfaf84e32c626690612140df0e79a893",
-      "last_fetched": "2026-12-02T06:19:49.329Z"
+      "etag": "W/\"99f2978634a07a8d529a81647f3c2670\"",
+      "last_modified": "Tue, 15 Dec 2026 01:33:31 GMT",
+      "source_sha256": "bbe59db22509b0003904c53bf135ba90b2ca0fce5a0a1674733b807ac2cfa38e",
+      "last_fetched": "2026-12-15T03:15:13.983Z"
     },
     "https://panther.com/blog/inside-dprk%E2%80%99s-npm-malware-factory-108-packages-261-versions-and-a-31-day-campaign-wave": {
       "etag": null,
@@ -3866,6 +3871,12 @@
       "source_sha256": "532efd275db08f88c3164be2d5faa9df2f7a1cab31a4f429ee9eb9200aa4f056",
       "last_fetched": "2026-12-02T06:21:43.475Z"
     },
+    "https://radar.securityalliance.org/seal-weekly-stats-25-nov-1-dec-2026": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "6a3ccbc607931d50380f576b81d564cc49627801d413801828becea34a7ac796",
+      "last_fetched": "2026-12-15T03:15:42.073Z"
+    },
     "https://radar.securityalliance.org/seal-weekly-stats-28-oct-3-nov-2026": {
       "etag": null,
       "last_modified": null,
@@ -3936,79 +3947,79 @@
       "etag": "W/\"10534a024f3b05a9aa1a933d0c25fd10a09e7e252df7315eed2282f8f514ce2d\"",
       "last_modified": null,
       "source_sha256": "b73fb1eeef2bdb3a082af69435046be32834c743c780bc7cdf86de51546d8fc4",
-      "last_fetched": "2026-12-02T06:19:56.996Z"
+      "last_fetched": "2026-12-15T03:15:13.025Z"
     },
     "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2023/08/lazarus-collectionrat.txt": {
       "etag": "W/\"7bf53bdd72e13fc1361caa7ed9c8c9ec60ae2b19906137ff4d4e70cfc93d3caf\"",
       "last_modified": null,
       "source_sha256": "afd72d4282e8e7dbd24e8c3af4ef2f436709e04a5117f288867710baed11dd41",
-      "last_fetched": "2026-12-02T06:19:55.865Z"
+      "last_fetched": "2026-12-15T03:15:11.963Z"
     },
     "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2023/08/lazarus-quiterat.txt": {
       "etag": "W/\"788d91f7b11f901182361042fbf33e2ec7b1a2d948a7034b451ba0083c285b18\"",
       "last_modified": null,
       "source_sha256": "36b549633028e1e760428eaaee9ea5af4923065ef5c056073474a899f6b76f68",
-      "last_fetched": "2026-12-02T06:19:54.728Z"
+      "last_fetched": "2026-12-15T03:15:10.883Z"
     },
     "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2024/08/moonpeak-infrastructure-north-korea.txt": {
       "etag": "W/\"269641ad0dc26ce0948ddc17a7219d50e958b80cce0eeb5ea5957b16da8ea7ca\"",
       "last_modified": null,
       "source_sha256": "28792fa515188f414977fdb8d900e6a20133f47db5a17afb693f6430549d1749",
-      "last_fetched": "2026-12-02T06:19:58.129Z"
+      "last_fetched": "2026-12-15T03:15:14.083Z"
     },
     "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2025/10/beavertail-and-ottercookie.txt": {
       "etag": "W/\"7fc6f74990cf972953879240cef51bbc82706891b4834c0926000d7737d70760\"",
       "last_modified": null,
       "source_sha256": "4a92f6516cde51c4b90b3f9218154d37c444115cd615406d6441d210e146868d",
-      "last_fetched": "2026-12-02T06:19:53.582Z"
+      "last_fetched": "2026-12-15T03:15:09.818Z"
     },
     "https://raw.githubusercontent.com/JPCERTCC/Contagious-Interview-IoCs/main/ioc.txt": {
-      "etag": "W/\"7d966f492c419ddfcc1c1925641f0d727733330a4d350d662c999f505fd97131\"",
+      "etag": "W/\"eea6b5446b934e7f1d682ebe81c37de71ef25e6290f3559e95aee62c8d776001\"",
       "last_modified": null,
-      "source_sha256": "eb27b7069321f43bada4b51c584fbc4f382fdb82ff889a4988baa395fda31bc0",
-      "last_fetched": "2026-12-02T06:19:51.330Z"
+      "source_sha256": "a43b106fbc329b44401cbbc154f92248aec645f26763aa9219b0f1ec87a26f0c",
+      "last_fetched": "2026-12-15T03:15:07.670Z"
     },
     "https://raw.githubusercontent.com/JPCERTCC/Lazarus-research/main/slides/CODEBLUE2021_The-Lazarus-Groups-Attack-Operations-Targeting-Japan.pdf": {
       "etag": "W/\"454a09a388b3159ff9d75792bd89b3b74c9f9b9d3096e93ae6eee4eebe9f95e0\"",
       "last_modified": null,
       "source_sha256": "c2c549495888353dbde6e3b5cb3f1f93172100ae576ae6151fe841b968766463",
-      "last_fetched": "2026-12-02T06:20:05.523Z"
+      "last_fetched": "2026-12-15T03:15:20.525Z"
     },
     "https://raw.githubusercontent.com/JPCERTCC/Lazarus-research/main/slides/HITCON2021_Anatomy-of-COBRA.pdf": {
       "etag": "W/\"5ff1493173f4330082ddfa124d73f9fa8c87c790689469263428f9c222e20dd2\"",
       "last_modified": null,
       "source_sha256": "63a4ca6fa428d235bf07916d5f0a1e866b79f171620259db7ec66c6f2d40c0ce",
-      "last_fetched": "2026-12-02T06:20:04.101Z"
+      "last_fetched": "2026-12-15T03:15:19.421Z"
     },
     "https://raw.githubusercontent.com/Kawaii-Jong-UWUn/post-minions-assessment/main/README.md": {
       "etag": "W/\"4c92517552cea9d2141779f0c302b4e172427ce826c1d7269003d0f9974dfc84\"",
       "last_modified": null,
       "source_sha256": "b0f21af9fc04ccc6149c2c77b73ea383ff5214ca00424c46f8c02fd7301a4b21",
-      "last_fetched": "2026-12-02T06:20:02.922Z"
+      "last_fetched": "2026-12-15T03:15:18.335Z"
     },
     "https://raw.githubusercontent.com/NextronSystems/iocs/master/reports/Hunting%20Kimsuky%3A%20Multi-Language%20LNK%20Lures%20Delivering%20Persistent%20Backdoors/readme.md": {
       "etag": "W/\"5b37f3a9a74261c327a7dc17704024908e40f91138376e6ebcd8bc96168aff54\"",
       "last_modified": null,
       "source_sha256": "f419c2978cf3f6fd59a764456a16c27d5138b039783dbd7a658e223e14741ba9",
-      "last_fetched": "2026-12-02T06:20:08.142Z"
+      "last_fetched": "2026-12-15T03:15:22.840Z"
     },
     "https://raw.githubusercontent.com/OpenSourceMalware/WeaselBiscuit/HEAD/README.md": {
       "etag": "W/\"5bf6dfc6b62115ae35fd0420c29e012f632d337266277db06b47296f9a42f3ea\"",
       "last_modified": null,
       "source_sha256": "1125ad271ff71109feac863271998a62b74ff01a73767f24488899655e55de62",
-      "last_fetched": "2026-12-02T06:20:01.771Z"
+      "last_fetched": "2026-12-15T03:15:17.256Z"
     },
     "https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/main/2026-02-04-IOCs-for-December-2025-Contagious-Interview-activity.txt": {
       "etag": "W/\"73b97e836df970829c548ffc0ca9a00121c4ab9c1fdcb5083e55b8aca56afef3\"",
       "last_modified": null,
       "source_sha256": "254dd521396aac657b528013a12cb198241e2847fe57f51e4efb78dc00125821",
-      "last_fetched": "2026-12-02T06:19:52.462Z"
+      "last_fetched": "2026-12-15T03:15:08.768Z"
     },
     "https://raw.githubusercontent.com/TheRavenFile/THREAT-ACTORS/main/DPRK%20GitHub%20Accounts": {
       "etag": "W/\"68952473407d5301f53f761846e012a7b610bd5f2a24a8669dc12040587a3736\"",
       "last_modified": null,
       "source_sha256": "34f9bd47f2a5557ee2494c4cefa4b06b6cd79ea910e52d9a418ee494ed2327a5",
-      "last_fetched": "2026-12-02T06:19:50.164Z"
+      "last_fetched": "2026-12-15T03:15:06.579Z"
     },
     "https://raw.githubusercontent.com/bryanchriswhite/dev-trap-dossiers/main/README.md": {
       "etag": "W/\"3ecb92175aa602325364ec4503f3823e6b8cdf51cd3c910c2745481d5e8af9c3\"",
@@ -4038,25 +4049,25 @@
       "etag": "W/\"869ab0a8feb6e0e53a7ac949027bd072e0aa920905a8bd1f74fd56e95a20a83e\"",
       "last_modified": null,
       "source_sha256": "11e66c683652947be4eefb22f15f1af47d66a2312fa7819b598fea67530ec043",
-      "last_fetched": "2026-12-02T06:20:00.650Z"
+      "last_fetched": "2026-12-15T03:15:16.196Z"
     },
     "https://raw.githubusercontent.com/elastic/labs-releases/main/indicators/rustbucket/ecs-indicators.ndjson": {
       "etag": "W/\"7b7ce664edfbcfa9d3e247b0c3cd257c3d0cac903a9dda86c5cac54c80f7cdfa\"",
       "last_modified": null,
       "source_sha256": "d80e36426a2cffd671d982462d221258940e70714e996babebdf8aee3b96e28b",
-      "last_fetched": "2026-12-02T06:19:59.510Z"
+      "last_fetched": "2026-12-15T03:15:15.133Z"
     },
     "https://raw.githubusercontent.com/tayvano/lazarus-bluenoroff-research/main/dprk-it-workers/readme.md": {
       "etag": "W/\"9f3b794c6d4afc8a2049bebe585c51182baefa2d09c72bfb4d850fba3c8aa2d6\"",
       "last_modified": null,
       "source_sha256": "0cfad3e3faae01da470dcb8ef762d57c16fe25f9a15f8c48218dcf718d48f3ba",
-      "last_fetched": "2026-12-02T06:19:48.540Z"
+      "last_fetched": "2026-12-15T03:15:05.474Z"
     },
     "https://raw.githubusercontent.com/theseongsu/presentation/main/SAS2019_ScarCruft.pdf": {
       "etag": "W/\"beca216bbb07e15c203fb164afb42dd2d200fee44a70f84ee10a9275f42ceee3\"",
       "last_modified": null,
       "source_sha256": "5367655bffb3028d6d08c9436a26795a20ab11f3225e64fd940faf9c8102ec12",
-      "last_fetched": "2026-12-02T06:20:06.900Z"
+      "last_fetched": "2026-12-15T03:15:21.679Z"
     },
     "https://redalert.nshc.net/2019/01/23/sectora01-custom-proxy-utility-tool-analysis": {
       "etag": null,
@@ -4262,11 +4273,23 @@
       "source_sha256": "b2838e3e09c75917fd6eafb707ab2d1e3d40b305c0a2773e855980f615953a1e",
       "last_fetched": "2026-12-02T06:26:39.455Z"
     },
+    "https://research.veryserious.systems/dprk-infrastructure-mapped": {
+      "etag": "W/\"e14f-tKFT7sMUVmQcQeT3T4/3wYKJjrM\"",
+      "last_modified": null,
+      "source_sha256": "a5429b9dadc32bb51cbf1978ce009ba8c98f1b027207918f431522298ae27972",
+      "last_fetched": "2026-12-15T03:15:39.929Z"
+    },
     "https://research.veryserious.systems/dprk-w2b-weapons-4-crypto/": {
       "etag": "W/\"bdba-16EJtXWUxAPrOD3oOz3puAWMSj4\"",
       "last_modified": null,
       "source_sha256": "4d1386c149c06d5576c0b74d1dbfeaa70f0ff9dd9b7114b2c0426bcaf2d63a6b",
       "last_fetched": "2026-12-02T06:26:38.882Z"
+    },
+    "https://research.veryserious.systems/inside-the-dprks-overlord-campaign/": {
+      "etag": "W/\"be75-HaL3T61NEE7soxHtKzP3h2Mal6M\"",
+      "last_modified": null,
+      "source_sha256": "21f1b4734f68115846411ede0807d252d7844bd78f4a116c8569ab405e58b135",
+      "last_fetched": "2026-12-15T03:15:41.584Z"
     },
     "https://researchcenter.paloaltonetworks.com/2017/04/unit42-the-blockbuster-sequel/": {
       "etag": null,
@@ -4311,22 +4334,22 @@
       "last_fetched": "2026-12-02T06:23:32.135Z"
     },
     "https://rewterz.com/threat-advisory/north-korea-linked-konni-apt-group-active-iocs-14": {
-      "etag": "\"17633-1796192326;br\"",
+      "etag": "\"51394-1797304440;br\"",
       "last_modified": null,
       "source_sha256": "8374cd39ccac52e5a3a7d0122e48a24645a7e2760292acb23becc234e0a58577",
-      "last_fetched": "2026-12-02T06:18:45.148Z"
+      "last_fetched": "2026-12-15T03:13:59.359Z"
     },
     "https://rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-43": {
-      "etag": "\"17634-1796192328;br\"",
+      "etag": "\"51395-1797304442;br\"",
       "last_modified": null,
       "source_sha256": "770de1452f28ff0a17333c32838b63f1edf2fa0d70499069fa1486f74964655d",
-      "last_fetched": "2026-12-02T06:18:47.502Z"
+      "last_fetched": "2026-12-15T03:14:01.651Z"
     },
     "https://rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-45": {
-      "etag": "\"17635-1796192330;br\"",
+      "etag": "\"50850-1797301468;br\"",
       "last_modified": null,
       "source_sha256": "33a9dfffe03f5b8f3f42a69fbad4f7222eb0f16940fda1f21ca79fa4e1687af1",
-      "last_fetched": "2026-12-02T06:18:49.445Z"
+      "last_fetched": "2026-12-15T03:14:03.538Z"
     },
     "https://rmceoin.github.io/malware-analysis/2026/09/09/clearfake.html": {
       "etag": "W/\"6aa2b356-ad1d\"",
@@ -4433,188 +4456,188 @@
     "https://securelist.com/andariel-deploys-dtrack-and-maui-ransomware/107063": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "7d7a3a23215712edc16d49e4e3e112bf783a99d1e18616bb6bc18f10b39d46cd",
-      "last_fetched": "2026-12-02T06:18:39.053Z"
+      "source_sha256": "90f8a38b105dfb814a52d03b13b9a4f7f636d5b4f6ea8ec01270aff00cd50465",
+      "last_fetched": "2026-12-15T03:14:07.201Z"
     },
     "https://securelist.com/andariel-evolves-to-target-south-korea-with-ransomware/102811": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "aadd22bc5090fbd5d19fe49db25e5ea8a215b0768195df951b50212586d73f1b",
-      "last_fetched": "2026-12-02T06:18:41.429Z"
+      "source_sha256": "9bfb7bc40df8f5990fafbf99ff4f4133334675ffd230269ca5258146f5379d10",
+      "last_fetched": "2026-12-15T03:14:09.368Z"
     },
     "https://securelist.com/apt-trends-report-q1-2023/109581/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "c56d27a4230afd4aa5dac733624dd2ab6b6fcf73d14c4d2928d60b731d4fec78",
-      "last_fetched": "2026-12-02T06:19:23.035Z"
+      "source_sha256": "6dac894b5d0fcacc7eeee48c9c79720b6e1cebe720f0b314b232bdfa27bddf6d",
+      "last_fetched": "2026-12-15T03:14:49.460Z"
     },
     "https://securelist.com/apt-trends-report-q3-2021/104708/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "32f8ee24164e0337cccee692b29385599173a1127910c06c1141c85f801cc18a",
-      "last_fetched": "2026-12-02T06:19:24.671Z"
+      "source_sha256": "d2e0be12dc8bc379fa42d66a1f6ce544dd96ccb5d8c89b7f40b02e5798ef5bf2",
+      "last_fetched": "2026-12-15T03:14:50.922Z"
     },
     "https://securelist.com/bluenoroff-apt-campaigns-ghostcall-and-ghosthire/117842": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "408fad12aa70cb1ea09771bbed387236fae17fa1e1db2b3574733da2ebd8f614",
-      "last_fetched": "2026-12-02T06:18:43.294Z"
+      "source_sha256": "40639f1ed86e45c8d460ea31229daf575b6f4e369847629056ecf9b87c91bf4c",
+      "last_fetched": "2026-12-15T03:14:11.048Z"
     },
     "https://securelist.com/bluenoroff-methods-bypass-motw/108383": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "6659654f9ed90e9eb90cf1527eac9375f32fafcb5a23c6fe6284e03671aaf7cd",
-      "last_fetched": "2026-12-02T06:18:45.235Z"
+      "source_sha256": "16b3f9a8ee44b5f6fe3ed60d3bb19f4099600567f02416ca54a905b803a57445",
+      "last_fetched": "2026-12-15T03:14:13.217Z"
     },
     "https://securelist.com/bluenoroff-new-macos-malware/111290": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "193fbf121bea6cf3a019d87ce298696755e48c81de4d8734d8d9daa3427497fc",
-      "last_fetched": "2026-12-02T06:18:47.143Z"
+      "source_sha256": "f49df1285f765d409a529f0eb54ffe7a27a0e25de9145d7030d860ad1c5626af",
+      "last_fetched": "2026-12-15T03:14:14.915Z"
     },
     "https://securelist.com/cryptocurrency-businesses-still-being-targeted-by-lazarus/90019/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "0337c44047c839e1dca59d4f7efa470a779d578070a82a5b58a954c55ba1ab61",
-      "last_fetched": "2026-12-02T06:19:16.466Z"
+      "source_sha256": "089bebc5ba931e30f37bc88433fce6aab54e6394cc7ec46abfb15baedece9b81",
+      "last_fetched": "2026-12-15T03:14:43.589Z"
     },
     "https://securelist.com/dtrack-targeting-europe-latin-america/107798": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "70a165ef75078bb66d3a4f1f74b133b5ac2aef75489f754bf7998956c702fe7f",
-      "last_fetched": "2026-12-02T06:18:49.461Z"
+      "source_sha256": "21be2d7971e55a55425bc6ee4355db98801397659a5c85c5d0c6da4e9a607a6a",
+      "last_fetched": "2026-12-15T03:14:16.832Z"
     },
     "https://securelist.com/gopuram-backdoor-deployed-through-3cx-supply-chain-attack/109344/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "df17119a308b0f4777dc862c815cb6b0872e5f79f05b718f9d06fcebc091a70d",
-      "last_fetched": "2026-12-02T06:18:37.354Z"
+      "source_sha256": "070b2fc04a41b6dc87572e2f305c6654d8c9f051ac7965a959c3acb57e4b4d32",
+      "last_fetched": "2026-12-15T03:14:05.737Z"
     },
     "https://securelist.com/kimsuky-appleseed-pebbledash-campaigns/119785": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "679b4f830b0ed13cf4992e24075f4d81d81ec45b16197d29b2e74f2697aae6aa",
-      "last_fetched": "2026-12-02T06:18:51.622Z"
+      "source_sha256": "f8ab0f1fda29acb61656ad5aa539698e5aeacc30d82fd53868ba0653e79cf661",
+      "last_fetched": "2026-12-15T03:14:18.491Z"
     },
     "https://securelist.com/kimsukys-golddragon-cluster-and-its-c2-operations/107258/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "da9a1efe936f05b15ed9d87b96d95c23523600ec01b5c3a4666c1ee404326b8e",
-      "last_fetched": "2026-12-02T06:19:18.075Z"
+      "source_sha256": "2c233b019450b8b2ca131708446f22055742ba46b510980daae0c1159560fd59",
+      "last_fetched": "2026-12-15T03:14:45.060Z"
     },
     "https://securelist.com/ksb-2019-review-of-the-year/95394/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "cf6eb39b768a89a9bf433fd47ee74db9523f7747185d2e449230edaea6e2b3cb",
-      "last_fetched": "2026-12-02T06:19:21.417Z"
+      "source_sha256": "94a6726cf8fd3a3d5a086fe9a2fbd4783c6e9ff37d43ed6abcb132757fed1c5d",
+      "last_fetched": "2026-12-15T03:14:47.994Z"
     },
     "https://securelist.com/lazarus-covets-covid-19-related-intelligence/99906": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "e9bdf984acf7108ef152fcfee030784624a5de3d7eac85c72e650454a1526f8a",
-      "last_fetched": "2026-12-02T06:18:53.482Z"
+      "source_sha256": "e5d347364d9b3644f2b2c36433eec3534bfaf566461a59e31921c29af3bf9f0e",
+      "last_fetched": "2026-12-15T03:14:20.817Z"
     },
     "https://securelist.com/lazarus-on-the-hunt-for-big-game/97757": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "8ec6ec35caffc8ca53e63b40cd330550bdddc6e4a854f80a473b43fef7405f62",
-      "last_fetched": "2026-12-02T06:18:55.372Z"
+      "source_sha256": "b9f16d748a3ea0c00c84a6d28fa6cf4ba0288085ee0d355d6768241799032430",
+      "last_fetched": "2026-12-15T03:14:22.533Z"
     },
     "https://securelist.com/lazarus-operation-flashhole/121541/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "eaadc3d104018311c9166b2adab757a49bd0d00c49bdd23e84da526b5a811af7",
-      "last_fetched": "2026-12-02T06:19:26.269Z"
+      "source_sha256": "d9fd489c0fd9d072a853a516aa22f4f1429811dfde01e4c7298be9aca46cc15f",
+      "last_fetched": "2026-12-15T03:14:52.394Z"
     },
     "https://securelist.com/lazarus-threatneedle/100803": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "9cc2063663cfb5bb2305929cfe5fb396bd79948f8eaeea2e1b52169272998dde",
-      "last_fetched": "2026-12-02T06:18:57.500Z"
+      "source_sha256": "b34b2d432bc1917b6987bf7ea17751d5e3f73f5a35f308ca5b8ca0616539481d",
+      "last_fetched": "2026-12-15T03:14:24.901Z"
     },
     "https://securelist.com/lazarus-trojanized-defi-app/106195": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "ceaf40405c3c411e620177878ec7d588df144b4379843cb2dd702f4bfb42f5c6",
-      "last_fetched": "2026-12-02T06:18:59.407Z"
+      "source_sha256": "c35fd4e3233178bb10978475837e1fa0af233c53bef16f090aaaae1222f7e2ff",
+      "last_fetched": "2026-12-15T03:14:26.565Z"
     },
     "https://securelist.com/mata-multi-platform-targeted-malware-framework/97746/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "54c83c64ff40b013554f8c732e3e6aa46f5271184396947a63f51a1ce30685f2",
-      "last_fetched": "2026-12-02T06:19:14.864Z"
+      "source_sha256": "2491999347a9dd814425c274982e4098b1ced511cc7ac4ccc006181bba718ffd",
+      "last_fetched": "2026-12-15T03:14:42.114Z"
     },
     "https://securelist.com/olympicdestroyer-is-here-to-trick-the-industry/84295": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "0e9e2423c8816c221858fb536e855cfad2f4d4f47d0e78ce513410d89483eb03",
-      "last_fetched": "2026-12-02T06:19:01.470Z"
+      "source_sha256": "2979e89d007f4136203ba0a71ddd45167348688679becef1a203723e587c0fac",
+      "last_fetched": "2026-12-15T03:14:28.958Z"
     },
     "https://securelist.com/operation-applejeus-sequel/95596/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "b65ea4d90f29ac11d1ab7726116f08bf9b3a489a26d4c09cea7b34d6c51eed7c",
-      "last_fetched": "2026-12-02T06:18:30.153Z"
+      "source_sha256": "53af4e7fc527c20c5b472a91cc2873a2a301e758597bfc0f21a21c281f768dac",
+      "last_fetched": "2026-12-15T03:13:59.358Z"
     },
     "https://securelist.com/operation-applejeus/87553/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "8837d7e7ccdebb6e5ac2f71fab00a8cf1ff834a1402109c2eb4b6a2156b13e26",
-      "last_fetched": "2026-12-02T06:18:32.345Z"
+      "source_sha256": "62e3c80546a4329592dd5dcba131c41dd6c538fff5521b6d2467772c11c640bb",
+      "last_fetched": "2026-12-15T03:14:01.277Z"
     },
     "https://securelist.com/operation-daybreak/75100": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "b754171b221ab9ada4a9b0acb5999334b7c2d20ac0522eb1ddead12c6fdc2807",
-      "last_fetched": "2026-12-02T06:19:03.499Z"
+      "source_sha256": "0829cc6ad7d5c6a70d4ae4bcf0d4355d9760ae29c0effb9c381a8173411e8bf5",
+      "last_fetched": "2026-12-15T03:14:30.622Z"
     },
     "https://securelist.com/operation-synchole-watering-hole-attacks-by-lazarus/116326": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "c25a1fed800ff325524bc3dd77c948df788d29a84ba64cd2f606d90b280e3c47",
-      "last_fetched": "2026-12-02T06:19:05.510Z"
+      "source_sha256": "d693e6d58899a4fe2e068a070bfc2bb489568b4c329d51db4c9eeda6bc791a5f",
+      "last_fetched": "2026-12-15T03:14:32.906Z"
     },
     "https://securelist.com/scarcruft-continues-to-evolve-introduces-bluetooth-harvester/90729": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "8ec66f9354e761cee48a7cade133f6ce6d659e76654ebe4fc4de9438cfd4e627",
-      "last_fetched": "2026-12-02T06:19:07.400Z"
+      "source_sha256": "d733b7c166777fff22e7731f5d1df7c60b1df0e776d1b33ba3aa809217a3c474",
+      "last_fetched": "2026-12-15T03:14:34.569Z"
     },
     "https://securelist.com/scarcruft-surveilling-north-korean-defectors-and-human-rights-activists/105074": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "05477fc35de8c80584f8dd58223bab19099808f125773b54028d3273af75548f",
-      "last_fetched": "2026-12-02T06:19:09.332Z"
+      "source_sha256": "437ac1c24d2628e503c0f0cfd3b058bd3b7bf7c8dd26df0e13d9ea56e7648de9",
+      "last_fetched": "2026-12-15T03:14:36.853Z"
     },
     "https://securelist.com/the-bluenoroff-cryptocurrency-hunt-is-still-on/105488/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "5b4e537b6064e6d31f1a1f5970290cac7c0937b37d1965f1722a3e08c42b5bc7",
-      "last_fetched": "2026-12-02T06:18:34.094Z"
+      "source_sha256": "e5844270ca4dea365087910b87e9dca112fb17f2b4d918a9b65f0e1b3405f42e",
+      "last_fetched": "2026-12-15T03:14:02.775Z"
     },
     "https://securelist.com/the-kimsuky-operation-a-north-korean-apt/57915/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "7e62512866625d495147e35cc9adfd387def3920fd7cc193223659587fdae8f8",
-      "last_fetched": "2026-12-02T06:18:35.703Z"
+      "source_sha256": "d88c57e95295ea1781a7c347819fb9b5cb56ef9c2d2465b471193d5900f8f21b",
+      "last_fetched": "2026-12-15T03:14:04.251Z"
     },
     "https://securelist.com/the-lazarus-group-deathnote-campaign/109490": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "6dc54a10c8f8694dd6c751749e2d8f82271462496cd265a203b8cff8f5aeb36b",
-      "last_fetched": "2026-12-02T06:19:11.189Z"
+      "source_sha256": "299e3fb0c4c4a81bcd61fa92a23143d11859979e23f54aa356f175c57752046d",
+      "last_fetched": "2026-12-15T03:14:38.525Z"
     },
     "https://securelist.com/unveiling-lazarus-new-campaign/110888/": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "b0780c1805db984b60aff93fc48651468adc50e93f2576609af8ed215a7e2234",
-      "last_fetched": "2026-12-02T06:19:19.744Z"
+      "source_sha256": "fbb3164888f2ccb5dada531b054c136490e0e8c8c53846461f415d82489e0241",
+      "last_fetched": "2026-12-15T03:14:46.527Z"
     },
     "https://securelist.com/wannacry-and-lazarus-group-the-missing-link/78431": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "9655afc07a6cf2060eaa9636b9b2873f461f7a92073284e6caa49f4fb00b57c1",
-      "last_fetched": "2026-12-02T06:19:13.021Z"
+      "source_sha256": "dd2b6eace1c480044404531e9ffad1985128a5c44ca69ec7f2d9bd7cb3f091c6",
+      "last_fetched": "2026-12-15T03:14:40.222Z"
     },
     "https://securitylabs.datadoghq.com/articles/stressed-pungsan-dprk-aligned-threat-actor-leverages-npm-for-initial-access/": {
       "etag": "W/\"40fd8a05c278afa0e35384544840d856\"",
@@ -6024,14 +6047,14 @@
     "https://wezard4u.tistory.com/429221": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "3b60734190842e493c51b0a9558838de7db30f31e24cf3b3fc5d1cfa9117859c",
-      "last_fetched": "2026-12-02T06:19:06.918Z"
+      "source_sha256": "0c3eb9791f9d3beddd2120fa1a361bac2dcda13715c02bb7152a3f8b73e38cbc",
+      "last_fetched": "2026-12-15T03:14:45.545Z"
     },
     "https://wezard4u.tistory.com/429236": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "9d4f02e0bbc7dd9991dc2ac5eaef293c5ace2ea1e8012a0f0cd2a8e3469a60d8",
-      "last_fetched": "2026-12-02T06:19:05.315Z"
+      "source_sha256": "b7db442ce99c3b7c7d5e040a641d7b93dfb1cfe2ebc4740dea7411f06ac2c02d",
+      "last_fetched": "2026-12-15T03:14:44.060Z"
     },
     "https://wezard4u.tistory.com/429239": {
       "etag": null,
@@ -6042,26 +6065,26 @@
     "https://wezard4u.tistory.com/429242": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "689400857f5ae555621b9eab5fec05b6b409a98ff3e3c628a46d20c542942e9f",
-      "last_fetched": "2026-12-02T06:18:30.083Z"
+      "source_sha256": "5ea62125a5125483127d6876991453e8f32495ee33cc67714ffaa7c62392762d",
+      "last_fetched": "2026-12-15T03:14:10.962Z"
     },
     "https://wezard4u.tistory.com/429251": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "5f14cc4d4ae09561383198b3f9a07d7378784e9824165dd6cd26c8c403200e58",
-      "last_fetched": "2026-12-02T06:19:03.712Z"
+      "source_sha256": "9efc435c2a2a60e0e31ae66b05a456995cbda9744434aeee968eeee7bf176b5d",
+      "last_fetched": "2026-12-15T03:14:42.552Z"
     },
     "https://wezard4u.tistory.com/429252": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "c0ae8dc9d0c91f4e2205f3e0bd8074a707e2fbf8f39b3c3f49d4d7bb6a54d6c9",
-      "last_fetched": "2026-12-02T06:19:02.162Z"
+      "source_sha256": "dc751bd8322678272039b63690914a72ad85dd9d4ed5173992d206c79db80df6",
+      "last_fetched": "2026-12-15T03:14:41.083Z"
     },
     "https://wezard4u.tistory.com/429258": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "be2f0087e7e8982e163f43adef8fe8c50d3d05d478bf62eae8fd68d9951698ca",
-      "last_fetched": "2026-12-02T06:18:22.021Z"
+      "source_sha256": "ec51baaa99be276f6e597752b4d7f4e6440ff1ea7685f1c69dd4161b1b8306d8",
+      "last_fetched": "2026-12-15T03:14:03.305Z"
     },
     "https://wezard4u.tistory.com/429260": {
       "etag": null,
@@ -6078,26 +6101,26 @@
     "https://wezard4u.tistory.com/429267": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "f69678e396af7c3cd283ac278f4933c3f2f15399f6adaad49f5ce89867c9f010",
-      "last_fetched": "2026-12-02T06:18:23.583Z"
+      "source_sha256": "3c574a2ba923cc811f5ee3801987ef21764d6661e94f134bbee1593f7d94277f",
+      "last_fetched": "2026-12-15T03:14:04.902Z"
     },
     "https://wezard4u.tistory.com/429269": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "9e0358d27651524ce09fdf97e54f0dd35e7e0b804dd27d081b12378eacdabaf4",
-      "last_fetched": "2026-12-02T06:19:00.562Z"
+      "source_sha256": "80297b0b814d51ad6093bc49eacf3e23945429003ef5ca29da9e74d3b15230a4",
+      "last_fetched": "2026-12-15T03:14:39.594Z"
     },
     "https://wezard4u.tistory.com/429277": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "946ad2440e8eecbc5ec5b901ec7e0ff015d54350117d089001c4cbd184840bf2",
-      "last_fetched": "2026-12-02T06:18:58.959Z"
+      "source_sha256": "45d82f4a1f11b47f145cc092c67d34f18662eeeaf96c36976d5c15a01b719a44",
+      "last_fetched": "2026-12-15T03:14:38.086Z"
     },
     "https://wezard4u.tistory.com/429278": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "81aa21900f7d170d2b2c70ad876c3b3fda452b6d6327177811a04aff22a60af2",
-      "last_fetched": "2026-12-02T06:18:28.509Z"
+      "source_sha256": "cd42e4f772a1b464006e7d6982cfdbcfc387801db7d1b220c854d433bdebd3b4",
+      "last_fetched": "2026-12-15T03:14:09.473Z"
     },
     "https://wezard4u.tistory.com/429281": {
       "etag": null,
@@ -6138,8 +6161,8 @@
     "https://wezard4u.tistory.com/429304": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "7b52f21eb2a0ca1af82e1ff9cc6f7d8c0550bf523a5d2992f122c19a3bc6f02c",
-      "last_fetched": "2026-12-02T06:18:57.381Z"
+      "source_sha256": "dd6f293b62a837651fb76611b8e013c4172f791cc65690e679910c2dfa6b9cc0",
+      "last_fetched": "2026-12-15T03:14:36.577Z"
     },
     "https://wezard4u.tistory.com/429312": {
       "etag": null,
@@ -6150,8 +6173,8 @@
     "https://wezard4u.tistory.com/429316": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "6b823f756510f647e3608bdd83ae1061120d87203c1fca265090f4afb868a1f3",
-      "last_fetched": "2026-12-02T06:18:55.710Z"
+      "source_sha256": "cc96c9942b92d60f2bf1d0a757562064103920bcdcbc1c23408f2145298621c6",
+      "last_fetched": "2026-12-15T03:14:35.049Z"
     },
     "https://wezard4u.tistory.com/429331": {
       "etag": null,
@@ -6162,20 +6185,20 @@
     "https://wezard4u.tistory.com/429333": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "ee90f7b20b66e4489001328517599b7cc568cd54f35e5d9b070b31042895e215",
-      "last_fetched": "2026-12-02T06:18:54.111Z"
+      "source_sha256": "e4bcc2ba5018162cf1478df41a44b8ad87e69286a2306a594a26587507394e1d",
+      "last_fetched": "2026-12-15T03:14:33.526Z"
     },
     "https://wezard4u.tistory.com/429360": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "a0d140320cd930a74e8c32e4feb3595b77928fb728e60fdd71313b77b987d017",
-      "last_fetched": "2026-12-02T06:18:52.516Z"
+      "source_sha256": "a822a4db3033f1171ceb13b226dcdb18f72d73ff8e157b6eea7ebbf61fbcc96b",
+      "last_fetched": "2026-12-15T03:14:31.973Z"
     },
     "https://wezard4u.tistory.com/429365": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "0386af7391027556a8f086e9b93e2bca0af36af5a161fea0bc0b19a467a287cb",
-      "last_fetched": "2026-12-02T06:18:50.952Z"
+      "source_sha256": "3319e30b4f91b3ce2c012ba2faa76cf2c5450ca997b5878430dca667b913b3ae",
+      "last_fetched": "2026-12-15T03:14:30.703Z"
     },
     "https://wezard4u.tistory.com/429371": {
       "etag": null,
@@ -6186,8 +6209,8 @@
     "https://wezard4u.tistory.com/429381": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "8bef79158710de4f34d0ecf8826e383d3834f470407c26ef50d680c3520db16c",
-      "last_fetched": "2026-12-02T06:18:49.325Z"
+      "source_sha256": "6a1bfb8ce653993249825b68defbc1a829094348d947729ba631eaae0bdb53aa",
+      "last_fetched": "2026-12-15T03:14:29.160Z"
     },
     "https://wezard4u.tistory.com/429386": {
       "etag": null,
@@ -6198,8 +6221,8 @@
     "https://wezard4u.tistory.com/429389": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "5dcf8effef5ee50dfbc3231eef18f74ddce355fed115df2a00e9adb28dc1cc4a",
-      "last_fetched": "2026-12-02T06:18:26.946Z"
+      "source_sha256": "a1059079dff6ed892b73c43d5c601e7cf490527140aee08cd4d6ee32917c6f12",
+      "last_fetched": "2026-12-15T03:14:07.948Z"
     },
     "https://wezard4u.tistory.com/429393": {
       "etag": null,
@@ -6216,20 +6239,20 @@
     "https://wezard4u.tistory.com/429410": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "91df483a37d0a5a31d6802bb8fc1fc0b79afe7c87d7c3dbb70855e5a405ec44e",
-      "last_fetched": "2026-12-02T06:18:47.755Z"
+      "source_sha256": "700abcdd7bdf50065390e208a58ce5a7b6925d515d3c962db0d27fe72ee94116",
+      "last_fetched": "2026-12-15T03:14:27.649Z"
     },
     "https://wezard4u.tistory.com/429413": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "8c7363561d33876a14abbc1be489647f2bef770cc48644d2e4df90c68d690dfe",
-      "last_fetched": "2026-12-02T06:18:25.266Z"
+      "source_sha256": "2cf1c32f5836f44ee16e685df9f5119b010657cae0eac9c4e0b9f39eb60a6133",
+      "last_fetched": "2026-12-15T03:14:06.408Z"
     },
     "https://wezard4u.tistory.com/429426": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "729791f39147ba3fc0dd0a04b66e73d40e004d599e49fb0c8ee9861114330ff8",
-      "last_fetched": "2026-12-02T06:18:46.144Z"
+      "source_sha256": "f3c199af60548dd5f65e5b605027766c2053b55c1eb02f137243aed0cf2dbffb",
+      "last_fetched": "2026-12-15T03:14:26.210Z"
     },
     "https://wezard4u.tistory.com/429430": {
       "etag": null,
@@ -6258,8 +6281,8 @@
     "https://wezard4u.tistory.com/429478": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "594e72cc23d3ecf8216f2675408fa6020850a3b8fbde75938d89990870733085",
-      "last_fetched": "2026-12-02T06:18:44.505Z"
+      "source_sha256": "d043b96f1609b74c49461787f2d5c23afe8bb5f49e6a6f2dce2d79a48e61039f",
+      "last_fetched": "2026-12-15T03:14:24.704Z"
     },
     "https://wezard4u.tistory.com/429480": {
       "etag": null,
@@ -6324,8 +6347,8 @@
     "https://wezard4u.tistory.com/429525": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "aceebb30f363ccd484cd2a62cbadc3874f1b8a1a027d0432b63ce85fc1941f5c",
-      "last_fetched": "2026-12-02T06:18:42.884Z"
+      "source_sha256": "026266e024478670af3d3086d8a345814bf1039dc00826a7b6eb90e696831b3a",
+      "last_fetched": "2026-12-15T03:14:23.141Z"
     },
     "https://wezard4u.tistory.com/429537": {
       "etag": null,
@@ -6336,8 +6359,8 @@
     "https://wezard4u.tistory.com/429544": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "1145fcb5a9f45f4065514cc314b3f03aa2f37ee60603a816a5a211e0c1d68ebc",
-      "last_fetched": "2026-12-02T06:18:41.274Z"
+      "source_sha256": "7d21e0e4750ae7b6935bb2682ee94f66577002028ab09e16fe2e1ca91b01b61a",
+      "last_fetched": "2026-12-15T03:14:21.650Z"
     },
     "https://wezard4u.tistory.com/429548": {
       "etag": null,
@@ -6384,8 +6407,8 @@
     "https://wezard4u.tistory.com/429575": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "f465906728f051f53cd42d099fea93ee427adfbc525d52c4c982af3b4b4ed297",
-      "last_fetched": "2026-12-02T06:18:39.703Z"
+      "source_sha256": "7fd1c8515bf5587e91944f337748f38cf1611da269da288799a01d1bb1160bd9",
+      "last_fetched": "2026-12-15T03:14:20.091Z"
     },
     "https://wezard4u.tistory.com/429583": {
       "etag": null,
@@ -6420,14 +6443,14 @@
     "https://wezard4u.tistory.com/429598": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "9b916da16985425eeec8cd3bb2c0ccb931fc5669833f68a4164aa1cc73fac445",
-      "last_fetched": "2026-12-02T06:18:38.151Z"
+      "source_sha256": "6f3564c8a952e18f455c7a752f6984467bf90f9d8563787443ea2ff03d6da317",
+      "last_fetched": "2026-12-15T03:14:18.553Z"
     },
     "https://wezard4u.tistory.com/429599": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "901ef0a1cc686c1b99a8a420cec98de28c88adcdf5b0307b59b240740c0d3463",
-      "last_fetched": "2026-12-02T06:18:36.575Z"
+      "source_sha256": "2d67aecbc2b59bb816f6564358caaa205b346f3774d3f97ebf89048b37a7adae",
+      "last_fetched": "2026-12-15T03:14:17.088Z"
     },
     "https://wezard4u.tistory.com/429601": {
       "etag": null,
@@ -6444,110 +6467,122 @@
     "https://wezard4u.tistory.com/429619": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "55509430157a9c6823b0716578d9810e43f22c78bd229d43c0f97f933e578719",
-      "last_fetched": "2026-12-02T06:18:34.994Z"
+      "source_sha256": "b97a521d90c7f47cf8d5d911751aa13432dbf1bcb884358b79a63322e7333cef",
+      "last_fetched": "2026-12-15T03:14:15.651Z"
     },
     "https://wezard4u.tistory.com/429870": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "7335769581891428ed64fc8d799dafd5f172dd8292b867d2b5d48b417a2bde35",
-      "last_fetched": "2026-12-02T06:19:31.874Z"
+      "source_sha256": "f4a8b6ba72c1794ea52558c6e6c0a474ef8cf1196dded9c3ed0c59fd95ff4468",
+      "last_fetched": "2026-12-15T03:15:09.902Z"
     },
     "https://wezard4u.tistory.com/429874": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "c342f259ebb4da4bfe3930d829304a3861ce7e8122e46b942e5792c313abd3c1",
-      "last_fetched": "2026-12-02T06:19:30.250Z"
+      "source_sha256": "b60c87dcd672b3d2a4d14f1a3ac0791abd74bf95e3d49cb703f60ede4503f182",
+      "last_fetched": "2026-12-15T03:15:08.382Z"
     },
     "https://wezard4u.tistory.com/429876": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "78cc3bc377f072ffe82aa8bea60265ba6746fbc62cc6439569d22bccd8f9af76",
-      "last_fetched": "2026-12-02T06:19:28.626Z"
+      "source_sha256": "5ba2875b6a01a1ab9d34b1faa066562ae68898c2b29911892aa742664b9a187f",
+      "last_fetched": "2026-12-15T03:15:06.828Z"
     },
     "https://wezard4u.tistory.com/429880": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "59244218fd299d50ad6c95ebaa0388350801e1136ad174bcd5b23b6d79b0b02b",
-      "last_fetched": "2026-12-02T06:19:27.039Z"
+      "source_sha256": "17844c39fe53d7c80498b820d1627f310f0d2ff5e54cac5b0cdf867c7f92722e",
+      "last_fetched": "2026-12-15T03:15:05.368Z"
     },
     "https://wezard4u.tistory.com/429881": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "1c907043edc3bc26504d1bd9032dc38bc6ad2eeae6f4a804006135c3ebf241c9",
-      "last_fetched": "2026-12-02T06:19:25.471Z"
+      "source_sha256": "ac0b1a75fd2f1d225721a3bfdebfe36f8cfa96fdae7b7d74f9307e648cd2ab51",
+      "last_fetched": "2026-12-15T03:15:03.844Z"
     },
     "https://wezard4u.tistory.com/429889": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "75f3140d0366ac901fe8218ca165943b10f5d08a7bb7903246423a4321e5abf7",
-      "last_fetched": "2026-12-02T06:19:33.123Z"
+      "source_sha256": "c7f7d14ef50c225e44188141d287bae2f23c22cd07b2154526202c4a1ae6ac7b",
+      "last_fetched": "2026-12-15T03:15:11.386Z"
     },
     "https://wezard4u.tistory.com/429898": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "f3ad212a7a6faeab80918f15d4c977a74fb083d5b9b951c4792d83e284dfc4d8",
-      "last_fetched": "2026-12-02T06:19:34.787Z"
+      "source_sha256": "9a75fbf5bdc95128d977f14d44face0051bd86901ff6bd6e3b62f859b3a241ba",
+      "last_fetched": "2026-12-15T03:15:12.945Z"
     },
     "https://wezard4u.tistory.com/429903": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "80f9a43deb4088f9cbd914c7b7f2f6552ff7542d0dad11b0e0b640971a1d8e09",
-      "last_fetched": "2026-12-02T06:19:36.357Z"
+      "source_sha256": "41e02925bba3baf7edfd7d62f8d19a3c4d14280b9e22c7514f7032de145eb76c",
+      "last_fetched": "2026-12-15T03:15:14.469Z"
     },
     "https://wezard4u.tistory.com/429909": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "55610c0f2ce8e689ae72e990ce422b4d9db7dfc5afbe9f0efd1ce81b6de85563",
-      "last_fetched": "2026-12-02T06:19:41.670Z"
+      "source_sha256": "d7f1b966cf4dff5d700d9ab029aade7bb90dc2882e9acd68ac6d2e4c9d866adc",
+      "last_fetched": "2026-12-15T03:15:20.508Z"
     },
     "https://wezard4u.tistory.com/429911": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "9408ec5a3a36717f384f005aab834f1156a83c885d1f0ba54173026842b93146",
-      "last_fetched": "2026-12-02T06:19:40.424Z"
+      "source_sha256": "f6483c3bcddb7c7187eb38da957a38b9ee5650f03684defc8141f54d5771b883",
+      "last_fetched": "2026-12-15T03:15:18.974Z"
     },
     "https://wezard4u.tistory.com/429913": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "640f704d514ab2966764d1210a1d67c59f1151500273db2fef1d10b876c52fde",
-      "last_fetched": "2026-12-02T06:19:39.181Z"
+      "source_sha256": "73bd05f3295270ed889e96682c22269046a63ec7684aae82184c6419dadc1cd4",
+      "last_fetched": "2026-12-15T03:15:17.476Z"
     },
     "https://wezard4u.tistory.com/429914": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "f65dd252517fd8f3a801d39cf65c2217527a818cf36367893143c279e61dd885",
-      "last_fetched": "2026-12-02T06:19:37.923Z"
+      "source_sha256": "b66653516fbfaf97b99061bddb8ab14242656184661873f6922edf73f196d221",
+      "last_fetched": "2026-12-15T03:15:16.013Z"
     },
     "https://wezard4u.tistory.com/429920": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "6b483c316e65e90b2e45cf98b549677d0643ebd2fd843a80b5402d10d115a4b2",
-      "last_fetched": "2026-12-02T06:19:43.290Z"
+      "source_sha256": "34070e8f68e539b46ad0ad9e224c0976e71475ca44a56d1b44ca0d2427a62e89",
+      "last_fetched": "2026-12-15T03:15:21.952Z"
     },
     "https://wezard4u.tistory.com/429923": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "2e7643f959bf1af22fc6c76901b72839ff008dce323c8520106adca95c54b952",
-      "last_fetched": "2026-12-02T06:19:45.791Z"
+      "source_sha256": "020a9266d04195ceedd1c8f16eccf9c527db3d2b961315cefbddc28280fdc88f",
+      "last_fetched": "2026-12-15T03:15:24.746Z"
     },
     "https://wezard4u.tistory.com/429925": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "6861f1d33fc92004dc11ea06bc37bfa4bc01e094e3dce40044321012cbcdc99a",
-      "last_fetched": "2026-12-02T06:19:44.529Z"
+      "source_sha256": "2f206cb7d9403c6091c7abc82d4803080dae3bada528066c9b581757afd88b2a",
+      "last_fetched": "2026-12-15T03:15:23.498Z"
     },
     "https://wezard4u.tistory.com/429929": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "0b3c46a2a11b073da80f4d2439425ebfa47c422b7e43c5094346b0cbdd182d93",
-      "last_fetched": "2026-12-02T06:19:48.296Z"
+      "source_sha256": "e7d136cd6c259bba7ee2d7e4fddb4ab0e615c7d50ac75a0cae37f065a73a03d8",
+      "last_fetched": "2026-12-15T03:15:27.506Z"
     },
     "https://wezard4u.tistory.com/429930": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "449b86041ceb697fc5de3f4e1ee38adac9c5ac0462315a44fb71b3f7fbccdf7e",
-      "last_fetched": "2026-12-02T06:19:47.042Z"
+      "source_sha256": "549c016811b97f32696e1d99273a1d88f1ac8a6428ba833793950ca1bc00ec05",
+      "last_fetched": "2026-12-15T03:15:26.250Z"
+    },
+    "https://wezard4u.tistory.com/429935": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "fd3b66767fddfaf7377fe72e324fedb11b9f46205987fe57f500d4ccd22556af",
+      "last_fetched": "2026-12-15T03:14:01.873Z"
+    },
+    "https://wezard4u.tistory.com/429937": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "2f795753a290b51ea5c5dee08f393cedbf8bfff6f3966461e10d811995f3fb46",
+      "last_fetched": "2026-12-15T03:13:59.326Z"
     },
     "https://wezard4u.tistory.com/5847": {
       "etag": null,
@@ -6594,14 +6629,14 @@
     "https://wezard4u.tistory.com/6437": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "c48d097e969b796e2edaf4f29924ed892f2dfcee4bac7d45e2688acb15300210",
-      "last_fetched": "2026-12-02T06:18:33.359Z"
+      "source_sha256": "a44567bb1bc54721119e572f632520a1feabdacadff6a2d627f0f273abff5c8c",
+      "last_fetched": "2026-12-15T03:14:14.066Z"
     },
     "https://wezard4u.tistory.com/6444": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "7c6481894e0519e4c6f277ea5212cfdc31a6ae46cc22bdd02cedbb7a0c93a9c4",
-      "last_fetched": "2026-12-02T06:19:23.860Z"
+      "source_sha256": "c0be764011919ee35379f2ab9c349cafd6119fb1ea683a306116584517a30e7e",
+      "last_fetched": "2026-12-15T03:15:02.369Z"
     },
     "https://wezard4u.tistory.com/6468": {
       "etag": null,
@@ -6618,8 +6653,8 @@
     "https://wezard4u.tistory.com/6514": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "a8bceb2ead1401ae577dc716c23f14d69da268d211150cc584404946d158d852",
-      "last_fetched": "2026-12-02T06:19:22.296Z"
+      "source_sha256": "f0afb352425f3eb1f3f8a5babef804f8f4ad95928666a77c2eac4affd8300ac9",
+      "last_fetched": "2026-12-15T03:15:00.862Z"
     },
     "https://wezard4u.tistory.com/6516": {
       "etag": null,
@@ -6630,8 +6665,8 @@
     "https://wezard4u.tistory.com/6519": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "49910089bd42837b406359f96c1e4d6590907cedcddc8a061178b4923d35bfb9",
-      "last_fetched": "2026-12-02T06:19:21.051Z"
+      "source_sha256": "47e7d08af9b75a3730f989e9dd1edefe7b0aa11d2a4a60324007d9b035903405",
+      "last_fetched": "2026-12-15T03:14:59.362Z"
     },
     "https://wezard4u.tistory.com/6530": {
       "etag": null,
@@ -6642,14 +6677,14 @@
     "https://wezard4u.tistory.com/6544": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "23803d939b6f0d77dd9203c1ae132a530b0a5f3331902c184b72ee0cc14efece",
-      "last_fetched": "2026-12-02T06:19:19.449Z"
+      "source_sha256": "69e8fb46ef0fa14494731eb5f6f46d037c4486f757f23395f7af150c310ad79a",
+      "last_fetched": "2026-12-15T03:14:57.793Z"
     },
     "https://wezard4u.tistory.com/6552": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "4c9a88d220a45a21fe68ffc51b57fd8eb0149e3e537e29d827574da123315a0f",
-      "last_fetched": "2026-12-02T06:19:17.826Z"
+      "source_sha256": "df76abaa42fa03e56d5a1707e9ea5c95228665628bb4f772e047fefed169b08a",
+      "last_fetched": "2026-12-15T03:14:56.268Z"
     },
     "https://wezard4u.tistory.com/6553": {
       "etag": null,
@@ -6672,8 +6707,8 @@
     "https://wezard4u.tistory.com/6592": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "7d9169df65add43d5862261aa721cb6cbbfc5e78b9f0fb1036989c64df593040",
-      "last_fetched": "2026-12-02T06:18:31.726Z"
+      "source_sha256": "de6e7003a103eba42a04f363afd42505b4d27e4a3c4598dc4d2bb9f313182d79",
+      "last_fetched": "2026-12-15T03:14:12.525Z"
     },
     "https://wezard4u.tistory.com/6608": {
       "etag": null,
@@ -6708,8 +6743,8 @@
     "https://wezard4u.tistory.com/6672": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "81badba95a589f492e4ad80f0266c939b2dd0c32b19bce8ca5bcdb6ea55f3a06",
-      "last_fetched": "2026-12-02T06:19:16.258Z"
+      "source_sha256": "65c2e75148cad3445da9f40d0336aadc39e507ac719b9ced8cd4dc061a2e16d8",
+      "last_fetched": "2026-12-15T03:14:54.746Z"
     },
     "https://wezard4u.tistory.com/6693": {
       "etag": null,
@@ -6726,8 +6761,8 @@
     "https://wezard4u.tistory.com/6711": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "17ed9431fa7563073d778d7750f2cadd6f7a7a0dd11f13b632682c1ebb8dd269",
-      "last_fetched": "2026-12-02T06:19:14.633Z"
+      "source_sha256": "90db660cd2ef1159a22f2ef1153d70e5191b7112028fc548be147f29f41fd845",
+      "last_fetched": "2026-12-15T03:14:53.166Z"
     },
     "https://wezard4u.tistory.com/6721": {
       "etag": null,
@@ -6750,8 +6785,8 @@
     "https://wezard4u.tistory.com/6769": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "f71b38612efe5e754613224b1cd15c71132de85711919bab3f4a28f7c1c83178",
-      "last_fetched": "2026-12-02T06:19:13.011Z"
+      "source_sha256": "223922796648b873b659c740f5569b7cf2382b89c8bb5b44d70c690f9747d3e3",
+      "last_fetched": "2026-12-15T03:14:51.661Z"
     },
     "https://wezard4u.tistory.com/6776": {
       "etag": null,
@@ -6780,20 +6815,20 @@
     "https://wezard4u.tistory.com/6806": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "2551d7d7e009a27ecbeec73331a2c1752eb5b4c3507a75619d4baf4c4f06ac88",
-      "last_fetched": "2026-12-02T06:19:11.407Z"
+      "source_sha256": "0f779b8a17fa1ae27598b17ba67129d1388c49f6ff5ad60215693092fbcb8e0f",
+      "last_fetched": "2026-12-15T03:14:50.124Z"
     },
     "https://wezard4u.tistory.com/6826": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "252971409c9d1709812ec7eaeec7cb01233a90f0ee71b227545a0aa79efc33e7",
-      "last_fetched": "2026-12-02T06:19:10.166Z"
+      "source_sha256": "2feafef2e9a716d7cdc37357559fe6bbd31478a824502ba690b1daf3b0418a61",
+      "last_fetched": "2026-12-15T03:14:48.605Z"
     },
     "https://wezard4u.tistory.com/6831": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "4e9f9f6557eee1814c7e0c6f0d4a5b6a932b7d43f637e621add354f0d25494cd",
-      "last_fetched": "2026-12-02T06:19:08.531Z"
+      "source_sha256": "bf3808435f20caf24d955f5b9d0d6af32ef4dc6a8317816783d53e43db7267b1",
+      "last_fetched": "2026-12-15T03:14:47.115Z"
     },
     "https://wezard4u.tistory.com/6839": {
       "etag": null,
@@ -6963,68 +6998,68 @@
     "https://www.cisa.gov/news-events/alerts/2018/10/02/hidden-cobra-fastcash-campaign": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "51839c2f12222a7d3d5949ce44fd5c9bce903540b56fbb3cb6018a8a78ce4d14",
-      "last_fetched": "2026-12-02T06:19:55.262Z"
+      "source_sha256": "6064f16115d5eefc774a1b8f7465231ff6020553e72c0fbce8bff352a0583182",
+      "last_fetched": "2026-12-15T03:15:25.318Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar18-275a": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "d741d38a17c18b0b125913d77a8fd554ba8bbcc284bac87ae53cb88702f316f4",
-      "last_fetched": "2026-12-02T06:19:57.189Z"
+      "source_sha256": "cedc8da3f1f2f2420ee712c8f6364524ea873c510fa6deae477e7913ed81b827",
+      "last_fetched": "2026-12-15T03:15:26.367Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar20-133a": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "5ace9a45cf492d67fd548551c8c798e025c3f3e1aeac5418921ddd9c87f5bf47",
-      "last_fetched": "2026-12-02T06:19:58.374Z"
+      "source_sha256": "403e044eb7d0c5c1d356ccbd9f7799185a4abfe6800a50f130dc088a4da95bcf",
+      "last_fetched": "2026-12-15T03:15:27.421Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar20-133b": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "e01d3b5a3d9523dd10fd4d2d2006b4a00195ab17a169badc177354345f7c95f1",
-      "last_fetched": "2026-12-02T06:19:59.645Z"
+      "source_sha256": "d5563bdad86ca4aa9ad8d6e4b2d65b9fc6ea536659c3b17b4f9b86d7af0f7749",
+      "last_fetched": "2026-12-15T03:15:28.624Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar20-133c": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "7f3d522ced9cbcfafbd173d938e5ae751f3f66c847246a70d5acda6f59c7849e",
-      "last_fetched": "2026-12-02T06:20:01.025Z"
+      "source_sha256": "471efe12f7c44466e9e1090df96187be806f9b588e8f235a132448398dd21697",
+      "last_fetched": "2026-12-15T03:15:29.766Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar20-239a": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "fee2579814795bf5889f864533d0355d888d3bc85a0877cbc0121f3dac8aa9de",
-      "last_fetched": "2026-12-02T06:20:02.238Z"
+      "source_sha256": "98685ea3ce75b88aeb445ff227d80af4ba8208e5403d7242e78ecff131441452",
+      "last_fetched": "2026-12-15T03:15:31.035Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar20-239b": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "3e3fe5e7dbdab2ce5504f6399852c8db85243a4d413835277cd95ef3ad914339",
-      "last_fetched": "2026-12-02T06:20:03.447Z"
+      "source_sha256": "0772e3c2369b805655e755b7c7e0127d6ee38b9cfca5cadabcb7314f3a00767a",
+      "last_fetched": "2026-12-15T03:15:32.057Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar20-239c": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "5fc34d1af3b28b75e19a310bcfb85dea16e6ae8c0ec80fc79f430d64bf83bc6b",
-      "last_fetched": "2026-12-02T06:20:04.686Z"
+      "source_sha256": "9c7e68bdd33b16a55b94a267766466966a0f467d7f622cb89424b0ec066a2199",
+      "last_fetched": "2026-12-15T03:15:33.164Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar21-048a": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "91b5061f167ca92f60cff5184f0af621a4c79868d08ec9d06998b8b14d8af139",
-      "last_fetched": "2026-12-02T06:20:06.030Z"
+      "source_sha256": "5b93e25900a63da0ca24deb6fea9060b0ac80b1ad89de65428bdf4d4601dddd2",
+      "last_fetched": "2026-12-15T03:15:34.204Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar21-048b": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "b0cc94d9dfb1558a94f57c5a08a66cab2bdf0c1befe794cf35debfb6aa21c549",
-      "last_fetched": "2026-12-02T06:20:07.250Z"
+      "source_sha256": "36a0dfaec1eeb042a7a71a3fbdadfeb4e338c54700465fce10987bf152d6d907",
+      "last_fetched": "2026-12-15T03:15:35.250Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar21-048c": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "634be269234f756ceace9c32f48c242a64198e8fbc4f8304361756b535498fb7",
-      "last_fetched": "2026-12-02T06:20:08.567Z"
+      "source_sha256": "0bc644b5c6f618348d3dddb5269ab19548dcc40f8ce554709515270d1e0c2f8b",
+      "last_fetched": "2026-12-15T03:15:36.284Z"
     },
     "https://www.cisa.gov/news-events/analysis-reports/ar21-048d": {
       "etag": null,
@@ -7053,8 +7088,8 @@
     "https://www.cisa.gov/news-events/analysis-reports/ar23-110a": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "1c0c235fe764ca4eea482a3c3218f905cf378783257e3b39000a45a8845a15e5",
-      "last_fetched": "2026-12-02T06:19:54.063Z"
+      "source_sha256": "67c16e106c23f41795839017c6de6ebc43eeca528c991ea8dabaa3069be23615",
+      "last_fetched": "2026-12-15T03:15:24.212Z"
     },
     "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-207a": {
       "etag": null,
@@ -7065,8 +7100,8 @@
     "https://www.cisa.gov/uscert/ncas/alerts/aa22-108a": {
       "etag": null,
       "last_modified": null,
-      "source_sha256": "7df7d028f78296c416ad316b7d6ee649ecbb67494ee9a017f1a818fb2f84161c",
-      "last_fetched": "2026-12-02T06:19:52.644Z"
+      "source_sha256": "c0444ac531842adfadf733883582a9eec8ba336c9077ab892237a8baa9ca0463",
+      "last_fetched": "2026-12-15T03:15:22.957Z"
     },
     "https://www.clearskysec.com/wp-content/uploads/2020/06/CryptoCore_Group.pdf": {
       "etag": "\"17ff84-5a8d0f889d600\"",
@@ -8205,166 +8240,166 @@
       "last_fetched": "2026-12-02T06:24:00.896Z"
     },
     "https://www.rewterz.com/threat-advisory/apt37-aka-scarcruft-or-redeyes-active-iocs-37073": {
-      "etag": "\"17636-1796192332;br\"",
+      "etag": "\"51397-1797304446;br\"",
       "last_modified": null,
       "source_sha256": "07278c2c9748c46375b310067ff49e82d74e12df8d8c3a28e353cd333336d2e1",
-      "last_fetched": "2026-12-02T06:18:51.216Z"
+      "last_fetched": "2026-12-15T03:14:04.683Z"
     },
     "https://www.rewterz.com/threat-advisory/apt37-aka-scarcruft-or-redeyes-active-iocs-37243": {
-      "etag": "\"17637-1796192335;br\"",
+      "etag": "\"51399-1797304448;br\"",
       "last_modified": null,
       "source_sha256": "fa15bfee0db38369245e7ca8f284d604bb6487fd870ab627d6d780c3e0975bad",
-      "last_fetched": "2026-12-02T06:18:53.875Z"
+      "last_fetched": "2026-12-15T03:14:07.210Z"
     },
     "https://www.rewterz.com/threat-advisory/apt37-aka-scarcruft-or-redeyes-active-iocs-37593": {
-      "etag": "\"17638-1796192337;br\"",
+      "etag": "\"51400-1797304450;br\"",
       "last_modified": null,
       "source_sha256": "184045f4f8a316cfc10ac05cd96e808ade31986c91906c9f001bc5df4cdbee4b",
-      "last_fetched": "2026-12-02T06:18:56.258Z"
+      "last_fetched": "2026-12-15T03:14:09.563Z"
     },
     "https://www.rewterz.com/threat-advisory/apt37-aka-scarcruft-or-redeyes-active-iocs-8": {
-      "etag": "\"17639-1796192339;br\"",
+      "etag": "\"51401-1797304452;br\"",
       "last_modified": null,
       "source_sha256": "18c2e8fc15a08b18620d811944a0142ce25d2ee94ef5c2e4a4247459d5af6e14",
-      "last_fetched": "2026-12-02T06:18:58.543Z"
+      "last_fetched": "2026-12-15T03:14:11.877Z"
     },
     "https://www.rewterz.com/threat-advisory/developers-targeted-by-new-ottercookie-malware-with-fake-job-offers-active-iocs": {
-      "etag": "\"17640-1796192342;br\"",
+      "etag": "\"51402-1797304455;br\"",
       "last_modified": null,
       "source_sha256": "88edecea88ef7f0b6b9a76f40736805c0e5c5a9f883604e27594ef7746c2cbb4",
-      "last_fetched": "2026-12-02T06:19:01.011Z"
+      "last_fetched": "2026-12-15T03:14:14.001Z"
     },
     "https://www.rewterz.com/threat-advisory/google-chrome-zero-day-vulnerability-exploited-by-lazarus-group-by-using-phony-defi-game-active-iocs": {
-      "etag": "\"17516-1796191136;br\"",
+      "etag": "\"51368-1797304290;br\"",
       "last_modified": null,
       "source_sha256": "a953d51cb5be8c714cbe9ec4b6471e7e0a16d5a35062fb390613090ecf86ad24",
-      "last_fetched": "2026-12-02T06:19:50.168Z"
+      "last_fetched": "2026-12-15T03:15:00.791Z"
     },
     "https://www.rewterz.com/threat-advisory/lazarus-aka-hidden-cobra-apt-group-active-iocs-37279": {
-      "etag": "\"17641-1796192344;br\"",
+      "etag": "\"51403-1797304457;br\"",
       "last_modified": null,
       "source_sha256": "aec1bc09ed703f6a8a303df8a79f67d46d91f57a3a4483fc7bcefda61f904fe4",
-      "last_fetched": "2026-12-02T06:19:03.437Z"
+      "last_fetched": "2026-12-15T03:14:16.352Z"
     },
     "https://www.rewterz.com/threat-advisory/lazarus-aka-hidden-cobra-apt-group-active-iocs-37353": {
-      "etag": "\"17642-1796192346;br\"",
+      "etag": "\"51405-1797304459;br\"",
       "last_modified": null,
       "source_sha256": "37b01a67a4376caa5a63b9a6d1db97ba0762e2e16594726d912257fac8c3c97f",
-      "last_fetched": "2026-12-02T06:19:05.901Z"
+      "last_fetched": "2026-12-15T03:14:18.574Z"
     },
     "https://www.rewterz.com/threat-advisory/lazarus-aka-hidden-cobra-apt-group-active-iocs-37728": {
-      "etag": "\"17644-1796192349;br\"",
+      "etag": "\"51407-1797304461;br\"",
       "last_modified": null,
       "source_sha256": "c0b60741fc5b5fd805655106b8e4c7a4976207ab363f753a6648f89497283e95",
-      "last_fetched": "2026-12-02T06:19:08.091Z"
+      "last_fetched": "2026-12-15T03:14:20.927Z"
     },
     "https://www.rewterz.com/threat-advisory/lazarus-aka-hidden-cobra-apt-group-active-iocs-37839": {
-      "etag": "\"17645-1796192351;br\"",
+      "etag": "\"51408-1797304464;br\"",
       "last_modified": null,
       "source_sha256": "fa83f2d795b07da11957e2645df41a52de79276ea2880428c543a2fe59dcde73",
-      "last_fetched": "2026-12-02T06:19:10.286Z"
+      "last_fetched": "2026-12-15T03:14:23.045Z"
     },
     "https://www.rewterz.com/threat-advisory/lazarus-group-uses-cookieplus-malware-to-target-nuclear-engineers-active-iocs": {
-      "etag": "\"17646-1796192353;br\"",
+      "etag": "\"51409-1797304466;br\"",
       "last_modified": null,
       "source_sha256": "6c87a0673d876aba37c46156b76682cf51460668fc6ea02c6b6ed3a83364a556",
-      "last_fetched": "2026-12-02T06:19:12.425Z"
+      "last_fetched": "2026-12-15T03:14:25.298Z"
     },
     "https://www.rewterz.com/threat-advisory/lazarus-group-uses-new-rustyattr-malware-for-extended-attribute-abuse-to-target-macos-active-iocs": {
-      "etag": "\"17647-1796192356;br\"",
+      "etag": "\"51410-1797304468;br\"",
       "last_modified": null,
       "source_sha256": "5ddf39ed9904e0a4369ea1c6f8f5645efe0c2c67a4d0c21ec32cea4b2862874c",
-      "last_fetched": "2026-12-02T06:19:14.885Z"
+      "last_fetched": "2026-12-15T03:14:27.367Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korea-linked-konni-apt-group-active-iocs-13": {
-      "etag": "\"17648-1796192358;br\"",
+      "etag": "\"51411-1797304470;br\"",
       "last_modified": null,
       "source_sha256": "c635364732dbaa3933456c951dd823df847e824bda098deb8c3efceb773f19af",
-      "last_fetched": "2026-12-02T06:19:17.275Z"
+      "last_fetched": "2026-12-15T03:14:29.628Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korea-linked-konni-apt-group-active-iocs-37014": {
-      "etag": "\"17665-1796192393;br\"",
+      "etag": "\"51428-1797304505;br\"",
       "last_modified": null,
       "source_sha256": "b48ccac1a442a02e0303dc331034e3d07730fb3192c59de1ca09955cb21aa31d",
-      "last_fetched": "2026-12-02T06:19:51.948Z"
+      "last_fetched": "2026-12-15T03:15:02.490Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korea-linked-konni-apt-group-active-iocs-37739": {
-      "etag": "\"17649-1796192360;br\"",
+      "etag": "\"51412-1797304472;br\"",
       "last_modified": null,
       "source_sha256": "690220a7375eb958b11d2ebd230101732a90986b1b3438e1bff9dd794295388d",
-      "last_fetched": "2026-12-02T06:19:19.717Z"
+      "last_fetched": "2026-12-15T03:14:31.820Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-36924": {
-      "etag": "\"17650-1796192363;br\"",
+      "etag": "\"51413-1797304474;br\"",
       "last_modified": null,
       "source_sha256": "4795956c79e5bab83febf52a63a11adf2e13d5d663d9711557834c579a77ca5b",
-      "last_fetched": "2026-12-02T06:19:22.073Z"
+      "last_fetched": "2026-12-15T03:14:33.951Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-37051": {
-      "etag": "\"17652-1796192365;br\"",
+      "etag": "\"51414-1797304477;br\"",
       "last_modified": null,
       "source_sha256": "946fff5a964d81594e1272159f055e6d6df848b7b7be6fbc0c217336d7ef8ada",
-      "last_fetched": "2026-12-02T06:19:24.450Z"
+      "last_fetched": "2026-12-15T03:14:36.009Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-37159": {
-      "etag": "\"17654-1796192368;br\"",
+      "etag": "\"51416-1797304479;br\"",
       "last_modified": null,
       "source_sha256": "ae912f9905915e5bea9e06bba04e98d5ff3b2675d7c7ecacd9d4559373bb7dfc",
-      "last_fetched": "2026-12-02T06:19:26.828Z"
+      "last_fetched": "2026-12-15T03:14:38.371Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-37323": {
-      "etag": "\"17655-1796192370;br\"",
+      "etag": "\"51417-1797304482;br\"",
       "last_modified": null,
       "source_sha256": "c3d69c3b9595e52d1ddf0f1ea42fa618c31f140a405ebb91760904b43c2bcb51",
-      "last_fetched": "2026-12-02T06:19:29.283Z"
+      "last_fetched": "2026-12-15T03:14:40.556Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-37492": {
-      "etag": "\"17656-1796192372;br\"",
+      "etag": "\"51418-1797304484;br\"",
       "last_modified": null,
       "source_sha256": "f9433aba503a53fe9ebced7103ffde4d2bda4593ae3d688d819f6e0d0b8c5714",
-      "last_fetched": "2026-12-02T06:19:31.567Z"
+      "last_fetched": "2026-12-15T03:14:43.233Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-37554": {
-      "etag": "\"17657-1796192375;br\"",
+      "etag": "\"51420-1797304486;br\"",
       "last_modified": null,
       "source_sha256": "6424c42065d200874fc872099fb6f2978755960746ea9f945adde4614bff700d",
-      "last_fetched": "2026-12-02T06:19:33.871Z"
+      "last_fetched": "2026-12-15T03:14:45.434Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-37627": {
-      "etag": "\"17658-1796192377;br\"",
+      "etag": "\"51421-1797304488;br\"",
       "last_modified": null,
       "source_sha256": "0b0419993f13574795d47ca9eb734c9df553800501ef44f1804daf56f44976a0",
-      "last_fetched": "2026-12-02T06:19:36.164Z"
+      "last_fetched": "2026-12-15T03:14:47.720Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-37718": {
-      "etag": "\"17660-1796192379;br\"",
+      "etag": "\"51422-1797304491;br\"",
       "last_modified": null,
       "source_sha256": "5169a576de6353a41039f9dbaf428153849ddc73b4b2a04873acf805a9276b92",
-      "last_fetched": "2026-12-02T06:19:38.436Z"
+      "last_fetched": "2026-12-15T03:14:50.006Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-apt-kimsuky-aka-black-banshee-active-iocs-37856": {
-      "etag": "\"17661-1796192381;br\"",
+      "etag": "\"51423-1797304493;br\"",
       "last_modified": null,
       "source_sha256": "6785bcd0405fcc1db81a45ba824f3dc9be47ab7e5aeaa51b1a8ccfe3fc04e495",
-      "last_fetched": "2026-12-02T06:19:40.647Z"
+      "last_fetched": "2026-12-15T03:14:52.114Z"
     },
     "https://www.rewterz.com/threat-advisory/north-korean-threat-actors-deploy-hidden-risk-malware-on-macos-to-target-crypto-firms-active-iocs": {
-      "etag": "\"17662-1796192384;br\"",
+      "etag": "\"51424-1797304495;br\"",
       "last_modified": null,
       "source_sha256": "890c2bc988a86e5c878930aa06c4871b450074263450b7f1a18f1108ddb2c913",
-      "last_fetched": "2026-12-02T06:19:42.924Z"
+      "last_fetched": "2026-12-15T03:14:54.226Z"
     },
     "https://www.rewterz.com/threat-advisory/play-ransomware-and-north-korean-apt45-work-together-to-launch-major-cyberattack-active-iocs": {
-      "etag": "\"17663-1796192386;br\"",
+      "etag": "\"51425-1797304497;br\"",
       "last_modified": null,
       "source_sha256": "039b279371d056cbfda84f6dbece210c291b5e9359d102a08d7d0b4c33c0eaef",
-      "last_fetched": "2026-12-02T06:19:45.202Z"
+      "last_fetched": "2026-12-15T03:14:56.307Z"
     },
     "https://www.rewterz.com/threat-advisory/russian-emails-used-by-north-korean-kimsuky-to-commit-credential-theft-attacks-active-iocs": {
-      "etag": "\"17664-1796192388;br\"",
+      "etag": "\"51426-1797304499;br\"",
       "last_modified": null,
       "source_sha256": "f95de04be265cee09bd28fd504fa2b1d3423b5418f38240cc1a714d69e56e460",
-      "last_fetched": "2026-12-02T06:19:47.410Z"
+      "last_fetched": "2026-12-15T03:14:58.423Z"
     },
     "https://www.rusi.org/explore-our-research/publications/research-papers/north-korean-crypto-fiat-activity": {
       "etag": "W/\"59fd089043de4777baea237819c22d81\"",
@@ -8948,16 +8983,16 @@
       "last_fetched": "2026-12-02T06:24:51.050Z"
     },
     "https://www.welivesecurity.com/2017/02/16/demystifying-targeted-malware-used-polish-banks": {
-      "etag": null,
-      "last_modified": null,
+      "etag": "W/\"6b1178e8-eafc\"",
+      "last_modified": "Thu, 03 Dec 2026 14:12:56 GMT",
       "source_sha256": "21f3761d7b8221e695b75ed96968508076a768aca291788a546442dc6b316952",
-      "last_fetched": "2026-12-02T06:19:56.846Z"
+      "last_fetched": "2026-12-15T03:15:39.784Z"
     },
     "https://www.welivesecurity.com/2020/11/16/lazarus-supply-chain-attack-south-korea/": {
-      "etag": null,
-      "last_modified": null,
+      "etag": "W/\"6b117bbc-15e9d\"",
+      "last_modified": "Thu, 03 Dec 2026 14:25:00 GMT",
       "source_sha256": "c165d5a6cb22ffc967595f285436c2c78bd0127e906e436218f3e00cccee35f0",
-      "last_fetched": "2026-12-02T06:19:53.239Z"
+      "last_fetched": "2026-12-15T03:15:35.129Z"
     },
     "https://www.welivesecurity.com/2021/04/08/are-you-afreight-dark-watch-out-vyveva-new-lazarus-backdoor/": {
       "etag": null,
@@ -8966,28 +9001,28 @@
       "last_fetched": "2026-12-02T06:20:42.864Z"
     },
     "https://www.welivesecurity.com/2022/09/30/amazon-themed-campaigns-lazarus-netherlands-belgium": {
-      "etag": null,
-      "last_modified": null,
+      "etag": "W/\"6b117ce6-1ad66\"",
+      "last_modified": "Thu, 03 Dec 2026 14:29:58 GMT",
       "source_sha256": "c77c98126f1ab463653be83e73f512e4e5a0081cfcc46396853009b682451a21",
-      "last_fetched": "2026-12-02T06:19:59.682Z"
+      "last_fetched": "2026-12-15T03:15:41.838Z"
     },
     "https://www.welivesecurity.com/2022/11/30/whos-swimming-south-korean-waters-meet-scarcrufts-dolphin": {
-      "etag": null,
-      "last_modified": null,
+      "etag": "W/\"6b117cf5-13cb3\"",
+      "last_modified": "Thu, 03 Dec 2026 14:30:13 GMT",
       "source_sha256": "5f762b7e691eaec4673db771aa4d84da20cec2f9f6a6ed60e5dd9deafaa7650d",
-      "last_fetched": "2026-12-02T06:20:03.336Z"
+      "last_fetched": "2026-12-15T03:15:43.722Z"
     },
     "https://www.welivesecurity.com/2023/02/23/winordll64-backdoor-vast-lazarus-arsenal": {
-      "etag": null,
-      "last_modified": null,
+      "etag": "W/\"6b117d12-123f7\"",
+      "last_modified": "Thu, 03 Dec 2026 14:30:42 GMT",
       "source_sha256": "62144392b66053fb1cda0a09bafa9ab8e5a783cefb8804af6c3188d506c986ea",
-      "last_fetched": "2026-12-02T06:20:05.667Z"
+      "last_fetched": "2026-12-15T03:15:45.437Z"
     },
     "https://www.welivesecurity.com/2023/04/20/linux-malware-strengthens-links-lazarus-3cx-supply-chain-attack": {
-      "etag": null,
-      "last_modified": null,
+      "etag": "W/\"6b117d1e-15a56\"",
+      "last_modified": "Thu, 03 Dec 2026 14:30:54 GMT",
       "source_sha256": "7d4042bfc74753f5b292fd0daca05913dc6c29bbef451c07f285262c3c0502fb",
-      "last_fetched": "2026-12-02T06:20:07.919Z"
+      "last_fetched": "2026-12-15T03:15:48.009Z"
     },
     "https://www.welivesecurity.com/en/eset-research/deceptivedevelopment-from-primitive-crypto-theft-to-sophisticated-ai-based-deception": {
       "etag": null,
@@ -9020,10 +9055,10 @@
       "last_fetched": "2026-12-02T06:20:24.826Z"
     },
     "https://www.welivesecurity.com/en/eset-research/shifting-sands-ransomhub-edrkillshifter/": {
-      "etag": null,
-      "last_modified": null,
+      "etag": "W/\"6b118479-1ad01\"",
+      "last_modified": "Thu, 03 Dec 2026 15:02:17 GMT",
       "source_sha256": "e1fb2fa3d15ae90ad56445cc43e38351b7c217e8b5b85950b6b43f8e4390de83",
-      "last_fetched": "2026-12-02T06:19:55.431Z"
+      "last_fetched": "2026-12-15T03:15:37.727Z"
     },
     "https://www.welivesecurity.com/wp-content/uploads/2022/10/eset_threat_report_t22022.pdf": {
       "etag": "\"66153a36-786d09\"",
@@ -9128,6 +9163,12 @@
       "last_modified": null,
       "source_sha256": "e1d6488c2859b82b9b9ec7da4b5801b3afc804dba7d8e271a51be5d95d4f062d",
       "last_fetched": "2026-12-02T06:26:54.133Z"
+    },
+    "https://x.com/moonlock_lab/status/2127391906976153626": {
+      "etag": null,
+      "last_modified": null,
+      "source_sha256": "751128628ee8e01fd66c72739a6a7da126539d40db6d9fd8e3a6b0eebade2cb7",
+      "last_fetched": "2026-12-15T03:15:42.169Z"
     },
     "https://zw01f.github.io/malware%20analysis/apt37/": {
       "etag": "W/\"68177c0a-d76c\"",
