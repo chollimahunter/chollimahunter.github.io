@@ -1,6 +1,6 @@
 {
   "_comment": "Written by scripts/hunt-etherhiding.js --writes: each watchlisted contract's write transactions, keyed chain:address, decoded from calldata and rotation events as text. Shown on the contract's indicator page.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "contracts": {
     "bsc:0x0dc18c881a46e37de9703c390535cdb285d37a16": [
       {
@@ -9400,6 +9400,15 @@
         "values": [
           "https://licrafta.com"
         ]
+      },
+      {
+        "tx": "0x909c5af601a97f4fa4091972d6fb7b73f1b026ac7bf063ccbe05758b75f9caf6",
+        "date": "2026-12-10",
+        "from": "0xbecfc3f9eb36e6ec0e54f7a6627da7ef648f8f01",
+        "method": "0xebaac771",
+        "values": [
+          "https://lloomify.com"
+        ]
       }
     ],
     "ethereum:0xa1b40044ebc2794f207d45143bd82a1b86156c6b": [
@@ -9410,78 +9419,6 @@
         "method": "0x7fcaf666",
         "values": [
           "http://localhost:3001"
-        ]
-      },
-      {
-        "tx": "0x1259604917d99204b899d0927a7fb99aee0ddf063cd42cae60702a6834807960",
-        "date": "2024-09-24",
-        "from": "0x52221c293a21d8ca7afd01ac6bfac7175d590a84",
-        "method": "0x7fcaf666",
-        "values": [
-          "http://45.125.67.172:1228"
-        ]
-      },
-      {
-        "tx": "0x9cb89a81a4db5130fbed1a88f970365d022fdba9d82f4b0cb5f61484a7ccfecf",
-        "date": "2024-10-21",
-        "from": "0x52221c293a21d8ca7afd01ac6bfac7175d590a84",
-        "method": "0x7fcaf666",
-        "values": [
-          "http://45.125.67.172:1337"
-        ]
-      },
-      {
-        "tx": "0x9a9acac98bf25694527d15bf09ec586fa0a9b9d77308509e70dbab307b35e22e",
-        "date": "2024-10-22",
-        "from": "0x52221c293a21d8ca7afd01ac6bfac7175d590a84",
-        "method": "0x7fcaf666",
-        "values": [
-          "http://193.233.201.21:3001"
-        ]
-      },
-      {
-        "tx": "0xbb4c7648d02845b6c9870d9a78e38c1a49d60d5714d71368bed0b1423943844c",
-        "date": "2024-10-26",
-        "from": "0xf11cb0578ea61e2edb8a4a12c02e3ef26e80fc36",
-        "method": "0x7fcaf666",
-        "values": [
-          "http://194.53.54.188:3001"
-        ]
-      },
-      {
-        "tx": "0x572959ea888a225f2bf5d3889c69e6c1172fc48f60d8884e246c868521c2f578",
-        "date": "2024-11-10",
-        "from": "0x10ca9be67d03917e9938a7c28601663b191e4413",
-        "method": "0x7fcaf666",
-        "values": [
-          "http://185.169.253.162:57869"
-        ]
-      },
-      {
-        "tx": "0x8593e402e5da214e8437d69d9260c2694f50171dcd774645b17add2305d87789",
-        "date": "2024-11-28",
-        "from": "0xdb8e8b0ef3ea1105a6d84b27fc0baa9845c66fd7",
-        "method": "0x7fcaf666",
-        "values": [
-          "https://fbi.gov"
-        ]
-      },
-      {
-        "tx": "0xe6bdc0b3c54e7e0fbedbc7a4e77a5bff4d4b2076fff0300ecd7be91adc4d6cd9",
-        "date": "2025-02-28",
-        "from": "0xf11cb0578ea61e2edb8a4a12c02e3ef26e80fc36",
-        "method": "0x7fcaf666",
-        "values": [
-          "http://185.177.239.252:3000"
-        ]
-      },
-      {
-        "tx": "0xb813a607370b86a9401c94f8402a7bb44755c853d3f71766ed507826f3b8406d",
-        "date": "2025-02-28",
-        "from": "0xf11cb0578ea61e2edb8a4a12c02e3ef26e80fc36",
-        "method": "0x7fcaf666",
-        "values": [
-          "http://185.177.239.252:3001"
         ]
       },
       {
@@ -9500,78 +9437,6 @@
         "method": "0x7fcaf666",
         "values": [
           "ws://2.60.226.195:3001"
-        ]
-      },
-      {
-        "tx": "0xea69311a5145e12318aa43c5339629e504cd5ce7565255c4467ebacacfd65dae",
-        "date": "2025-04-04",
-        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
-        "method": "0x7fcaf666",
-        "values": [
-          "ws://62.60.226.195:3001"
-        ]
-      },
-      {
-        "tx": "0x43d4f50955658f9d76ca796318954f04c47d699a7434ba2a5abf49c88cce56ec",
-        "date": "2025-04-08",
-        "from": "0x10ca9be67d03917e9938a7c28601663b191e4413",
-        "method": "0x7fcaf666",
-        "values": [
-          "http://65.87.7.150:16213"
-        ]
-      },
-      {
-        "tx": "0xb09404d8a492c42aa251899a5ee721da6c343931692ac16864739c270fac1523",
-        "date": "2025-05-04",
-        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
-        "method": "0x7fcaf666",
-        "values": [
-          "ws://62.60.226.179:3001"
-        ]
-      },
-      {
-        "tx": "0x41bcff3790be4fbe3ac9274d122823531aeb37fdd2177f704b263dfaac11f3b9",
-        "date": "2025-06-21",
-        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
-        "method": "0x7fcaf666",
-        "values": [
-          "ws://193.24.123.68:3011"
-        ]
-      },
-      {
-        "tx": "0x2bf7d58728d28ef893fd6dee9dbfb9cf4e4f8b2301fdaa9d2c9d7e25740826d5",
-        "date": "2025-07-14",
-        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
-        "method": "0x7fcaf666",
-        "values": [
-          "ws://103.246.145.201:1234"
-        ]
-      },
-      {
-        "tx": "0xd1e088e0be1297a4c149d9240497ff34017951ef5c2e799506276fd7f1d50a0a",
-        "date": "2025-08-03",
-        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
-        "method": "0x7fcaf666",
-        "values": [
-          "ws://196.251.72.192:1234"
-        ]
-      },
-      {
-        "tx": "0x6435785e0b3d48ff8d1ee3c65f5148b6e30eb86a997bc7172d951dfafd410884",
-        "date": "2025-08-03",
-        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
-        "method": "0x7fcaf666",
-        "values": [
-          "ws://196.251.72.192:1234"
-        ]
-      },
-      {
-        "tx": "0x4d096150c2419f6fe7a0d2d8577bb563595f8ed7186ec622de4323396dbe2918",
-        "date": "2025-08-19",
-        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
-        "method": "0x7fcaf666",
-        "values": [
-          "ws://185.28.119.179:1234"
         ]
       },
       {
@@ -9635,6 +9500,24 @@
         "method": "0x7fcaf666",
         "values": [
           "http://66.78.40.120:3007"
+        ]
+      },
+      {
+        "tx": "0x3c0565bbaa51aef019c648dd1957f2c51cbc080ea27286c6e10806f73c315192",
+        "date": "2026-12-12",
+        "from": "0x10ca9be67d03917e9938a7c28601663b191e4413",
+        "method": "0x7fcaf666",
+        "values": [
+          "89.125.10.216:29617"
+        ]
+      },
+      {
+        "tx": "0x5c56efb31af174bd1073d3fc3fa52ad35e563f426a45ad416da5b3b74833aeb9",
+        "date": "2026-12-12",
+        "from": "0x10ca9be67d03917e9938a7c28601663b191e4413",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://89.125.10.216:29617"
         ]
       }
     ],
@@ -10485,6 +10368,53 @@
         "method": "0x7fcaf666",
         "values": [
           "https://api-gateway-softupdate.io"
+        ]
+      }
+    ],
+    "ethereum:0xf7ca7d3614224f807202696ecfe32de055a38832": [
+      {
+        "tx": "0x9e660eae5e4eaa7dc33e6d88433245b91565d87e69fc7cfd27042b6421f31849",
+        "date": "2026-03-16",
+        "from": "0xc8862cc4bc0132ab107a4fba9d64c46262e7ea9d",
+        "method": "0x788bc78c",
+        "values": [
+          "1.0"
+        ]
+      },
+      {
+        "tx": "0x9b4c6caa1d2072cf88ee1966a9eaa955c75002189de77c2dc60ae17784c9eaa5",
+        "date": "2026-03-16",
+        "from": "0xc8862cc4bc0132ab107a4fba9d64c46262e7ea9d",
+        "method": "0x5130dafe",
+        "values": [
+          "245bbf07e3b490e95bac5245a4e41851305381dabc658804d9223841ab35fec37042bb280553090a9ae84a1bf43a2aafc15016342e247db8fd421a44b5e7dfde"
+        ]
+      },
+      {
+        "tx": "0x0ae26c79282f66a583e96829d2b2d5985c661431354b41c1b57cf7badadcc9c9",
+        "date": "2026-03-17",
+        "from": "0xc8862cc4bc0132ab107a4fba9d64c46262e7ea9d",
+        "method": "0xce7d2b77",
+        "values": [
+          "facc7a48a6e872cbe6c171b46da8dc7ee24e3a6dfb759ca66a61c90e040697d6bc855ddb7b7f78cb12adf4043ebe3e1007df9fd55523413510d4991a9cfc6c2d40024200e316b53b33530761d18e70b41404d37360b39fda94605a74d74b8cf3ee605f71bf9157e7586ef71a9e9525b91ea8e1d8ddcfd4b95e481c7c874fc0e1"
+        ]
+      },
+      {
+        "tx": "0x8d15cc2987cf22b6b1a7d181b1bc9031de9da963b669c9682d92fe221981f02a",
+        "date": "2026-03-19",
+        "from": "0xc8862cc4bc0132ab107a4fba9d64c46262e7ea9d",
+        "method": "0x5130dafe",
+        "values": [
+          "c37d978c71fdd4b38a6afe2fb109ff29e8d2b8136e0088f1184721d2f2b0d349d2af5ace26f0db1f4f936d6b9ea74d8f9364d0891a84793b29731a930e0eaefea09d01e778bebcf402800aace9eaca59b6a5e9b751bdc5092fd3fcc7a01f96798e3321d1388a317cd57367f8b4834ad3"
+        ]
+      },
+      {
+        "tx": "0x8bfee0b87952faee192a78e9c029e415f110e7ab6a6e2e6639803e4a4f92c6be",
+        "date": "2026-03-25",
+        "from": "0xc8862cc4bc0132ab107a4fba9d64c46262e7ea9d",
+        "method": "0xce7d2b77",
+        "values": [
+          "facc7a48a6e872cbe6c171b46da8dc7ee24e3a6dfb759ca66a61c90e040697d6bc855ddb7b7f78cb12adf4043ebe3e1007df9fd55523413510d4991a9cfc6c2d40024200e316b53b33530761d18e70b41404d37360b39fda94605a74d74b8cf3ee605f71bf9157e7586ef71a9e9525b92865715aff24ab49f3e23ba3f5acf63d0fbf188784b85d970efd69ef79a38520"
         ]
       }
     ],
