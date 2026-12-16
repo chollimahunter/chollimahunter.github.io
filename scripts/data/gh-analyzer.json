@@ -44603,6 +44603,62 @@
       "mutual_indexed": [],
       "organizations": []
     },
+    "sirbang": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "SirBang",
+      "created_at": "2021-12-22T15:51:03Z",
+      "public_repos": 13,
+      "followers": 41,
+      "following": 63,
+      "original_repos": 11,
+      "forked_repos": 2,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "derek.miller03@outlook.com",
+        "mrswartsbang01@gmail.com"
+      ],
+      "commit_names": [
+        "Derek-Senior Game Developer",
+        "Honey",
+        "MrBang",
+        "SirBang"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [
+        "ironcg20",
+        "onmetafox",
+        "webcat882"
+      ],
+      "mutual_indexed": [],
+      "organizations": [
+        "AccessibleForAll",
+        "App-Choreography",
+        "Bauddhik-Geeks",
+        "CommunityPro",
+        "Design-and-Code",
+        "DevCrafta-Team",
+        "EddieHubCommunity",
+        "GrowInCommunity",
+        "Jaidevstudio",
+        "Magic-Academy",
+        "Py-Contributors",
+        "UnityCommunity",
+        "WarriorWhoCodesCommunity",
+        "chryz-hub",
+        "dev-protocol",
+        "district53",
+        "infraform",
+        "jazzband",
+        "openAOD",
+        "yfosp"
+      ]
+    },
     "sirius1205": {
       "analyzed": "2026-10-08",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -44635,6 +44691,216 @@
       "following_indexed": [],
       "followers_indexed": [],
       "mutual_indexed": [],
+      "organizations": []
+    },
+    "skycaptainess": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "SkyCaptainess",
+      "created_at": "2015-10-21T22:33:18Z",
+      "public_repos": 44,
+      "followers": 752,
+      "following": 392,
+      "original_repos": 26,
+      "forked_repos": 18,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "andychris9474@gmail.com"
+      ],
+      "commit_names": [
+        "SkyCaptainess"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "AllTwinkleStars",
+        "LoveNui",
+        "killerupwork",
+        "pandablue0809",
+        "smartiguy07"
+      ],
+      "followers_indexed": [
+        "PeterPan627",
+        "dragonV22",
+        "edenhazard701",
+        "ironcg20",
+        "onlinedev-601",
+        "paramountsky9990",
+        "shiny0110",
+        "svendotdev",
+        "toshinestar",
+        "web-gardener"
+      ],
+      "mutual_indexed": [],
+      "organizations": [
+        "AccessibleForAll",
+        "Alphasians",
+        "App-Choreography",
+        "Bauddhik-Geeks",
+        "CommunityPro",
+        "Design-and-Code",
+        "Devs-Dungeon",
+        "EddieHubCommunity",
+        "Intel-Student-Ambassadors",
+        "Jaidevstudio",
+        "Magic-Academy",
+        "Py-Contributors",
+        "WarriorWhoCodesCommunity",
+        "dev-protocol",
+        "devs-in-tech",
+        "infraform",
+        "metropolis-retro"
+      ]
+    },
+    "skydev-hub": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "skydev-hub",
+      "status": "no report"
+    },
+    "skyjum": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "skyjum",
+      "status": "no report"
+    },
+    "skymagi-d": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "skymagi-d",
+      "created_at": "2024-01-21T20:27:48Z",
+      "public_repos": 32,
+      "followers": 2326,
+      "following": 144,
+      "original_repos": 31,
+      "forked_repos": 1,
+      "backdated_repos": 6,
+      "backdated_examples": [
+        {
+          "repo": "Phoenix-dev11/Solana-Copy-Sniper-Bot",
+          "first_commit": "2018-12-27"
+        },
+        {
+          "repo": "Chat-tools-mern",
+          "first_commit": "2024-01-20"
+        },
+        {
+          "repo": "NFT-marketplace-solidity",
+          "first_commit": "2022-07-19"
+        },
+        {
+          "repo": "NFT-mint-script-eth",
+          "first_commit": "2022-01-30"
+        },
+        {
+          "repo": "Solana-trading-bot",
+          "first_commit": "2024-01-03"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "champion10873@gmail.com",
+        "erwinhofmann923@gmail.com"
+      ],
+      "commit_names": [
+        "Champion10873",
+        "Erwin Hofmann",
+        "Hugo Rod",
+        "champion10873",
+        "skymagi-d"
+      ],
+      "names_per_email_max": 4,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [
+        "aristidesgpg",
+        "enzifiri",
+        "morganm94",
+        "swdreams"
+      ],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "slobodan0702": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "slobodan0702",
+      "created_at": "2021-11-30T15:25:50Z",
+      "public_repos": 4,
+      "followers": 2,
+      "following": 3,
+      "original_repos": 3,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "slobodandeevloper@gmail.com"
+      ],
+      "commit_names": [
+        "slobodan0702"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 2,
+      "dprk_naming": [
+        "slobodan0702"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "smart-dev-0205": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smart-dev-0205",
+      "status": "no report"
+    },
+    "smart1206": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smart1206",
+      "status": "no report"
+    },
+    "smart9205": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smart9205",
+      "created_at": "2022-09-21T00:06:08Z",
+      "public_repos": 38,
+      "followers": 6,
+      "following": 8,
+      "original_repos": 38,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "oranvitaliano@gmail.com"
+      ],
+      "commit_names": [
+        "oran",
+        "smart9205"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [
+        "smart9205"
+      ],
+      "following_indexed": [
+        "GithubRealFan"
+      ],
+      "followers_indexed": [
+        "GithubRealFan",
+        "devguy83"
+      ],
+      "mutual_indexed": [
+        "GithubRealFan"
+      ],
       "organizations": []
     },
     "smartabc0": {
@@ -44680,6 +44946,158 @@
       "followers_indexed": [],
       "mutual_indexed": [],
       "organizations": []
+    },
+    "smartbigguru": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "SmartBigGuru",
+      "created_at": "2023-09-14T14:48:09Z",
+      "public_repos": 24,
+      "followers": 19,
+      "following": 86,
+      "original_repos": 23,
+      "forked_repos": 1,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "SmartBigGuru/react-native-starter-kit",
+          "first_commit": "2020-02-21"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "smartbigguru@gmail.com"
+      ],
+      "commit_names": [
+        "Handsome",
+        "Smart BigGuru",
+        "SmartBigGuru"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "pyguru-dev"
+      ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "smartcodidev": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "SmartCodiDev",
+      "created_at": "2024-05-23T14:49:03Z",
+      "public_repos": 36,
+      "followers": 3,
+      "following": 7,
+      "original_repos": 15,
+      "forked_repos": 21,
+      "backdated_repos": 8,
+      "backdated_examples": [
+        {
+          "repo": "SmartCodiDev/React-MarkDown",
+          "first_commit": "2015-05-19"
+        },
+        {
+          "repo": "SmartCodiDev/React-GroupChat",
+          "first_commit": "2019-08-17"
+        },
+        {
+          "repo": "SmartCodiDev/Music-Player",
+          "first_commit": "2019-04-12"
+        },
+        {
+          "repo": "SmartCodiDev/Python-ReadTheDocs",
+          "first_commit": "2019-06-02"
+        },
+        {
+          "repo": "SmartCodiDev/T-shirt-3D-Modeling-Project",
+          "first_commit": "2023-07-10"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "matt.gustafson89@gmail.com"
+      ],
+      "commit_names": [
+        "Matthew-Gustafson",
+        "Smart Codi",
+        "SmartCodiDev"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "smartdev0022": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smartdev0022",
+      "status": "no report"
+    },
+    "smartdev5050": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smartdev5050",
+      "created_at": "2024-03-01T18:47:58Z",
+      "public_repos": 0,
+      "followers": 537,
+      "following": 493,
+      "original_repos": 0,
+      "forked_repos": 0,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "daley-mottley/Mind-Expanding-Books",
+          "first_commit": "2020-10-22"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "smartdev5050"
+      ],
+      "following_indexed": [
+        "devlancer0328",
+        "hcrypto7",
+        "hi-tech-AI",
+        "huaming422",
+        "miroshar-success",
+        "neverm25",
+        "uneoka0114"
+      ],
+      "followers_indexed": [
+        "EugeneYoona",
+        "ProgrammeChef",
+        "hi-tech-AI",
+        "miroshar-success",
+        "neverm25",
+        "noahstoner",
+        "sphinxDevVic"
+      ],
+      "mutual_indexed": [
+        "hi-tech-AI",
+        "miroshar-success",
+        "neverm25"
+      ],
+      "organizations": [
+        "AngryStars",
+        "App-Choreography",
+        "CommunityPro",
+        "Design-and-Code",
+        "EddieHubCommunity",
+        "FUlldevsenior",
+        "Magic-Academy",
+        "NQ-A",
+        "Py-Contributors"
+      ]
     },
     "smartdev914": {
       "analyzed": "2026-10-08",
@@ -44734,6 +45152,295 @@
         "dev-protocol",
         "infraform"
       ]
+    },
+    "smartfox1203": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smartfox1203",
+      "status": "no report"
+    },
+    "smartgeek1003": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smartgeek1003",
+      "created_at": "2022-04-22T16:44:46Z",
+      "public_repos": 47,
+      "followers": 544,
+      "following": 605,
+      "original_repos": 46,
+      "forked_repos": 1,
+      "backdated_repos": 14,
+      "backdated_examples": [
+        {
+          "repo": "Basic-MERN-Stack-App",
+          "first_commit": "2018-04-02"
+        },
+        {
+          "repo": "devp2p",
+          "first_commit": "2018-03-19"
+        },
+        {
+          "repo": "ethereum-org",
+          "first_commit": "2016-04-18"
+        },
+        {
+          "repo": "Hubble-Scroll-Trigger-sample",
+          "first_commit": "2021-12-30"
+        },
+        {
+          "repo": "Laravel-Blog-Project",
+          "first_commit": "2021-05-08"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "smartgeek1003"
+      ],
+      "following_indexed": [
+        "ChallengeDev210",
+        "Forest410",
+        "Thomas-Kebin",
+        "audi057",
+        "bluesky0209",
+        "codomposer",
+        "everythinguwannatobe",
+        "lovelyBestDev",
+        "prowebdev119",
+        "ripaelit",
+        "sallamy2580",
+        "solyasa",
+        "topclever",
+        "webstar1014"
+      ],
+      "followers_indexed": [
+        "Forest410",
+        "Kage0923",
+        "Thomas-Kebin",
+        "accompany1205",
+        "codeninja819",
+        "dragonV22",
+        "everythinguwannatobe",
+        "livedeveloper823",
+        "lovelyBestDev",
+        "prowebdev119",
+        "ripaelit",
+        "sallamy2580",
+        "solyasa",
+        "swdreams",
+        "topclever",
+        "uniwaydev",
+        "webstar1014"
+      ],
+      "mutual_indexed": [
+        "Forest410",
+        "Thomas-Kebin",
+        "everythinguwannatobe",
+        "lovelyBestDev",
+        "prowebdev119",
+        "ripaelit",
+        "sallamy2580",
+        "solyasa",
+        "topclever",
+        "webstar1014"
+      ],
+      "organizations": [
+        "Design-and-Code",
+        "Intel-Student-Ambassadors",
+        "Magic-Academy"
+      ]
+    },
+    "smartguy0528": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smartguy0528",
+      "created_at": "2023-10-13T20:14:41Z",
+      "public_repos": 1,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 1,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "smartguy0528"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "smartiguy07": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smartiguy07",
+      "created_at": "2023-04-24T12:41:33Z",
+      "public_repos": 34,
+      "followers": 259,
+      "following": 1,
+      "original_repos": 3,
+      "forked_repos": 31,
+      "backdated_repos": 2,
+      "backdated_examples": [
+        {
+          "repo": "miralice5/nextjs-online-shop",
+          "first_commit": "2021-10-29"
+        },
+        {
+          "repo": "FEEDZED/react-web3",
+          "first_commit": "2019-11-16"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [
+        "SkyCaptainess",
+        "ironcg20",
+        "revoltig4sg",
+        "superman0052",
+        "windev0609"
+      ],
+      "mutual_indexed": [],
+      "organizations": [
+        "AccessibleForAll",
+        "Alphasians",
+        "CommunityPro",
+        "Design-and-Code",
+        "Devs-Dungeon",
+        "Magic-Academy",
+        "Py-Contributors",
+        "WarriorWhoCodesCommunity",
+        "dev-protocol",
+        "devs-in-tech",
+        "doocs",
+        "github-craftwork",
+        "hackclub",
+        "infraform",
+        "jazzband"
+      ]
+    },
+    "smartman0307": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smartman0307",
+      "created_at": "2023-02-24T14:45:16Z",
+      "public_repos": 48,
+      "followers": 44,
+      "following": 45,
+      "original_repos": 48,
+      "forked_repos": 0,
+      "backdated_repos": 42,
+      "backdated_examples": [
+        {
+          "repo": "admin-dashboard",
+          "first_commit": "2022-06-25"
+        },
+        {
+          "repo": "amazon-kinesis-archiver",
+          "first_commit": "2015-09-17"
+        },
+        {
+          "repo": "BigBuy",
+          "first_commit": "2021-06-03"
+        },
+        {
+          "repo": "bigbuyoctoberapi",
+          "first_commit": "2020-05-04"
+        },
+        {
+          "repo": "crypto-app",
+          "first_commit": "2022-06-20"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "skybolt0307@gmail.com"
+      ],
+      "commit_names": [
+        "Haruto0307",
+        "smartman0307"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [
+        "smartman0307"
+      ],
+      "following_indexed": [
+        "Moony6789",
+        "cryptotorpo",
+        "edenhazard701",
+        "hotcappuccinodev",
+        "kingstar1115"
+      ],
+      "followers_indexed": [
+        "Moony6789",
+        "dragonV22",
+        "ironcg20",
+        "kingstar1115"
+      ],
+      "mutual_indexed": [
+        "Moony6789",
+        "kingstar1115"
+      ],
+      "organizations": [
+        "AccessibleForAll",
+        "CommunityPro",
+        "Design-and-Code",
+        "Devs-Dungeon",
+        "Intel-Student-Ambassadors",
+        "infraform",
+        "jazzband"
+      ]
+    },
+    "smartpay24": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "smartpay24",
+      "status": "no report"
+    },
+    "smarttabdev": {
+      "analyzed": "2026-12-16",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "SmartTabDev",
+      "created_at": "2024-05-20T05:36:39Z",
+      "public_repos": 116,
+      "followers": 1,
+      "following": 0,
+      "original_repos": 19,
+      "forked_repos": 97,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "smarttabdev@gmail.com"
+      ],
+      "commit_names": [
+        "Darko",
+        "SV",
+        "Smart",
+        "SmartDev",
+        "VELOS"
+      ],
+      "names_per_email_max": 5,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
     },
     "solover007": {
       "analyzed": "2026-10-08",
