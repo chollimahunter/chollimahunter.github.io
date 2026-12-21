@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:01:10Z",
+  "generated_at": "2026-12-21T16:42:57Z",
   "record_count": 13553,
   "records": [
     {
@@ -622,7 +622,7 @@
         "DPRK (cluster unattributed)"
       ],
       "first_seen": "2018-03-16",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -17515,7 +17515,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -17689,7 +17689,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -42885,7 +42885,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -44455,7 +44455,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -70997,7 +70997,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -76302,7 +76302,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -99488,7 +99488,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -101247,7 +101247,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-08-19",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -124597,7 +124597,7 @@
         "IT Worker Fraud"
       ],
       "first_seen": "2026-09-02",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -150839,7 +150839,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-09-18",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -176696,7 +176696,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-09-18",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -187317,7 +187317,7 @@
         "Kimsuky"
       ],
       "first_seen": "2025-09-18",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -219052,7 +219052,7 @@
         "Kimsuky"
       ],
       "first_seen": "2026-09-27",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -250642,7 +250642,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-09-12",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -251562,7 +251562,7 @@
         "Kimsuky"
       ],
       "first_seen": "2026-09-27",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -268319,7 +268319,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-09-12",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -307805,7 +307805,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2025-11-13",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -325517,7 +325517,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-01-14",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -326033,7 +326033,7 @@
         "Lazarus Group"
       ],
       "first_seen": "2025-09-18",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -339059,7 +339059,7 @@
         "Lazarus Group"
       ],
       "first_seen": "2026-01-14",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -339851,6 +339851,17 @@
           "section": "IP",
           "pulled_at": "2026-10-01",
           "source_sha256": "67bf2d21a4a269109439856f42b3f4d0ecc0e7b6cc52ed9c6767a2461c6e09ab"
+        },
+        {
+          "url": "https://www.enki.co.kr/en/media-center/blog/analysis-of-kimsuky-s-attack-on-a-south-korean-groupware-vendor-using-a-new-gomir-family-variant",
+          "title": "Analysis of Kimsuky's Attack on a South Korean Groupware Vendor Using a New Gomir Family Variant",
+          "publisher": "ENKI",
+          "published": "2026-07-20",
+          "context": "…zip | caption - MD5 IP 69.10.50.165 208.73.202.29 163.245.195.172 URLs…",
+          "context_origin": "text",
+          "section": "IP",
+          "pulled_at": "2026-12-21",
+          "source_sha256": "567b02ff87ed0865f40efd67d021912eac37f18260dea9e89f0e9afff070dac3"
         }
       ]
     },
@@ -360481,7 +360492,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-01-14",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -365259,7 +365270,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-01-14",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -365527,7 +365538,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-01-14",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -366079,7 +366090,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2025-11-13",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -369479,6 +369490,17 @@
           "section": "IP",
           "pulled_at": "2026-10-01",
           "source_sha256": "67bf2d21a4a269109439856f42b3f4d0ecc0e7b6cc52ed9c6767a2461c6e09ab"
+        },
+        {
+          "url": "https://www.enki.co.kr/en/media-center/blog/analysis-of-kimsuky-s-attack-on-a-south-korean-groupware-vendor-using-a-new-gomir-family-variant",
+          "title": "Analysis of Kimsuky's Attack on a South Korean Groupware Vendor Using a New Gomir Family Variant",
+          "publisher": "ENKI",
+          "published": "2026-07-20",
+          "context": "…zip | caption - MD5 IP 69.10.50.165 208.73.202.29 163.245.195.172 URLs…",
+          "context_origin": "text",
+          "section": "IP",
+          "pulled_at": "2026-12-21",
+          "source_sha256": "567b02ff87ed0865f40efd67d021912eac37f18260dea9e89f0e9afff070dac3"
         }
       ]
     },
@@ -392595,7 +392617,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2025-11-13",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -396744,7 +396766,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-01-14",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -408817,7 +408839,7 @@
         "Contagious Interview"
       ],
       "first_seen": "2026-01-14",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-21",
       "extraction": {
         "method": "regex",
         "model": null,
@@ -416289,6 +416311,17 @@
           "section": "IP",
           "pulled_at": "2026-10-01",
           "source_sha256": "49be1e747bc3dd4656715410bcbfce4bf88225dff8b7e05681b93aab41e63c5d"
+        },
+        {
+          "url": "https://www.enki.co.kr/en/media-center/blog/inside-kimsuky-s-abuse-of-legitimate-remote-control-tools-across-northeast-asia",
+          "title": "Inside Kimsuky’s Abuse of Legitimate Remote Control Tools Across Northeast Asia",
+          "publisher": "ENKI",
+          "published": "2026-08-20",
+          "context": "…vmd | caption - md5 IP 103.77.242.187 160.187.147.119 84.247.145.65 210.183.177.217 103.249.117.183 URL…",
+          "context_origin": "text",
+          "section": "IP",
+          "pulled_at": "2026-12-21",
+          "source_sha256": "7924b371e07cd3908d440a0357dbc73191d82e14ecf1816012d84842be69da65"
         }
       ]
     },
@@ -432210,6 +432243,17 @@
           "section": null,
           "pulled_at": "2026-11-24",
           "source_sha256": "0a4f6ba1b094fbee1b7dbe42a61e0c3bbd65233a2a4cf5846eaf6683aa1c87b9"
+        },
+        {
+          "url": "https://safedep.io/joyfill-npm-blockchain-c2-supply-chain",
+          "title": "Joyfill npm Packages Compromised with Blockchain C2 Loader - Real-time Open Source Software Supply Chain Security",
+          "publisher": "SafeDep",
+          "published": "2026-07-29",
+          "context": "Joyfill npm Packages Compromised with Blockchain C2 Loader | SafeDep Skip to content New Blog: Fork Pull Requests Stole Gemini CLI's API Key and Ran Code…",
+          "context_origin": "text",
+          "section": null,
+          "pulled_at": "2026-12-21",
+          "source_sha256": "1b217ff3cad87d6b15ac1451c24cad15332b3474c789085a336a6a375d8d94e4"
         }
       ]
     },

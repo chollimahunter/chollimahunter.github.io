@@ -21308,6 +21308,94 @@
         "DPRK"
       ],
       "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429947",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 북중 정상회담 설문지로 위장한 LNK 기반 악성코드 분석",
+      "published": "2026-12-20",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "김수키"
+      ],
+      "discovered": "2026-12-21"
+    },
+    {
+      "url": "https://logpresso.com/ko/blog/2025-11-06-healthcheckup-malware",
+      "publisher": "Logpresso",
+      "title": "[위협 분석] 건강검진 안내 문서로 위장한 악성코드 | 로그프레소",
+      "published": "2026-12-19",
+      "feed": "https://logpresso.com/sitemap.xml",
+      "matched_terms": [
+        "Kimsuky",
+        "북한"
+      ],
+      "discovered": "2026-12-21"
+    },
+    {
+      "url": "https://asec.ahnlab.com/en/97207/",
+      "publisher": "AhnLab ASEC",
+      "title": "November 2026: Major APT Group Trends",
+      "published": "2026-12-17",
+      "feed": "https://asec.ahnlab.com/en/feed/",
+      "matched_terms": [
+        "Lazarus",
+        "Kimsuky",
+        "APT38"
+      ],
+      "discovered": "2026-12-21"
+    },
+    {
+      "url": "https://asec.ahnlab.com/ko/97206/",
+      "publisher": "AhnLab ASEC (Korean)",
+      "title": "2026년 11월 주요 APT 그룹 동향",
+      "published": "2026-12-17",
+      "feed": "https://asec.ahnlab.com/ko/feed/",
+      "matched_terms": [
+        "Lazarus",
+        "Kimsuky",
+        "APT38",
+        "북한"
+      ],
+      "discovered": "2026-12-21"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429942",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 전자상거래 소비자보호법 과징금 부과기준 고시로 위장한 악성코드 유포 분석",
+      "published": "2026-12-13",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "북한",
+        "김수키"
+      ],
+      "discovered": "2026-12-21"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429940",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 국내 의료소송 문서를 악용한 법조계 대상 표적형 피싱 악성코드 분석-문서제출명령신청서.lnk",
+      "published": "2026-12-09",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "북한",
+        "김수키"
+      ],
+      "discovered": "2026-12-21"
+    },
+    {
+      "url": "https://blogs.jpcert.or.jp/en/2026/12/kimsuky.html",
+      "publisher": "JPCERT/CC",
+      "title": "Kimsuky Attacks Targeting Japanese Organizations in 2026",
+      "published": "2026-12-08",
+      "feed": "https://blogs.jpcert.or.jp/en/atom.xml",
+      "matched_terms": [
+        "Kimsuky"
+      ],
+      "discovered": "2026-12-21"
     }
   ]
 }
