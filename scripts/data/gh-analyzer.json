@@ -49513,6 +49513,119 @@
       "mutual_indexed": [],
       "organizations": []
     },
+    "tanaka0722-dev": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "tanaka0722-dev",
+      "created_at": "2025-10-13T16:28:28Z",
+      "public_repos": 56,
+      "followers": 4,
+      "following": 2,
+      "original_repos": 56,
+      "forked_repos": 0,
+      "backdated_repos": 54,
+      "backdated_examples": [
+        {
+          "repo": "ai-content",
+          "first_commit": "2023-05-07"
+        },
+        {
+          "repo": "aicommit",
+          "first_commit": "2023-02-16"
+        },
+        {
+          "repo": "Android-Expert",
+          "first_commit": "2022-12-01"
+        },
+        {
+          "repo": "android-startup",
+          "first_commit": "2020-07-23"
+        },
+        {
+          "repo": "Android-SwitchIcon",
+          "first_commit": "2017-01-08"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "tanaka.business.en@gmail.com"
+      ],
+      "commit_names": [
+        "tanaka",
+        "tanaka0722-dev"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "taomind007": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "taomind007",
+      "created_at": "2023-11-23T14:43:03Z",
+      "public_repos": 11,
+      "followers": 1,
+      "following": 2,
+      "original_repos": 3,
+      "forked_repos": 8,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "likebitmania007@gmail.com"
+      ],
+      "commit_names": [
+        "taomind",
+        "taomind007",
+        "τaomind"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "tarsai-pro": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "tarsai-pro",
+      "status": "no report"
+    },
+    "tatsuya0825": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "tatsuya0825",
+      "created_at": "2025-09-16T06:40:09Z",
+      "public_repos": 4,
+      "followers": 107,
+      "following": 101,
+      "original_repos": 1,
+      "forked_repos": 3,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "tatsuya0825"
+      ],
+      "following_indexed": [
+        "SoftDev0125-hub",
+        "azurespheredev",
+        "marksantiago290"
+      ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "tech-master823": {
       "analyzed": "2026-10-11",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -49565,6 +49678,373 @@
       "following_indexed": [
         "uneoka0114"
       ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "tech-veteran71": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "tech-veteran71",
+      "status": "no report"
+    },
+    "techaiagent": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "techaiagent",
+      "status": "no report"
+    },
+    "techaqualoan": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "techaqualoan",
+      "status": "no report"
+    },
+    "techbc1221": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "techbc1221",
+      "created_at": "2023-01-04T13:34:28Z",
+      "public_repos": 16,
+      "followers": 5,
+      "following": 5,
+      "original_repos": 16,
+      "forked_repos": 0,
+      "backdated_repos": 12,
+      "backdated_examples": [
+        {
+          "repo": "actions",
+          "first_commit": "2020-08-14"
+        },
+        {
+          "repo": "api-schema-public",
+          "first_commit": "2021-01-27"
+        },
+        {
+          "repo": "bookshelf",
+          "first_commit": "2018-03-23"
+        },
+        {
+          "repo": "collection-profiles",
+          "first_commit": "2022-12-20"
+        },
+        {
+          "repo": "config-snippets",
+          "first_commit": "2019-02-06"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "techbc1221"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "techearthshaker": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "techearthshaker",
+      "created_at": "2024-06-11T09:25:08Z",
+      "public_repos": 31,
+      "followers": 34,
+      "following": 49,
+      "original_repos": 17,
+      "forked_repos": 14,
+      "backdated_repos": 3,
+      "backdated_examples": [
+        {
+          "repo": "conference_event_planner",
+          "first_commit": "2024-05-03"
+        },
+        {
+          "repo": "tax_calculator",
+          "first_commit": "2023-06-01"
+        },
+        {
+          "repo": "tc-pipeline",
+          "first_commit": "2023-06-02"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "zhen1007@outlook.com"
+      ],
+      "commit_names": [
+        "techearthshaker",
+        "zhen1007"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": [
+        "Design-and-Code"
+      ]
+    },
+    "techeng322": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "techeng322",
+      "status": "no report"
+    },
+    "techlover9922": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "techlover9922",
+      "created_at": "2024-05-06T15:16:23Z",
+      "public_repos": 5,
+      "followers": 2,
+      "following": 4,
+      "original_repos": 4,
+      "forked_repos": 1,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "React-ui",
+          "first_commit": "2021-06-26"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "techlover9922@gmail.com"
+      ],
+      "commit_names": [
+        "techlover9922"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "techlover9922"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "techsavvyninja": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "TechSavvyNinja",
+      "created_at": "2022-08-03T23:47:38Z",
+      "public_repos": 29,
+      "followers": 14,
+      "following": 9,
+      "original_repos": 27,
+      "forked_repos": 2,
+      "backdated_repos": 3,
+      "backdated_examples": [
+        {
+          "repo": "TechSavvyNinja/NYTimes-iOS",
+          "first_commit": "2020-07-28"
+        },
+        {
+          "repo": "TechSavvyNinja/letslearnswift",
+          "first_commit": "2019-07-19"
+        },
+        {
+          "repo": "HIGrowthInc/binance-trade-bot",
+          "first_commit": "2019-07-12"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "donatelo212dunccine@gmail.com"
+      ],
+      "commit_names": [
+        "DreamHigh0212",
+        "John Hoang",
+        "Lan John Hoang",
+        "Tarasiuk Sebastian",
+        "TechSavvyNinja",
+        "uchiha212itachi"
+      ],
+      "names_per_email_max": 5,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [
+        "RhettButler0529",
+        "kaerur"
+      ],
+      "followers_indexed": [
+        "kryptoDev0777"
+      ],
+      "mutual_indexed": [],
+      "organizations": [
+        "HIGrowthInc"
+      ]
+    },
+    "techstart1022": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "TechStart1022",
+      "created_at": "2023-11-15T06:03:39Z",
+      "public_repos": 17,
+      "followers": 358,
+      "following": 347,
+      "original_repos": 17,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "techstart1022"
+      ],
+      "following_indexed": [
+        "SEV-96"
+      ],
+      "followers_indexed": [
+        "AI0228",
+        "BinaryBard-0604",
+        "Blux612",
+        "Luisa-m17",
+        "fireman03151",
+        "futurestar425",
+        "livedeveloper823",
+        "paramountsky9990",
+        "swdreams"
+      ],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "techwizard210": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "techwizard210",
+      "created_at": "2021-12-21T11:01:37Z",
+      "public_repos": 86,
+      "followers": 109,
+      "following": 277,
+      "original_repos": 72,
+      "forked_repos": 14,
+      "backdated_repos": 11,
+      "backdated_examples": [
+        {
+          "repo": "AaveDefi",
+          "first_commit": "2021-05-18"
+        },
+        {
+          "repo": "h-timeline",
+          "first_commit": "2017-02-15"
+        },
+        {
+          "repo": "laravel-vue-localization",
+          "first_commit": "2018-06-08"
+        },
+        {
+          "repo": "laravel-vue-starter",
+          "first_commit": "2017-12-03"
+        },
+        {
+          "repo": "ng-tailwindcss",
+          "first_commit": "2018-06-02"
+        }
+      ],
+      "duplicate_commit_repos": 3,
+      "commit_emails": [
+        "christiaan93210@gmail.com",
+        "ichiro@0xlancerlab.com",
+        "lenni96210@gmail.com"
+      ],
+      "commit_names": [
+        "Tech Wizard",
+        "christiaan",
+        "ichiro",
+        "wizard"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [
+        "0xdanieltran",
+        "ChallengeDev210",
+        "OrdinalKing",
+        "SuperDev314",
+        "Thomas-Kebin",
+        "TopCodeBeast",
+        "alexiva0806",
+        "bestengineer1112",
+        "codeprom",
+        "dragonV22",
+        "dybbuk-dev",
+        "max00317",
+        "srfullstackwebdev",
+        "webpointdev",
+        "webtalent0125"
+      ],
+      "followers_indexed": [
+        "0xdanieltran",
+        "ChallengeDev210",
+        "OrdinalKing",
+        "SuperDev314",
+        "Thomas-Kebin",
+        "alexiva0806",
+        "bestengineer1112",
+        "devconductor125",
+        "dragonV22",
+        "lovelyBestDev",
+        "max00317",
+        "srfullstackwebdev",
+        "uniwaydev",
+        "webtalent0125"
+      ],
+      "mutual_indexed": [
+        "0xdanieltran",
+        "ChallengeDev210",
+        "OrdinalKing",
+        "SuperDev314",
+        "Thomas-Kebin",
+        "alexiva0806",
+        "bestengineer1112",
+        "dragonV22",
+        "max00317",
+        "srfullstackwebdev",
+        "webtalent0125"
+      ],
+      "organizations": []
+    },
+    "tedzchow": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "tedzchow",
+      "status": "no report"
+    },
+    "temo927": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "temo927",
+      "created_at": "2021-05-29T17:05:16Z",
+      "public_repos": 19,
+      "followers": 2,
+      "following": 1,
+      "original_repos": 19,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "t.rekhviashili@paysera.com",
+        "temorexviashvili17@gmail.com"
+      ],
+      "commit_names": [
+        "Temur Rekhviashvili",
+        "temo927"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 4,
+      "dprk_naming": [],
+      "following_indexed": [],
       "followers_indexed": [],
       "mutual_indexed": [],
       "organizations": []
@@ -49635,6 +50115,116 @@
       ],
       "followers_indexed": [],
       "mutual_indexed": [],
+      "organizations": []
+    },
+    "tera-star": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "tera-star",
+      "status": "no report"
+    },
+    "terin6": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "terin6",
+      "status": "no report"
+    },
+    "thegoodearth918": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "thegoodearth918",
+      "created_at": "2022-03-06T16:18:37Z",
+      "public_repos": 7,
+      "followers": 5,
+      "following": 3,
+      "original_repos": 6,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "29203995-thegoodearth918@users.noreply.replit.com",
+        "thegoodearth918@gmail.com",
+        "tsumin.work@gmail.com"
+      ],
+      "commit_names": [
+        "thegoodearth918",
+        "tsurutarou"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [
+        "bigrocks918",
+        "tom-b-kunkel"
+      ],
+      "followers_indexed": [
+        "tom-b-kunkel"
+      ],
+      "mutual_indexed": [
+        "tom-b-kunkel"
+      ],
+      "organizations": [
+        "SoftGlide-LLC"
+      ]
+    },
+    "thepinion": {
+      "analyzed": "2026-12-22",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ThePinion",
+      "created_at": "2022-10-25T14:50:43Z",
+      "public_repos": 6,
+      "followers": 11,
+      "following": 11,
+      "original_repos": 4,
+      "forked_repos": 2,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "EmilLa1",
+        "RomanHarazha",
+        "SeanJones11",
+        "belbazanas",
+        "cristttt",
+        "eddieda1",
+        "girlbuzz",
+        "itayplav",
+        "jocadefichain",
+        "kanbei0605",
+        "shanelka-here"
+      ],
+      "followers_indexed": [
+        "EmilLa1",
+        "RomanHarazha",
+        "SeanJones11",
+        "belbazanas",
+        "cristttt",
+        "eddieda1",
+        "girlbuzz",
+        "itayplav",
+        "jocadefichain",
+        "kanbei0605",
+        "shanelka-here"
+      ],
+      "mutual_indexed": [
+        "EmilLa1",
+        "RomanHarazha",
+        "SeanJones11",
+        "belbazanas",
+        "cristttt",
+        "eddieda1",
+        "girlbuzz",
+        "itayplav",
+        "jocadefichain",
+        "kanbei0605",
+        "shanelka-here"
+      ],
       "organizations": []
     },
     "thomascupples": {
@@ -50760,5 +51350,5 @@
     }
   },
   "_comment": "gh-fake-analyzer (github.com/shortdoom/gh-fake-analyzer, by the Ketman Project) run over GitHub accounts in this index by .github/workflows/gh-analyzer.yml, summarized by scripts/gh-analyzer-summarize.js. Signals only: an account flagged here is not thereby attributed to anyone, and one that passes is not cleared. See docs/gh-fake-analyzer.md.",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
 }
