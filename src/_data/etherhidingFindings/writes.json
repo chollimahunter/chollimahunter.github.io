@@ -1,6 +1,6 @@
 {
   "_comment": "Written by scripts/hunt-etherhiding.js --writes: each watchlisted contract's write transactions, keyed chain:address, decoded from calldata and rotation events as text. Shown on the contract's indicator page.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "contracts": {
     "bsc:0x0dc18c881a46e37de9703c390535cdb285d37a16": [
       {
@@ -6573,6 +6573,15 @@
         "values": [
           "pulsefit.cc"
         ]
+      },
+      {
+        "tx": "0x483137e34f2aa4830d4cc86e0b10b715e9c52b567305af3e6e737312188dfcad",
+        "date": "2026-12-22",
+        "from": "0x3a35b409af86e79e8945d6a7ffb1dc59b8dbdf46",
+        "method": "0x47064d6a",
+        "values": [
+          "glowskinco.cc"
+        ]
       }
     ],
     "bsc:0x8eac3198dd72f3e07108c4c7cff43108ad48a71c": [
@@ -9422,6 +9431,78 @@
         ]
       },
       {
+        "tx": "0x1259604917d99204b899d0927a7fb99aee0ddf063cd42cae60702a6834807960",
+        "date": "2024-09-24",
+        "from": "0x52221c293a21d8ca7afd01ac6bfac7175d590a84",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://45.125.67.172:1228"
+        ]
+      },
+      {
+        "tx": "0x9cb89a81a4db5130fbed1a88f970365d022fdba9d82f4b0cb5f61484a7ccfecf",
+        "date": "2024-10-21",
+        "from": "0x52221c293a21d8ca7afd01ac6bfac7175d590a84",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://45.125.67.172:1337"
+        ]
+      },
+      {
+        "tx": "0x9a9acac98bf25694527d15bf09ec586fa0a9b9d77308509e70dbab307b35e22e",
+        "date": "2024-10-22",
+        "from": "0x52221c293a21d8ca7afd01ac6bfac7175d590a84",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://193.233.201.21:3001"
+        ]
+      },
+      {
+        "tx": "0xbb4c7648d02845b6c9870d9a78e38c1a49d60d5714d71368bed0b1423943844c",
+        "date": "2024-10-26",
+        "from": "0xf11cb0578ea61e2edb8a4a12c02e3ef26e80fc36",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://194.53.54.188:3001"
+        ]
+      },
+      {
+        "tx": "0x572959ea888a225f2bf5d3889c69e6c1172fc48f60d8884e246c868521c2f578",
+        "date": "2024-11-10",
+        "from": "0x10ca9be67d03917e9938a7c28601663b191e4413",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://185.169.253.162:57869"
+        ]
+      },
+      {
+        "tx": "0x8593e402e5da214e8437d69d9260c2694f50171dcd774645b17add2305d87789",
+        "date": "2024-11-28",
+        "from": "0xdb8e8b0ef3ea1105a6d84b27fc0baa9845c66fd7",
+        "method": "0x7fcaf666",
+        "values": [
+          "https://fbi.gov"
+        ]
+      },
+      {
+        "tx": "0xe6bdc0b3c54e7e0fbedbc7a4e77a5bff4d4b2076fff0300ecd7be91adc4d6cd9",
+        "date": "2025-02-28",
+        "from": "0xf11cb0578ea61e2edb8a4a12c02e3ef26e80fc36",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://185.177.239.252:3000"
+        ]
+      },
+      {
+        "tx": "0xb813a607370b86a9401c94f8402a7bb44755c853d3f71766ed507826f3b8406d",
+        "date": "2025-02-28",
+        "from": "0xf11cb0578ea61e2edb8a4a12c02e3ef26e80fc36",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://185.177.239.252:3001"
+        ]
+      },
+      {
         "tx": "0x88538ada65d237011a2bd1fcf1abfab5219717978ec3ca7a872a9d614bc7e5b7",
         "date": "2025-03-24",
         "from": "0xec99d2c797db6e0ebd664128efed9265fbe54579",
@@ -9437,6 +9518,78 @@
         "method": "0x7fcaf666",
         "values": [
           "ws://2.60.226.195:3001"
+        ]
+      },
+      {
+        "tx": "0xea69311a5145e12318aa43c5339629e504cd5ce7565255c4467ebacacfd65dae",
+        "date": "2025-04-04",
+        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
+        "method": "0x7fcaf666",
+        "values": [
+          "ws://62.60.226.195:3001"
+        ]
+      },
+      {
+        "tx": "0x43d4f50955658f9d76ca796318954f04c47d699a7434ba2a5abf49c88cce56ec",
+        "date": "2025-04-08",
+        "from": "0x10ca9be67d03917e9938a7c28601663b191e4413",
+        "method": "0x7fcaf666",
+        "values": [
+          "http://65.87.7.150:16213"
+        ]
+      },
+      {
+        "tx": "0xb09404d8a492c42aa251899a5ee721da6c343931692ac16864739c270fac1523",
+        "date": "2025-05-04",
+        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
+        "method": "0x7fcaf666",
+        "values": [
+          "ws://62.60.226.179:3001"
+        ]
+      },
+      {
+        "tx": "0x41bcff3790be4fbe3ac9274d122823531aeb37fdd2177f704b263dfaac11f3b9",
+        "date": "2025-06-21",
+        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
+        "method": "0x7fcaf666",
+        "values": [
+          "ws://193.24.123.68:3011"
+        ]
+      },
+      {
+        "tx": "0x2bf7d58728d28ef893fd6dee9dbfb9cf4e4f8b2301fdaa9d2c9d7e25740826d5",
+        "date": "2025-07-14",
+        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
+        "method": "0x7fcaf666",
+        "values": [
+          "ws://103.246.145.201:1234"
+        ]
+      },
+      {
+        "tx": "0xd1e088e0be1297a4c149d9240497ff34017951ef5c2e799506276fd7f1d50a0a",
+        "date": "2025-08-03",
+        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
+        "method": "0x7fcaf666",
+        "values": [
+          "ws://196.251.72.192:1234"
+        ]
+      },
+      {
+        "tx": "0x6435785e0b3d48ff8d1ee3c65f5148b6e30eb86a997bc7172d951dfafd410884",
+        "date": "2025-08-03",
+        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
+        "method": "0x7fcaf666",
+        "values": [
+          "ws://196.251.72.192:1234"
+        ]
+      },
+      {
+        "tx": "0x4d096150c2419f6fe7a0d2d8577bb563595f8ed7186ec622de4323396dbe2918",
+        "date": "2025-08-19",
+        "from": "0x73625b6cdfecc81a4899d221c732e1f73e504a32",
+        "method": "0x7fcaf666",
+        "values": [
+          "ws://185.28.119.179:1234"
         ]
       },
       {
