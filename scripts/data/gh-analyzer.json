@@ -53425,6 +53425,294 @@
       "mutual_indexed": [],
       "organizations": []
     },
+    "venuswhispers": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "venuswhispers",
+      "created_at": "2023-12-12T09:56:28Z",
+      "public_repos": 71,
+      "followers": 40,
+      "following": 7,
+      "original_repos": 58,
+      "forked_repos": 13,
+      "backdated_repos": 34,
+      "backdated_examples": [
+        {
+          "repo": "Boilerplate-",
+          "first_commit": "2023-03-21"
+        },
+        {
+          "repo": "Contracts_ethereum",
+          "first_commit": "2019-08-28"
+        },
+        {
+          "repo": "Crypto_vouchers",
+          "first_commit": "2019-04-08"
+        },
+        {
+          "repo": "Defi_Contracts",
+          "first_commit": "2021-11-02"
+        },
+        {
+          "repo": "EthCinemaNation",
+          "first_commit": "2023-05-02"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "venuswhisperer412@gmail.com",
+        "venuswhispers",
+        "venuswhispers@gamil.com",
+        "veuswhisperer412@gmail.com"
+      ],
+      "commit_names": [
+        "Daniel",
+        "Daniel Mori",
+        "Hello",
+        "WEB3.ETH",
+        "venuswhisperer",
+        "venuswhispers",
+        "venuswhispers1204"
+      ],
+      "names_per_email_max": 5,
+      "emails_per_name_max": 4,
+      "dprk_naming": [],
+      "following_indexed": [
+        "top0329"
+      ],
+      "followers_indexed": [
+        "BinaryBard-0604",
+        "CryptoTop1111",
+        "dynamic612",
+        "top0329"
+      ],
+      "mutual_indexed": [
+        "top0329"
+      ],
+      "organizations": [
+        "EddieHubCommunity",
+        "LilyTechTeam",
+        "PrabaxMedia",
+        "Vulcan-Launchpad",
+        "cdaxfx",
+        "coding-challengers",
+        "crypto-elite-devs",
+        "hanzoai",
+        "luxfi",
+        "mars-wtf",
+        "turbo-trade",
+        "zoo-labs",
+        "zooai"
+      ]
+    },
+    "vergiegpham": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vergiegpham",
+      "created_at": "2025-05-11T21:26:46Z",
+      "public_repos": 2,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 1,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "veteransoftdev": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "VeteranSoftDev",
+      "created_at": "2018-04-03T11:28:15Z",
+      "public_repos": 18,
+      "followers": 29,
+      "following": 12,
+      "original_repos": 18,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "changsheng14311@hotmail.com"
+      ],
+      "commit_names": [
+        "Jan Kowalski",
+        "Leon Hoffmann",
+        "Veteran in soft dev",
+        "veteransoftdev"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "SoftwarePassioner",
+        "eros1006",
+        "websparkledev"
+      ],
+      "followers_indexed": [
+        "CleverSofter",
+        "SoftwarePassioner",
+        "eros1006",
+        "nulidev",
+        "websparkledev"
+      ],
+      "mutual_indexed": [
+        "SoftwarePassioner",
+        "eros1006",
+        "websparkledev"
+      ],
+      "organizations": []
+    },
+    "vewm98": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vewm98",
+      "created_at": "2021-08-19T16:29:01Z",
+      "public_repos": 42,
+      "followers": 29,
+      "following": 22,
+      "original_repos": 42,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "acehood0126",
+        "darkhorse07232020",
+        "hc0503"
+      ],
+      "followers_indexed": [
+        "hc0503"
+      ],
+      "mutual_indexed": [
+        "hc0503"
+      ],
+      "organizations": []
+    },
+    "vhkechichian": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vhkechichian",
+      "created_at": "2022-10-21T05:39:33Z",
+      "public_repos": 15,
+      "followers": 228,
+      "following": 530,
+      "original_repos": 15,
+      "forked_repos": 0,
+      "backdated_repos": 7,
+      "backdated_examples": [
+        {
+          "repo": "Angular-Leaflet-ASP.NET-Map",
+          "first_commit": "2019-12-05"
+        },
+        {
+          "repo": "AzureMapControlComponents",
+          "first_commit": "2021-02-18"
+        },
+        {
+          "repo": "Django-Google-Map-API",
+          "first_commit": "2019-07-08"
+        },
+        {
+          "repo": "GDAL-Coordinate-Convert",
+          "first_commit": "2022-08-23"
+        },
+        {
+          "repo": "London-3D-Map",
+          "first_commit": "2012-11-25"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "vhkechichian@gmail.com"
+      ],
+      "commit_names": [
+        "Vatche Kechichian",
+        "vhkechichian"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "AllTwinkleStars",
+        "BillionaireBB97",
+        "Calebtan978",
+        "EugeneAtHigh",
+        "PeterPan627",
+        "Tyrese-FullStackGenius",
+        "bestengineer1112",
+        "cl0ver012",
+        "frozenflux2",
+        "harrialeksi",
+        "honey-creator-git",
+        "hotcappuccinodev",
+        "killerupwork",
+        "multikitty",
+        "niceDeve",
+        "onlinedev-601",
+        "toshinestar",
+        "vinhtranchau"
+      ],
+      "followers_indexed": [
+        "AllTwinkleStars",
+        "bestengineer1112",
+        "honey-creator-git",
+        "niceDeve",
+        "toshinestar"
+      ],
+      "mutual_indexed": [
+        "AllTwinkleStars",
+        "bestengineer1112",
+        "honey-creator-git",
+        "niceDeve",
+        "toshinestar"
+      ],
+      "organizations": []
+    },
+    "victorkulagin": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "VictorKulagin",
+      "created_at": "2017-10-27T07:09:02Z",
+      "public_repos": 22,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 22,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "victkulagin@yandex.ru"
+      ],
+      "commit_names": [
+        "Victor",
+        "Victor Kulagin",
+        "victor",
+        "viktor"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "vigorousdeveloper": {
       "analyzed": "2026-10-12",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -53467,6 +53755,40 @@
         "loveFeynman",
         "nightskydev"
       ],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "vigorring": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vigorring",
+      "created_at": "2022-12-02T18:20:24Z",
+      "public_repos": 1,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 1,
+      "forked_repos": 0,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "jovimanic/rari-dapp",
+          "first_commit": "2021-10-21"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "vigorring0914@gmail.com"
+      ],
+      "commit_names": [
+        "Vigor",
+        "ashvin0115",
+        "vigorring"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
       "followers_indexed": [],
       "mutual_indexed": [],
       "organizations": []
@@ -53538,6 +53860,369 @@
         "SoftwarePassioner",
         "mysticvikingr"
       ],
+      "organizations": []
+    },
+    "vikigstar": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vikigstar",
+      "status": "no report"
+    },
+    "vinhtranchau": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vinhtranchau",
+      "created_at": "2021-09-17T05:13:37Z",
+      "public_repos": 76,
+      "followers": 20,
+      "following": 13,
+      "original_repos": 41,
+      "forked_repos": 35,
+      "backdated_repos": 9,
+      "backdated_examples": [
+        {
+          "repo": "challenge-git",
+          "first_commit": "2019-06-14"
+        },
+        {
+          "repo": "equestre-node-repo",
+          "first_commit": "2020-11-04"
+        },
+        {
+          "repo": "forum-backend-nest-repo",
+          "first_commit": "2020-05-05"
+        },
+        {
+          "repo": "laravel-showcase-repo",
+          "first_commit": "2017-04-30"
+        },
+        {
+          "repo": "manage",
+          "first_commit": "2019-10-29"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "jalicorich@gmail.com"
+      ],
+      "commit_names": [
+        "Bruce",
+        "Bruce Jin",
+        "VinhTran",
+        "jin",
+        "lucky-bruce",
+        "vinh",
+        "vinhtranchau"
+      ],
+      "names_per_email_max": 6,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [
+        "vhkechichian"
+      ],
+      "mutual_indexed": [],
+      "organizations": [
+        "Jib-AI"
+      ]
+    },
+    "vit718": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vit718",
+      "created_at": "2024-09-09T02:12:35Z",
+      "public_repos": 29,
+      "followers": 54,
+      "following": 53,
+      "original_repos": 28,
+      "forked_repos": 1,
+      "backdated_repos": 28,
+      "backdated_examples": [
+        {
+          "repo": "Awesome-ChatGPT_OpenAI",
+          "first_commit": "2023-04-09"
+        },
+        {
+          "repo": "BeachResort-HotelRoomBooking_React",
+          "first_commit": "2021-03-11"
+        },
+        {
+          "repo": "BirthdayWisher_ReactJS",
+          "first_commit": "2020-09-21"
+        },
+        {
+          "repo": "BudgetManagementSystem_react",
+          "first_commit": "2024-02-15"
+        },
+        {
+          "repo": "ChatGPTWEB_OpenAI",
+          "first_commit": "2023-03-23"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "vitfrei2024@gmail.com"
+      ],
+      "commit_names": [
+        "Vit F.",
+        "vit718"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "cupid20103",
+        "git25126",
+        "lucatosc",
+        "passionatedev724"
+      ],
+      "followers_indexed": [
+        "git25126",
+        "lucatosc",
+        "passionatedev724"
+      ],
+      "mutual_indexed": [
+        "git25126",
+        "lucatosc",
+        "passionatedev724"
+      ],
+      "organizations": []
+    },
+    "vladkashka56": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vladkashka56",
+      "created_at": "2023-09-13T00:47:50Z",
+      "public_repos": 30,
+      "followers": 5,
+      "following": 6,
+      "original_repos": 29,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "vladkashka56@gmail.com"
+      ],
+      "commit_names": [
+        "Vladislav Karniushka",
+        "blockchainNinJaDev",
+        "unknown",
+        "vladkashka56"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "vnvstore": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vnvstore",
+      "status": "no report"
+    },
+    "voldmote1208": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "VOLDMOTE1208",
+      "created_at": "2021-10-01T18:03:43Z",
+      "public_repos": 9,
+      "followers": 19,
+      "following": 4,
+      "original_repos": 8,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "kkopbusiness1213@gmail.com"
+      ],
+      "commit_names": [
+        "VOLDMOTE",
+        "VOLDMOTE1208",
+        "VOLDMOTE1213"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "voldmote1208"
+      ],
+      "following_indexed": [
+        "galaxy-foundation"
+      ],
+      "followers_indexed": [
+        "Johndoes12345",
+        "galaxy-foundation",
+        "webcat882",
+        "wildwolf085"
+      ],
+      "mutual_indexed": [
+        "galaxy-foundation"
+      ],
+      "organizations": []
+    },
+    "voleks3d": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "voleks3d",
+      "created_at": "2023-08-16T23:41:41Z",
+      "public_repos": 0,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 0,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "vuedev2113": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vuedev2113",
+      "created_at": "2024-09-28T00:39:07Z",
+      "public_repos": 45,
+      "followers": 8,
+      "following": 4,
+      "original_repos": 12,
+      "forked_repos": 33,
+      "backdated_repos": 3,
+      "backdated_examples": [
+        {
+          "repo": "NuxtChatApp",
+          "first_commit": "2023-03-23"
+        },
+        {
+          "repo": "resume-user",
+          "first_commit": "2020-02-29"
+        },
+        {
+          "repo": "vuetify-vite-ts-project",
+          "first_commit": "2022-11-01"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "eduarmora251@gmail.com"
+      ],
+      "commit_names": [
+        "Oleh Zamryha",
+        "vuedev2113"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "vuedev2113"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [
+        "creative2113",
+        "grasshousedev"
+      ],
+      "mutual_indexed": [],
+      "organizations": [
+        "Design-and-Code"
+      ]
+    },
+    "vxaboveground": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "vxaboveground",
+      "status": "no report"
+    },
+    "wagdev77": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "wagdev77",
+      "created_at": "2021-07-12T19:56:32Z",
+      "public_repos": 1,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 0,
+      "forked_repos": 1,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "waltentom": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "WaltenTom",
+      "created_at": "2023-06-22T15:57:04Z",
+      "public_repos": 0,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 0,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "waltentom@gmail.com"
+      ],
+      "commit_names": [
+        "Walten Tom"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "wanderingpaladin": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "wanderingpaladin",
+      "status": "no report"
+    },
+    "wangge327": {
+      "analyzed": "2026-12-27",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "wangge327",
+      "created_at": "2015-03-02T16:09:47Z",
+      "public_repos": 2,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 2,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "wangge327@yahoo.com"
+      ],
+      "commit_names": [
+        "Wangge",
+        "wangge327"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
       "organizations": []
     },
     "warmth1224": {
@@ -54134,5 +54819,5 @@
     }
   },
   "_comment": "gh-fake-analyzer (github.com/shortdoom/gh-fake-analyzer, by the Ketman Project) run over GitHub accounts in this index by .github/workflows/gh-analyzer.yml, summarized by scripts/gh-analyzer-summarize.js. Signals only: an account flagged here is not thereby attributed to anyone, and one that passes is not cleared. See docs/gh-fake-analyzer.md.",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
