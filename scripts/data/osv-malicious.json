@@ -1,6 +1,6 @@
 {
   "_comment": "Written by scripts/enrich-osv-malicious.js: the OSV malicious-package advisories (MAL- ids) held for each indexed npm and PyPI package, looked up by name. An empty advisories list means OSV held none when checked. Packages the lookup could not answer are absent.",
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "items": [
     {
       "type": "npm_package",
@@ -9,7 +9,7 @@
         {
           "id": "MAL-2026-18639",
           "published": "2026-11-04",
-          "modified": "2026-11-04",
+          "modified": "2026-12-22",
           "summary": "Malicious code in @adminide-stack/client-redux (npm)"
         }
       ]
@@ -81,7 +81,7 @@
         {
           "id": "MAL-2026-21997",
           "published": "2026-12-17",
-          "modified": "2026-12-17",
+          "modified": "2026-12-22",
           "summary": "Malicious code in @asuly/check-logger (npm)"
         }
       ]
@@ -117,7 +117,7 @@
         {
           "id": "MAL-2026-18645",
           "published": "2026-11-04",
-          "modified": "2026-11-04",
+          "modified": "2026-12-24",
           "summary": "Malicious code in @cdmbase/wiki-browser (npm)"
         }
       ]
@@ -129,7 +129,7 @@
         {
           "id": "MAL-2026-21998",
           "published": "2026-12-17",
-          "modified": "2026-12-17",
+          "modified": "2026-12-22",
           "summary": "Malicious code in @etherprojects/logger (npm)"
         }
       ]
@@ -201,7 +201,7 @@
         {
           "id": "MAL-2026-21999",
           "published": "2026-12-17",
-          "modified": "2026-12-17",
+          "modified": "2026-12-22",
           "summary": "Malicious code in @logforge/pino-pretty-logger (npm)"
         }
       ]
@@ -297,7 +297,7 @@
         {
           "id": "MAL-2026-22001",
           "published": "2026-12-17",
-          "modified": "2026-12-17",
+          "modified": "2026-12-24",
           "summary": "Malicious code in @slackgram/logger (npm)"
         }
       ]
@@ -381,7 +381,7 @@
         {
           "id": "MAL-2026-22002",
           "published": "2026-12-17",
-          "modified": "2026-12-17",
+          "modified": "2026-12-24",
           "summary": "Malicious code in @tsjunk/chalk (npm)"
         }
       ]
@@ -525,7 +525,7 @@
         {
           "id": "MAL-2026-22003",
           "published": "2026-12-17",
-          "modified": "2026-12-17",
+          "modified": "2026-12-24",
           "summary": "Malicious code in @winstonts/winston2 (npm)"
         }
       ]
@@ -727,7 +727,7 @@
         {
           "id": "MAL-2026-21114",
           "published": "2026-12-04",
-          "modified": "2026-12-04",
+          "modified": "2026-12-22",
           "summary": "Malicious code in awesome-cli-builders (npm)"
         }
       ]
@@ -1744,7 +1744,7 @@
         {
           "id": "MAL-2026-21116",
           "published": "2026-12-04",
-          "modified": "2026-12-04",
+          "modified": "2026-12-22",
           "summary": "Malicious code in classnames-sub-folk (npm)"
         }
       ]
@@ -1840,7 +1840,7 @@
         {
           "id": "MAL-2026-20693",
           "published": "2026-11-27",
-          "modified": "2026-11-27",
+          "modified": "2026-12-22",
           "summary": "Malicious code in components-flexibility (npm)"
         }
       ]
@@ -3446,7 +3446,7 @@
         {
           "id": "MAL-2026-20797",
           "published": "2026-11-30",
-          "modified": "2026-11-30",
+          "modified": "2026-12-24",
           "summary": "Malicious code in js-integer-log (npm)"
         }
       ]
@@ -3518,7 +3518,7 @@
         {
           "id": "MAL-2026-20798",
           "published": "2026-11-30",
-          "modified": "2026-12-18",
+          "modified": "2026-12-22",
           "summary": "Malicious code in js-tree-integer (npm)"
         }
       ]
@@ -4116,7 +4116,7 @@
         {
           "id": "MAL-2026-21119",
           "published": "2026-12-04",
-          "modified": "2026-12-04",
+          "modified": "2026-12-24",
           "summary": "Malicious code in logs-bin (npm)"
         }
       ]
@@ -5320,7 +5320,7 @@
         {
           "id": "MAL-2026-21070",
           "published": "2026-12-03",
-          "modified": "2026-12-18",
+          "modified": "2026-12-22",
           "summary": "Malicious code in pino-pretty-logger (npm)"
         }
       ]
@@ -5560,7 +5560,7 @@
         {
           "id": "MAL-2026-21071",
           "published": "2026-12-03",
-          "modified": "2026-12-03",
+          "modified": "2026-12-22",
           "summary": "Malicious code in prettier-resolver (npm)"
         }
       ]
@@ -6703,7 +6703,7 @@
         {
           "id": "MAL-2026-21124",
           "published": "2026-12-04",
-          "modified": "2026-12-04",
+          "modified": "2026-12-22",
           "summary": "Malicious code in rjs-biginteger (npm)"
         }
       ]
@@ -7717,7 +7717,7 @@
         {
           "id": "MAL-2026-19217",
           "published": "2026-11-13",
-          "modified": "2026-11-13",
+          "modified": "2026-12-22",
           "summary": "Malicious code in tailwind-lines-clamps (npm)"
         }
       ]
