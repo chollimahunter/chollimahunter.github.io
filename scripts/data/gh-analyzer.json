@@ -56032,6 +56032,35 @@
       "mutual_indexed": [],
       "organizations": []
     },
+    "worldwidedevelop": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "WorldWideDevelop",
+      "created_at": "2023-04-29T04:15:24Z",
+      "public_repos": 22,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 22,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "wow-webmaster": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "wow-webmaster",
+      "status": "no report"
+    },
     "wpickachu": {
       "analyzed": "2026-10-12",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -56065,6 +56094,468 @@
         "yflink"
       ]
     },
+    "wuffle1125": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Wuffle1125",
+      "created_at": "2016-03-08T20:41:56Z",
+      "public_repos": 19,
+      "followers": 305,
+      "following": 156,
+      "original_repos": 15,
+      "forked_repos": 4,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "handsomeprince1125@gmail.com"
+      ],
+      "commit_names": [
+        "--global",
+        "BrilliantWebdev1125",
+        "Brilliantwebdev1125",
+        "Wuffle1125",
+        "brilliantwebdev1125"
+      ],
+      "names_per_email_max": 5,
+      "emails_per_name_max": 0,
+      "dprk_naming": [
+        "wuffle1125"
+      ],
+      "following_indexed": [
+        "0xprincedev",
+        "galaxy-foundation",
+        "hc0503",
+        "kanbei65"
+      ],
+      "followers_indexed": [
+        "Kage0923",
+        "bestengineer1112",
+        "codeninja819",
+        "crypto-artisan",
+        "drujustine0122",
+        "hc0503",
+        "kanbei65",
+        "livedeveloper823",
+        "sallamy2580",
+        "thomaswbaxter",
+        "windev0609"
+      ],
+      "mutual_indexed": [
+        "hc0503",
+        "kanbei65"
+      ],
+      "organizations": [
+        "Tech-Phantoms"
+      ]
+    },
+    "xaya244": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "xaya244",
+      "status": "no report"
+    },
+    "xdgtal": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "xdgtal",
+      "created_at": "2023-06-04T17:30:30Z",
+      "public_repos": 4,
+      "followers": 1,
+      "following": 0,
+      "original_repos": 4,
+      "forked_repos": 0,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "sudo_unity_simulator",
+          "first_commit": "2023-02-12"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "uo0901576@gmail.com"
+      ],
+      "commit_names": [
+        "xdgtal"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "xiaoxinlou": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "xiaoxinlou",
+      "created_at": "2021-05-31T07:52:24Z",
+      "public_repos": 0,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 0,
+      "forked_repos": 0,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "kstar0102/llpp",
+          "first_commit": "2021-04-29"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "xorostar": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "xorostar",
+      "created_at": "2018-06-30T10:46:03Z",
+      "public_repos": 55,
+      "followers": 8,
+      "following": 10,
+      "original_repos": 48,
+      "forked_repos": 7,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "aswad.ali@buzzendigital.com",
+        "aswad.ali@usa.edu.pk",
+        "aswad.ali@xevensolutions.com",
+        "aswad@aswadali.me",
+        "aswadali.me@gmail.com",
+        "aswadgemini11@gmail.com",
+        "mo.aswadali@gmail.com"
+      ],
+      "commit_names": [
+        "Aswad",
+        "Aswad Ali",
+        "XOROSTAR",
+        "aswad",
+        "aswadali",
+        "aswadalibuzz",
+        "aswaddev",
+        "masw",
+        "xoro",
+        "xorostar"
+      ],
+      "names_per_email_max": 7,
+      "emails_per_name_max": 5,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "xpos587": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Xpos587",
+      "created_at": "2022-03-05T14:49:37Z",
+      "public_repos": 49,
+      "followers": 44,
+      "following": 41,
+      "original_repos": 38,
+      "forked_repos": 11,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "x30827pos@gmail.com"
+      ],
+      "commit_names": [
+        "M7600QE\\x3082",
+        "Michael",
+        "Michael Bodarev",
+        "Xpos587"
+      ],
+      "names_per_email_max": 4,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "xzeromcpe": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "xZeroMCPE",
+      "created_at": "2015-09-09T19:35:30Z",
+      "public_repos": 44,
+      "followers": 86,
+      "following": 1,
+      "original_repos": 20,
+      "forked_repos": 24,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "andrethegamer911@gmail.com"
+      ],
+      "commit_names": [
+        "Andre",
+        "Andre Leon",
+        "Andre | xZeroMCPE",
+        "Bedriox Team",
+        "Zero",
+        "xZeroMCPE"
+      ],
+      "names_per_email_max": 4,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": [
+        "Bedriox",
+        "BukkitPE",
+        "PocketEssential",
+        "VastLands",
+        "VastleLLC"
+      ]
+    },
+    "yasin-97": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Yasin-97",
+      "created_at": "2021-01-14T18:19:59Z",
+      "public_repos": 21,
+      "followers": 3,
+      "following": 0,
+      "original_repos": 19,
+      "forked_repos": 2,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [
+        "Yasin-97"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "yasmoto1995": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "yasmoto1995",
+      "created_at": "2023-12-06T19:01:32Z",
+      "public_repos": 19,
+      "followers": 4,
+      "following": 13,
+      "original_repos": 19,
+      "forked_repos": 0,
+      "backdated_repos": 13,
+      "backdated_examples": [
+        {
+          "repo": "tikphantom/tetris",
+          "first_commit": "2023-10-08"
+        },
+        {
+          "repo": "-PHP-Laravel-framework-Business-relationship-complaints-system",
+          "first_commit": "2023-03-01"
+        },
+        {
+          "repo": "el9club",
+          "first_commit": "2022-06-20"
+        },
+        {
+          "repo": "Employee-manager",
+          "first_commit": "2021-12-08"
+        },
+        {
+          "repo": "eShop-List",
+          "first_commit": "2018-06-26"
+        }
+      ],
+      "duplicate_commit_repos": 1,
+      "commit_emails": [
+        "yasmoto1995@gmail.com",
+        "yasmoto@gmail.com"
+      ],
+      "commit_names": [
+        "hiro",
+        "yasmoto",
+        "yasmoto1995"
+      ],
+      "names_per_email_max": 3,
+      "emails_per_name_max": 2,
+      "dprk_naming": [
+        "yasmoto1995"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "ycanooo": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "YCanooo",
+      "created_at": "2024-06-25T20:18:53Z",
+      "public_repos": 0,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 0,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "ychmdev": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ychmdev",
+      "status": "no report"
+    },
+    "yehorsamafalov": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "YehorSamafalov",
+      "created_at": "2025-09-26T14:46:16Z",
+      "public_repos": 44,
+      "followers": 300,
+      "following": 587,
+      "original_repos": 44,
+      "forked_repos": 0,
+      "backdated_repos": 8,
+      "backdated_examples": [
+        {
+          "repo": "YehorSamafalov/CanvasFun",
+          "first_commit": "2018-10-07"
+        },
+        {
+          "repo": "YehorSamafalov/anchor",
+          "first_commit": "2020-12-31"
+        },
+        {
+          "repo": "YehorSamafalov/bittensor-delegates",
+          "first_commit": "2023-03-23"
+        },
+        {
+          "repo": "YehorSamafalov/Defaults",
+          "first_commit": "2018-04-12"
+        },
+        {
+          "repo": "YehorSamafalov/AI-LipsymcBlinking",
+          "first_commit": "2025-05-24"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [
+        "AringoldX",
+        "Phoenix-Genius",
+        "Snowstorm08",
+        "TrustAlgo",
+        "buddy0323",
+        "crazyD27",
+        "goldsunshines",
+        "noahstoner",
+        "rmonet1203",
+        "webcat882",
+        "windev0609"
+      ],
+      "followers_indexed": [
+        "goldsunshines",
+        "noahstoner"
+      ],
+      "mutual_indexed": [
+        "goldsunshines",
+        "noahstoner"
+      ],
+      "organizations": [
+        "TechHavenLabs"
+      ]
+    },
+    "yellowflash2041": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "yellowflash2041",
+      "created_at": "2022-07-26T20:11:08Z",
+      "public_repos": 140,
+      "followers": 15,
+      "following": 12,
+      "original_repos": 119,
+      "forked_repos": 21,
+      "backdated_repos": 5,
+      "backdated_examples": [
+        {
+          "repo": "DITDA/Canvas",
+          "first_commit": "2020-06-15"
+        },
+        {
+          "repo": "DITDA/eduport",
+          "first_commit": "2022-01-05"
+        },
+        {
+          "repo": "Canvas",
+          "first_commit": "2020-06-15"
+        },
+        {
+          "repo": "eduport",
+          "first_commit": "2022-01-05"
+        },
+        {
+          "repo": "space-tourism-website",
+          "first_commit": "2021-11-27"
+        }
+      ],
+      "duplicate_commit_repos": 7,
+      "commit_emails": [
+        "yellowflash2041@gmail.com"
+      ],
+      "commit_names": [
+        "Yellow Flash",
+        "yellowflash2041"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [
+        "yellowflash2041"
+      ],
+      "following_indexed": [],
+      "followers_indexed": [
+        "ironcg20"
+      ],
+      "mutual_indexed": [],
+      "organizations": [
+        "AccessibleForAll",
+        "DITDA",
+        "EddieHubCommunity",
+        "WebXDAO",
+        "cloudcommunity",
+        "dev-protocol"
+      ]
+    },
     "yeshealer": {
       "analyzed": "2026-10-12",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -56095,6 +56586,160 @@
       ],
       "names_per_email_max": 3,
       "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "yinken80": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "yinken80",
+      "created_at": "2016-10-19T08:40:42Z",
+      "public_repos": 4,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 1,
+      "forked_repos": 3,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "yinken80@yahoo.com"
+      ],
+      "commit_names": [
+        "Yin Ken"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "yirideveloper": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "yirideveloper",
+      "created_at": "2023-02-24T16:45:43Z",
+      "public_repos": 9,
+      "followers": 38,
+      "following": 27,
+      "original_repos": 9,
+      "forked_repos": 0,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "jwpl190/RMS-Runtime-Mobile-Security",
+          "first_commit": "2020-03-27"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "tomtop94211@gmail.com",
+        "topyiri1113@gmail.com"
+      ],
+      "commit_names": [
+        "yirideveloper"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 3,
+      "dprk_naming": [],
+      "following_indexed": [
+        "hotcappuccinodev"
+      ],
+      "followers_indexed": [
+        "Devstar1818",
+        "PredragWebDev",
+        "codeninja819",
+        "kdbvier",
+        "kingstar1115"
+      ],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "yoanrada": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "yoanrada",
+      "status": "no report"
+    },
+    "yong-yi-wong": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "yong-yi-wong",
+      "created_at": "2025-01-31T03:44:50Z",
+      "public_repos": 0,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 0,
+      "forked_repos": 0,
+      "backdated_repos": 6,
+      "backdated_examples": [
+        {
+          "repo": "genki0422/JustshareMedia",
+          "first_commit": "2023-10-17"
+        },
+        {
+          "repo": "genki0422/RelativeBlogApp",
+          "first_commit": "2023-05-09"
+        },
+        {
+          "repo": "genki0422/kidspark-BE",
+          "first_commit": "2023-04-19"
+        },
+        {
+          "repo": "developerw707/django-react",
+          "first_commit": "2023-05-16"
+        },
+        {
+          "repo": "genki0422/kidspark-FE",
+          "first_commit": "2023-04-19"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "yoshidayoshi23": {
+      "analyzed": "2026-12-30",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Yoshidayoshi23",
+      "created_at": "2022-10-20T17:47:43Z",
+      "public_repos": 23,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 23,
+      "forked_repos": 0,
+      "backdated_repos": 2,
+      "backdated_examples": [
+        {
+          "repo": "Yoshidayoshi23/mzt-test-assignment",
+          "first_commit": "2022-04-05"
+        },
+        {
+          "repo": "Yoshidayoshi23/webrtc-samples",
+          "first_commit": "2018-07-10"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "yoshidayoshi0230@gmail.com"
+      ],
+      "commit_names": [
+        "Yoshidayoshi23"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
       "dprk_naming": [],
       "following_indexed": [],
       "followers_indexed": [],
@@ -56285,5 +56930,5 @@
     }
   },
   "_comment": "gh-fake-analyzer (github.com/shortdoom/gh-fake-analyzer, by the Ketman Project) run over GitHub accounts in this index by .github/workflows/gh-analyzer.yml, summarized by scripts/gh-analyzer-summarize.js. Signals only: an account flagged here is not thereby attributed to anyone, and one that passes is not cleared. See docs/gh-fake-analyzer.md.",
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
