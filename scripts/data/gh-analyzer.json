@@ -80,7 +80,7 @@
       "status": "no report"
     },
     "0phoenixfeather0208": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0phoenixfeather0208",
       "created_at": "2022-08-11T13:56:13Z",
@@ -105,7 +105,7 @@
       "emails_per_name_max": 0,
       "dprk_naming": [],
       "following_indexed": [
-        "changdev0811"
+        "hlieb515"
       ],
       "followers_indexed": [],
       "mutual_indexed": [],
@@ -145,12 +145,12 @@
       "status": "no report"
     },
     "0xalberto": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xalberto",
       "created_at": "2013-06-02T10:33:24Z",
       "public_repos": 47,
-      "followers": 87,
+      "followers": 90,
       "following": 1,
       "original_repos": 42,
       "forked_repos": 5,
@@ -177,7 +177,8 @@
       "dprk_naming": [],
       "following_indexed": [],
       "followers_indexed": [
-        "Iyk-Tech22"
+        "Iyk-Tech22",
+        "hodler-smart"
       ],
       "mutual_indexed": [],
       "organizations": [
@@ -247,28 +248,20 @@
       "status": "no report"
     },
     "0xdanieltran": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xdanieltran",
       "created_at": "2021-09-02T16:21:13Z",
-      "public_repos": 110,
-      "followers": 179,
-      "following": 204,
-      "original_repos": 102,
-      "forked_repos": 8,
-      "backdated_repos": 13,
+      "public_repos": 92,
+      "followers": 181,
+      "following": 206,
+      "original_repos": 89,
+      "forked_repos": 3,
+      "backdated_repos": 11,
       "backdated_examples": [
-        {
-          "repo": "3Droulette-Game",
-          "first_commit": "2020-12-01"
-        },
         {
           "repo": "browser-time-tracker-ext",
           "first_commit": "2019-11-06"
-        },
-        {
-          "repo": "Dribblekings-Game",
-          "first_commit": "2020-12-02"
         },
         {
           "repo": "horse-racing-game",
@@ -277,6 +270,14 @@
         {
           "repo": "laravel-cms",
           "first_commit": "2013-11-22"
+        },
+        {
+          "repo": "nodejs-api-youtube-clone",
+          "first_commit": "2020-04-02"
+        },
+        {
+          "repo": "react-socket.io-chat-app",
+          "first_commit": "2020-11-21"
         }
       ],
       "duplicate_commit_repos": 0,
@@ -290,6 +291,8 @@
         "0xAI",
         "0xdanieltran",
         "Aiden Mori",
+        "Daniel T",
+        "Daniel Tran",
         "aiden77mori",
         "hellovlady",
         "valadyslavP"
@@ -298,22 +301,21 @@
       "emails_per_name_max": 3,
       "dprk_naming": [],
       "following_indexed": [
-        "AhegaoXXX",
         "codeninja819",
+        "hashsoft7",
         "kanbei65",
         "techwizard210",
         "thomaswbaxter"
       ],
       "followers_indexed": [
-        "AhegaoXXX",
         "bestengineer1112",
         "codeninja819",
+        "kryptoDev0777",
         "techwizard210",
         "thomaswbaxter",
         "wenMoonx"
       ],
       "mutual_indexed": [
-        "AhegaoXXX",
         "codeninja819",
         "techwizard210",
         "thomaswbaxter"
@@ -321,13 +323,13 @@
       "organizations": []
     },
     "0xdefilover": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xdefilover",
       "created_at": "2015-07-04T15:33:24Z",
       "public_repos": 17,
       "followers": 70,
-      "following": 116,
+      "following": 115,
       "original_repos": 5,
       "forked_repos": 12,
       "backdated_repos": 0,
@@ -354,12 +356,12 @@
       "status": "no report"
     },
     "0xguardstate": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xguardstate",
       "created_at": "2025-12-22T00:52:19Z",
       "public_repos": 37,
-      "followers": 5,
+      "followers": 6,
       "following": 0,
       "original_repos": 25,
       "forked_repos": 12,
@@ -412,15 +414,15 @@
       ]
     },
     "0xhiler": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xhiler",
       "created_at": "2024-04-17T00:31:05Z",
       "public_repos": 8,
       "followers": 0,
       "following": 2,
-      "original_repos": 2,
-      "forked_repos": 6,
+      "original_repos": 3,
+      "forked_repos": 5,
       "backdated_repos": 0,
       "backdated_examples": [],
       "duplicate_commit_repos": 0,
@@ -464,7 +466,7 @@
       "status": "no report"
     },
     "0xllach": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xllaCh",
       "created_at": "2018-02-09T12:32:18Z",
@@ -489,7 +491,7 @@
       "organizations": []
     },
     "0xlock": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xlock",
       "created_at": "2022-09-29T01:10:55Z",
@@ -516,7 +518,7 @@
       "organizations": []
     },
     "0xlocker": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xlocker",
       "created_at": "2026-04-29T20:36:29Z",
@@ -545,7 +547,7 @@
       "organizations": []
     },
     "0xmars": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xMars",
       "created_at": "2021-12-01T10:40:54Z",
@@ -682,14 +684,14 @@
       ]
     },
     "0xprincedev": {
-      "analyzed": "2026-09-29",
+      "analyzed": "2026-12-31",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "0xprincedev",
       "created_at": "2022-04-01T00:47:00Z",
-      "public_repos": 71,
-      "followers": 142,
+      "public_repos": 74,
+      "followers": 143,
       "following": 0,
-      "original_repos": 44,
+      "original_repos": 47,
       "forked_repos": 27,
       "backdated_repos": 3,
       "backdated_examples": [
@@ -718,7 +720,7 @@
         "Prince"
       ],
       "names_per_email_max": 4,
-      "emails_per_name_max": 2,
+      "emails_per_name_max": 3,
       "dprk_naming": [],
       "following_indexed": [],
       "followers_indexed": [
@@ -56746,6 +56748,29 @@
       "mutual_indexed": [],
       "organizations": []
     },
+    "youth-group": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Youth-Group",
+      "created_at": "2022-12-15T07:47:42Z",
+      "public_repos": 3,
+      "followers": 7,
+      "following": 0,
+      "original_repos": 3,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [],
+      "commit_names": [],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "youthdream0925": {
       "analyzed": "2026-10-12",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -56817,6 +56842,33 @@
       "mutual_indexed": [],
       "organizations": []
     },
+    "yuliahrabets": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "yuliahrabets",
+      "created_at": "2026-06-15T09:49:09Z",
+      "public_repos": 2,
+      "followers": 0,
+      "following": 0,
+      "original_repos": 2,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "yuliahrabets@gmail.com"
+      ],
+      "commit_names": [
+        "yuliahrabets"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
     "yuto2920": {
       "analyzed": "2026-10-13",
       "tool": "gh-fake-analyzer 1.0.2",
@@ -56839,6 +56891,82 @@
       ],
       "following_indexed": [],
       "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "zainirfan13": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "zainirfan13",
+      "created_at": "2019-03-04T04:55:50Z",
+      "public_repos": 0,
+      "followers": 8,
+      "following": 5,
+      "original_repos": 0,
+      "forked_repos": 0,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "zainirfan13@yahoo.com"
+      ],
+      "commit_names": [
+        "root",
+        "zainirfan13"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "zenggang315": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "zenggang315",
+      "status": "no report"
+    },
+    "zerog-ai": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "zerog-ai",
+      "status": "no report"
+    },
+    "zerox-toml": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "zerox-toml",
+      "created_at": "2019-09-23T16:41:55Z",
+      "public_repos": 88,
+      "followers": 27,
+      "following": 18,
+      "original_repos": 29,
+      "forked_repos": 59,
+      "backdated_repos": 1,
+      "backdated_examples": [
+        {
+          "repo": "kriptokoyn",
+          "first_commit": "2012-01-25"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "passionkaizen96111@gmail.com",
+        "passionkaizen9611@gmail.com"
+      ],
+      "commit_names": [
+        "ZeroX-Toml",
+        "zerox-toml"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 2,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [
+        "oracle071"
+      ],
       "mutual_indexed": [],
       "organizations": []
     },
@@ -56927,8 +57055,94 @@
       "followers_indexed": [],
       "mutual_indexed": [],
       "organizations": []
+    },
+    "zhang-777": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "Zhang-777",
+      "created_at": "2020-06-28T03:57:56Z",
+      "public_repos": 145,
+      "followers": 8,
+      "following": 53,
+      "original_repos": 9,
+      "forked_repos": 136,
+      "backdated_repos": 0,
+      "backdated_examples": [],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "helios9116@outlook.com"
+      ],
+      "commit_names": [
+        "Helios",
+        "Zhang-777",
+        "helios"
+      ],
+      "names_per_email_max": 2,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [],
+      "mutual_indexed": [],
+      "organizations": []
+    },
+    "ziobiri": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "ziobiri",
+      "status": "no report"
+    },
+    "zkbusiness": {
+      "analyzed": "2026-12-31",
+      "tool": "gh-fake-analyzer 1.0.2",
+      "login": "zkbusiness",
+      "created_at": "2024-12-10T08:13:15Z",
+      "public_repos": 11,
+      "followers": 22,
+      "following": 0,
+      "original_repos": 11,
+      "forked_repos": 0,
+      "backdated_repos": 6,
+      "backdated_examples": [
+        {
+          "repo": "era-contracts",
+          "first_commit": "2023-02-15"
+        },
+        {
+          "repo": "hardhat-zksync",
+          "first_commit": "2024-03-06"
+        },
+        {
+          "repo": "zksync",
+          "first_commit": "2020-11-22"
+        },
+        {
+          "repo": "zksync-crypto",
+          "first_commit": "2024-08-08"
+        },
+        {
+          "repo": "zksync-era",
+          "first_commit": "2024-10-31"
+        }
+      ],
+      "duplicate_commit_repos": 0,
+      "commit_emails": [
+        "support@zkbusiness.org"
+      ],
+      "commit_names": [
+        "support zk"
+      ],
+      "names_per_email_max": 0,
+      "emails_per_name_max": 0,
+      "dprk_naming": [],
+      "following_indexed": [],
+      "followers_indexed": [
+        "blockchainSupport1125",
+        "sea-sol"
+      ],
+      "mutual_indexed": [],
+      "organizations": []
     }
   },
   "_comment": "gh-fake-analyzer (github.com/shortdoom/gh-fake-analyzer, by the Ketman Project) run over GitHub accounts in this index by .github/workflows/gh-analyzer.yml, summarized by scripts/gh-analyzer-summarize.js. Signals only: an account flagged here is not thereby attributed to anyone, and one that passes is not cleared. See docs/gh-fake-analyzer.md.",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
