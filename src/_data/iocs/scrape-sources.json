@@ -21308,6 +21308,80 @@
         "DPRK"
       ],
       "discovered": "2026-12-07"
+    },
+    {
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "publisher": "Palo Alto Networks Unit 42",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "published": "2026-12-31",
+      "feed": "https://unit42.paloaltonetworks.com/feed/",
+      "matched_terms": [
+        "EtherHiding",
+        "blockchain C2"
+      ],
+      "discovered": "2027-01-01"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429956",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 병원 유출 의심 검진결과통보서로 위장한 LNK 악성코드 분석",
+      "published": "2026-12-31",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "북한",
+        "김수키"
+      ],
+      "discovered": "2027-01-01"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429952",
+      "publisher": "wezard4u (tistory)",
+      "title": "북한 해킹 조직 김수키(Kimsuky) 소행인 2026년 귀속 연말정산 증명서류 위장 공격 분석",
+      "published": "2026-12-27",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "북한",
+        "김수키"
+      ],
+      "discovered": "2027-01-01"
+    },
+    {
+      "url": "https://www.security.com/threat-intelligence/cloverworm-crypto-north-korea-ai",
+      "publisher": "Symantec (Broadcom)",
+      "title": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
+      "published": "2026-12-22",
+      "feed": "https://sed-cms.broadcom.com/rss/v1/blogs/rss.xml",
+      "matched_terms": [
+        "North Korean"
+      ],
+      "discovered": "2027-01-01"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429949",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 국내 건축 설계업계 대상 전자세금계산서를 미끼로 활용하는 악성코드 분석",
+      "published": "2026-12-22",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "북한",
+        "김수키"
+      ],
+      "discovered": "2027-01-01"
+    },
+    {
+      "url": "https://wezard4u.tistory.com/429947",
+      "publisher": "wezard4u (tistory)",
+      "title": "김수키(Kimsuky) 북중 정상회담 설문지로 위장한 LNK 기반 악성코드 분석",
+      "published": "2026-12-20",
+      "feed": "https://wezard4u.tistory.com/rss",
+      "matched_terms": [
+        "Kimsuky",
+        "김수키"
+      ],
+      "discovered": "2027-01-01"
     }
   ]
 }
