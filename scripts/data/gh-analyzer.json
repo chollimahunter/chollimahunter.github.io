@@ -4535,7 +4535,7 @@
       "organizations": []
     },
     "arturdranhoi": {
-      "analyzed": "2026-09-30",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "arturdranhoi",
       "created_at": "2023-05-29T17:39:58Z",
@@ -4795,13 +4795,13 @@
       "organizations": []
     },
     "attractivedev": {
-      "analyzed": "2026-09-30",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "attractiveDev",
       "created_at": "2022-05-21T17:02:49Z",
       "public_repos": 51,
-      "followers": 236,
-      "following": 610,
+      "followers": 226,
+      "following": 607,
       "original_repos": 48,
       "forked_repos": 3,
       "backdated_repos": 0,
@@ -4819,7 +4819,6 @@
       "emails_per_name_max": 0,
       "dprk_naming": [],
       "following_indexed": [
-        "CryptoKstar",
         "TopCodeBeast",
         "bestengineer1112",
         "cupid20103",
@@ -5393,7 +5392,7 @@
       "organizations": []
     },
     "bazzar2000": {
-      "analyzed": "2026-09-30",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "Bazzar2000",
       "created_at": "2025-05-20T09:48:54Z",
@@ -5660,7 +5659,7 @@
       "organizations": []
     },
     "belacanz12": {
-      "analyzed": "2026-09-30",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "Belacanz12",
       "created_at": "2016-03-29T19:52:36Z",
@@ -5744,7 +5743,7 @@
       "organizations": []
     },
     "benbbarker": {
-      "analyzed": "2026-09-30",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "BenBBarker",
       "created_at": "2025-07-16T00:06:49Z",
@@ -6445,12 +6444,12 @@
       ]
     },
     "billionairebb97": {
-      "analyzed": "2026-09-30",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "BillionaireBB97",
       "created_at": "2023-02-11T09:35:55Z",
       "public_repos": 157,
-      "followers": 1006,
+      "followers": 1002,
       "following": 7,
       "original_repos": 149,
       "forked_repos": 8,
@@ -6467,7 +6466,6 @@
         "GoldenRhynoDev",
         "NebulaNode0728",
         "Phoenix-Genius",
-        "appleseed010622",
         "codeninja819",
         "crazyD27",
         "darkmandev103",
@@ -6657,16 +6655,16 @@
       ]
     },
     "bitfancy": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "BitFancy",
       "created_at": "2023-07-01T08:47:27Z",
       "public_repos": 105,
-      "followers": 193,
+      "followers": 189,
       "following": 15,
       "original_repos": 95,
       "forked_repos": 10,
-      "backdated_repos": 7,
+      "backdated_repos": 6,
       "backdated_examples": [
         {
           "repo": "BitFancy/Bot-substrate-tip",
@@ -6880,13 +6878,13 @@
       "organizations": []
     },
     "blackeagle273": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "blackeagle273",
       "created_at": "2024-12-26T07:50:08Z",
       "public_repos": 20,
-      "followers": 25,
-      "following": 20,
+      "followers": 28,
+      "following": 18,
       "original_repos": 19,
       "forked_repos": 1,
       "backdated_repos": 7,
@@ -6923,14 +6921,20 @@
       "emails_per_name_max": 0,
       "dprk_naming": [],
       "following_indexed": [
+        "DreamKeeper41012",
+        "bugman-007",
         "winner950617"
       ],
-      "followers_indexed": [],
-      "mutual_indexed": [],
+      "followers_indexed": [
+        "DreamKeeper41012"
+      ],
+      "mutual_indexed": [
+        "DreamKeeper41012"
+      ],
       "organizations": []
     },
     "blackhorse0215": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "blackhorse0215",
       "created_at": "2020-07-05T13:41:43Z",
@@ -7097,7 +7101,7 @@
       "organizations": []
     },
     "blink-dev-hub": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "blink-dev-hub",
       "created_at": "2025-05-20T18:55:55Z",
@@ -7449,7 +7453,7 @@
       "organizations": []
     },
     "bluechamel": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "blueChamel",
       "created_at": "2023-01-16T16:54:25Z",
@@ -7603,7 +7607,7 @@
       "organizations": []
     },
     "bluesky0309": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "bluesky0309",
       "created_at": "2024-08-07T05:39:05Z",
@@ -7905,7 +7909,7 @@
       "organizations": []
     },
     "brandon-dev-star": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "brandon-dev-star",
       "created_at": "2024-07-12T17:33:08Z",
@@ -8492,7 +8496,7 @@
       "organizations": []
     },
     "business-senior-dev": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "Business-Senior-Dev",
       "created_at": "2025-09-10T19:18:59Z",
@@ -9305,36 +9309,10 @@
       "organizations": []
     },
     "changdev0811": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "changdev0811",
-      "created_at": "2018-06-14T11:30:53Z",
-      "public_repos": 30,
-      "followers": 6,
-      "following": 22,
-      "original_repos": 20,
-      "forked_repos": 10,
-      "backdated_repos": 1,
-      "backdated_examples": [
-        {
-          "repo": "laravel_vue",
-          "first_commit": "2018-01-30"
-        }
-      ],
-      "duplicate_commit_repos": 0,
-      "commit_emails": [],
-      "commit_names": [],
-      "names_per_email_max": 0,
-      "emails_per_name_max": 0,
-      "dprk_naming": [
-        "changdev0811"
-      ],
-      "following_indexed": [],
-      "followers_indexed": [
-        "0phoenixfeather0208"
-      ],
-      "mutual_indexed": [],
-      "organizations": []
+      "status": "no report"
     },
     "changeyourself0613": {
       "analyzed": "2026-10-31",
@@ -9481,7 +9459,7 @@
       "organizations": []
     },
     "chazcarey": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "ChazCarey",
       "created_at": "2025-10-27T22:59:00Z",
@@ -10342,12 +10320,12 @@
       "organizations": []
     },
     "codeprom": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "codeprom",
       "created_at": "2022-03-10T01:21:56Z",
       "public_repos": 92,
-      "followers": 152,
+      "followers": 149,
       "following": 18,
       "original_repos": 56,
       "forked_repos": 36,
@@ -10630,7 +10608,7 @@
       "organizations": []
     },
     "codexdeus": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "CodexDeus",
       "created_at": "2025-10-02T07:39:21Z",
@@ -10657,15 +10635,15 @@
       "organizations": []
     },
     "codomposer": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "codomposer",
       "created_at": "2022-03-11T03:02:49Z",
-      "public_repos": 260,
-      "followers": 203,
+      "public_repos": 266,
+      "followers": 202,
       "following": 27,
-      "original_repos": 117,
-      "forked_repos": 143,
+      "original_repos": 122,
+      "forked_repos": 144,
       "backdated_repos": 11,
       "backdated_examples": [
         {
@@ -10692,12 +10670,14 @@
       "duplicate_commit_repos": 0,
       "commit_emails": [
         "akileus0902@gmail.com",
-        "eugene.chiu.dev@gmail.com"
+        "eugene.chiu.dev@gmail.com",
+        "soso.live.co@gmail.com"
       ],
       "commit_names": [
         "**Akileus-Blockchain && Full stack**",
         "**Akileus-Full stack**",
         "0xAkileus",
+        "Codomposer",
         "Gritty_dev",
         "akileus",
         "codomposer",
@@ -11871,25 +11851,43 @@
       "organizations": []
     },
     "crypdev007": {
-      "analyzed": "2026-10-01",
+      "analyzed": "2027-01-02",
       "tool": "gh-fake-analyzer 1.0.2",
       "login": "crypdev007",
       "created_at": "2018-03-10T15:05:01Z",
-      "public_repos": 74,
-      "followers": 0,
-      "following": 0,
-      "original_repos": 33,
+      "public_repos": 78,
+      "followers": 230,
+      "following": 525,
+      "original_repos": 37,
       "forked_repos": 41,
       "backdated_repos": 0,
       "backdated_examples": [],
-      "duplicate_commit_repos": 0,
-      "commit_emails": [],
-      "commit_names": [],
-      "names_per_email_max": 0,
-      "emails_per_name_max": 0,
+      "duplicate_commit_repos": 1,
+      "commit_emails": [
+        "brooks83reingerczo@hotmail.com",
+        "hodlwarden@gmail.com"
+      ],
+      "commit_names": [
+        "Blockchain Engineer",
+        "Hodl Warden",
+        "Hodlwarden",
+        "Solana Developer, Defi/Dex Engineer",
+        "brooks83r",
+        "crypdev007",
+        "hodlwarden"
+      ],
+      "names_per_email_max": 5,
+      "emails_per_name_max": 3,
       "dprk_naming": [],
-      "following_indexed": [],
-      "followers_indexed": [],
+      "following_indexed": [
+        "apollon282",
+        "cutupdev"
+      ],
+      "followers_indexed": [
+        "SoftDev0125-hub",
+        "devlancer0328",
+        "legendaryangelist"
+      ],
       "mutual_indexed": [],
       "organizations": []
     },
@@ -57145,5 +57143,5 @@
     }
   },
   "_comment": "gh-fake-analyzer (github.com/shortdoom/gh-fake-analyzer, by the Ketman Project) run over GitHub accounts in this index by .github/workflows/gh-analyzer.yml, summarized by scripts/gh-analyzer-summarize.js. Signals only: an account flagged here is not thereby attributed to anyone, and one that passes is not cleared. See docs/gh-fake-analyzer.md.",
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
